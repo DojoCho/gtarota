@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hakkında | GTA Rota</title>
+<meta name="description" content="GTA Rota hakkında: kaynaklar, lisanslar, gizlilik.">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="simge-192.png">
+<link rel="canonical" href="https://gtarota.com/hakkinda.html">
+<link rel="stylesheet" href="vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+a { color:var(--camgobegi); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="./">← Harita</a><a href="tuyolar.html">Tüyolar</a><a href="hizmetler.html">Hizmetler</a><a href="gercek-yerler.html">Gerçek yerler</a><a href="hakkinda.html" class="aktif">Hakkında</a></nav>
+<h1>Hakkında</h1>
+<p>GTA Rota, GTA 6'yı oynayan Türk oyuncular için hazırlanmış, ücretsiz ve hesap
+gerektirmeyen bir yardımcı. Oyunda Türkçe dil desteği olmadığı için, en azından haritayı ve yerleri
+Türkçe bulabilesin istedik.</p>
+<h2>Ne yapabilirsin</h2>
+<ul>
+<li>Leonida'daki 5.600'den fazla yeri kategoriye göre aç, kapat, ara.</li>
+<li>Bulduğun yerleri işaretle, istersen bulduklarını haritadan gizle.</li>
+<li>Verisi olmayan şeyleri (gizli eşya yerleri, kendi notların) kendi işaretin olarak ekle.</li>
+<li>İlerlemeni dosyaya yedekle, başka cihazda geri yükle.</li>
+<li>Telefonunda tarayıcının paylaş menüsünden "Ana Ekrana Ekle" dersen uygulama gibi açılır;
+baktığın bölgeler internetsiz de görünür.</li>
+</ul>
+<h2>Gizlilik</h2>
+<p>Hesap yok, kayıt yok. İlerlemen yalnızca kendi cihazında, tarayıcının hafızasında durur; bize hiçbir
+şey gönderilmez.</p>
+<h2>Kaynaklar ve lisanslar</h2>
+<ul>
+<li><b>Yer verisi:</b> "GTA VI Landmarks Data":
+<a href="https://map.gtadb.org">gtadb.org</a> ve katkıda bulunanlar,
+<a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>.
+Yaptığımız değişiklikler: kategoriler Türkçeye çevrildi ve gruplandı, düzenleyici etiketleri çıkarıldı,
+oyun içi konumu olmayan kayıtlar haritaya alınmadı.</li>
+<li><b>Koleksiyon, aktivite ve soygun noktaları:</b> "Map data from Open GTA 6 Map (fbritoferreira)",
+<a href="https://github.com/fbritoferreira/gta6">github.com/fbritoferreira/gta6</a>,
+<a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>.
+Yaptığımız değişiklikler: yalnızca konum, ad ve tür alındı; açıklama metinleri ve ekran görüntüleri
+alınmadı; türler Türkçeye çevrildi; yer ve hizmet türleri (dükkan, yemek, ulaşım) çift görünmesin diye
+alınmadı. Bu noktalar topluluk verisidir, haritada "Topluluk verisi" olarak işaretlidir.</li>
+<li><b>Harita görseli:</b> Yanis GTA VI Community Map v18, "GTA VI Map Tiles" olarak
+<a href="https://map.gtadb.org">gtadb.org</a> üzerinden,
+<a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>.
+Yaptığımız değişiklik: haritanın sağındaki açıklama paneli kesildi. Sitede "Çizim harita" seçeneğiyle açılır.</li>
+<li><b>Oyun haritası:</b> varsayılan altlık, oyunun kendi haritasına dayanır ve Rockstar Games'e aittir.
+<a href="https://map.gtadb.org">gtadb.org</a> üzerinden gösterilir.</li>
+<li><b>Fotoğraflar:</b> yerlerin "Oyunda" ve "Gerçekte" fotoğrafları gtadb.org ve katkıda bulunanlarından gelir.
+Oyun içi görüntüler Rockstar Games'e, gerçek hayat fotoğrafları sahiplerine aittir.</li>
+<li><b>Harita yazılımı:</b> <a href="https://leafletjs.com">Leaflet</a> (BSD-2-Clause).</li>
+</ul>
+<h2>Bağımsızlık</h2>
+<p>Bu site bir hayran projesidir. Rockstar Games ve Take-Two Interactive ile hiçbir bağlantısı yoktur ve
+onlar tarafından onaylanmamıştır. Grand Theft Auto ve GTA, Take-Two Interactive Software, Inc.'nin
+ticari markalarıdır. Oyun haritası ve oyun içi görüntüler Rockstar Games'e aittir; ticari olmayan bir hayran
+projesi olarak, oyuncuların yol bulmasına yardım etmek için gösterilir. Hak sahibinin talebi olursa kaldırılır.</p>
+<h2>İletişim</h2>
+<p>Yanlış bir konum ya da öneri için: <a href="https://instagram.com/gtarota">Instagram: @gtarota</a></p>
+<footer>Yer verisi: <a href="https://map.gtadb.org">gtadb.org</a> ve katkıda bulunanlar; koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ikisi de <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Bu site Rockstar Games ve Take-Two Interactive ile bağlantılı değildir; Grand Theft Auto, Take-Two Interactive Software, Inc.'nin ticari markasıdır.<br>Son güncelleme: 03.12.2026. <a href="https://gtarota.com">gtarota.com</a></footer>
+</main></body></html>

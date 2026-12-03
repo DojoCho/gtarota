@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Sığınak, Silahçı, Pay&#x27;n&#x27;Spray ve Banka Konumları | GTA Rota</title>
+<meta name="description" content="GTA 6&#x27;da sığınaklar, silahçılar (Ammu-Nation), Pay&#x27;n&#x27;Spray, modifiye atölyeleri, bankalar ve diğer hizmetlerin konumları. Türkçe, haritalı.">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="simge-192.png">
+<link rel="canonical" href="https://gtarota.com/hizmetler.html">
+<link rel="stylesheet" href="vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+a { color:var(--camgobegi); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="./">← Harita</a><a href="tuyolar.html">Tüyolar</a><a href="hizmetler.html" class="aktif">Hizmetler</a><a href="gercek-yerler.html">Gerçek yerler</a><a href="hakkinda.html">Hakkında</a></nav>
+<h1>GTA 6 <span>hizmetler rehberi</span></h1>
+<p class="giris">Sığınaklar, silahçılar, Pay'n'Spray, modifiye atölyeleri, bankalar ve daha fazlası: Leonida'daki bilinen yerleri tek sayfada. Bir yere dokunursan haritada o nokta açılır. Liste topluluk verisinden geliyor ve oyuncular yeni yer buldukça büyüyor; "doğrulanmadı" işaretli olanlar henüz kesinleşmemiş konumlar.</p>
+<a class="dugme" href="./">Haritayı aç</a>
+<p><a href="#Sığınaklar">Sığınaklar (4)</a> · <a href="#Silahçılar">Silahçılar (8)</a> · <a href="#Pay&#x27;n&#x27;Spray">Pay&#x27;n&#x27;Spray (2)</a> · <a href="#Modifiye Atölyeleri">Modifiye Atölyeleri (6)</a> · <a href="#Bankalar">Bankalar (8)</a> · <a href="#Mücevherciler">Mücevherciler (4)</a> · <a href="#Çalıntı Mal Alıcıları">Çalıntı Mal Alıcıları (7)</a> · <a href="#Garajlar">Garajlar (32)</a> · <a href="#Benzinlikler">Benzinlikler (31)</a> · <a href="#Hastaneler">Hastaneler (8)</a> · <a href="#Polis Merkezleri">Polis Merkezleri (11)</a> · <a href="#Giyim Mağazaları">Giyim Mağazaları (28)</a> · <a href="#Berberler">Berberler (21)</a> · <a href="#Dövmeciler">Dövmeciler (12)</a> · <a href="#Spor Salonları">Spor Salonları (3)</a> · <a href="#Barlar ve Kulüpler">Barlar ve Kulüpler (33)</a> · <a href="#Yarış Pistleri">Yarış Pistleri (4)</a> · <a href="#Havalimanları">Havalimanları (12)</a> · <a href="#Marinalar">Marinalar (23)</a> · <a href="#Tren ve Metro">Tren ve Metro (34)</a></p>
+<h2 id="Sığınaklar">Sığınaklar</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L304">Starlet Motel</a> <small>(girilebilir)</small><small>Historic Route 628, Kelly County</small></div><div class="gercek">Gerçekte: Economy Inn, 23750 US-301, Lawtey, FL 32058, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L266">Jason&#x27;s House</a> <small>(girilebilir)</small><small>Key Lento</small></div><div class="gercek">Gerçekte: 12522 FL-24, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L16">Y Vice City</a> <small>(girilebilir)</small><small>Washington Beach, Vice Beach</small></div><div class="gercek">Gerçekte: W South Beach, 2201 Collins Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L475">Vice City Heights Apartments</a> <small>(girilebilir)</small><small>Bayside, Vice City</small></div><div class="gercek">Gerçekte: 419 NE 4th Ave, Miami, FL 33132, USA</div></div>
+</div>
+<h2 id="Silahçılar">Silahçılar</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L2874">Woodhatch Gunsmith</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 419 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1074">Phil&#x27;s Ammu-Nation</a> <small>(girilebilir)</small><small>Leonida</small></div><div class="gercek">Gerçekte: 11401 NW 12th St, Miami, FL 33172, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1676">Redshaw&#x27;s Gas &amp; General Store</a> <small>(girilebilir)</small><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2413">Gellhorn Outfitters</a> <small>(girilebilir)</small><small>Gellhorn Ave, Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L298">Pawn &amp; Gun</a> <small>(girilebilir)</small><small>I-404, Port Gellhorn</small></div><div class="gercek">Gerçekte: 6232 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1091">Ammu-Nation?</a> <small>(girilebilir)</small><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1661">Iron &amp; Oak</a> <small>(girilebilir)</small><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2406">Randy&#x27;s Big Gas Mart</a> <small>(girilebilir)</small><small>Watson Bay</small></div><div class="gercek">Gerçekte: 12810 FL-24, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Pay&#x27;n&#x27;Spray">Pay&#x27;n&#x27;Spray</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3652">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L348">Watkins Auto Parts</a> <small>(girilebilir)</small><small>US-9 &amp; Cavalry St, Port Gellhorn</small></div><div class="gercek">Gerçekte: R&amp;D Auto Electric, 5000 E Hwy 98, Panama City, FL 32404, USA</div></div>
+</div>
+<h2 id="Modifiye Atölyeleri">Modifiye Atölyeleri</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3492">Adı bilinmeyen yer</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L282">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: Wine Country Motor Sports, 113 Midway Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L960">Gellhorn Taxi</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1369">Euroform Automotive</a> <small>(girilebilir)</small><small>Little Cuba, Vice City</small></div><div class="gercek">Gerçekte: 1779 W Flagler St, Miami, FL 33135, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2396">Lowballers Customs</a> <small>(girilebilir)</small><small>Balsero, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2402">Stockyard Speedshop</a> <small>(girilebilir)</small><small>Stockyard, Vice City</small></div><div class="gercek">Gerçekte: 541 NW 27th St, Miami, FL 33127, USA</div></div>
+</div>
+<h2 id="Bankalar">Bankalar</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3860">Druthers State Bank</a><small>Belville</small></div><div class="gercek">Gerçekte: 1632 E Silver Springs Blvd, Ocala, FL 34470, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2842">Gibson Brothers Bank</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 200 Circle Park Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3267">Fleeca Bank</a> <small>(girilebilir)</small><small>Key Lento</small></div><div class="gercek">Gerçekte: 100430 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4869">Fleeca</a><small>Tequesta</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4987">Corked Wine Bank</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L84">Leonida National Bank</a><small>Thompson Ave &amp; Barlow St, Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: Bank of America Financial Center, 401 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L525">Leonida National Bank</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: SunTrust International Center, 1 SE 3rd Ave, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3211">Sinfrontera National Bank</a><small>South Vice Ave, Tequesta, Vice City</small></div><div class="gercek">Gerçekte: 1428 Brickell Ave, Miami, FL 33131, USA</div></div>
+</div>
+<h2 id="Mücevherciler">Mücevherciler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L4620">Brilliant Cuts</a><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4900">Ayoka Jewelers</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1909">Donovan Banks &amp; Co.</a> <small>(girilebilir)</small><small>Peacock Bay, Vice City</small></div><div class="gercek">Gerçekte: 3413 Main Hwy, Miami, FL 33133, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4866">Plush</a><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Çalıntı Mal Alıcıları">Çalıntı Mal Alıcıları</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L1117">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L286">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: Dan&#x27;s Pawn, 3214 E Hwy 98, Panama City, FL 32401, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1104">Pawn Shop?</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L910">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>La Perle, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4616">Adı bilinmeyen yer</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1009">Pawn Shop</a> <small>(girilebilir)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L539">Vice City Pawn</a> <small>(girilebilir)</small><small>Crosstown, Vice City</small></div><div class="gercek">Gerçekte: Americash Pawn Shop, 2518 NE 2nd Ave, Miami, FL 33137, USA</div></div>
+</div>
+<h2 id="Garajlar">Garajlar</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L887">Parking Lot</a><small>Ambrosia</small></div><div class="gercek">Gerçekte: Parking Lot, Q36J+97W Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1886">Parking Lot</a><small>Gloriana Key</small></div><div class="gercek">Gerçekte: Crandon Parking Lot #3, Unnamed Road, Key Biscayne, FL 33149, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1303">Parking Lot</a><small>Hamlet</small></div><div class="gercek">Gerçekte: 403 N Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2936">Parking Lot</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5597">Colton Garage</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4483">Paradise Garage</a><small>Mariana County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1025">Parking Garage</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: 1100 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L893">Parking Lot</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">Gerçekte: Miami Beach Parking Lot, 2101 Collins Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1366">Parking Lot</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">Gerçekte: QVWF+J62 Miami Beach, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2423">Banner Parking Garage</a><small>Salton, Vice City</small></div><div class="gercek">Gerçekte: 3900 Northwest 21st Street Miami Parking, 4000 NW 21st St, Miami, FL 33142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2292">Excavator Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2585">Fircroft Capital Garage</a><small>Tequesta, Vice City</small></div><div class="gercek">Gerçekte: 151 SE 14th Terrace, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2796">Janjak&#x27;s Garage</a> <small>(doğrulanmadı)</small><small>La Perle, Vice City</small></div><div class="gercek">Gerçekte: 247 NW 25th St #25th, Miami, FL</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L582">Parking Garage</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Miami Parking Authority - Courthouse Garage, 40 NW 3rd St, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1354">Parking Garage</a><small>Crosstown, Vice City</small></div><div class="gercek">Gerçekte: 401-499 NW 3rd Ave, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1030">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2291">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2324">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: 40 NW 1st St, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2326">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2337">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2355">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2356">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2553">Parking Lot</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2558">Parking Lot</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2573">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Lot 19 Section 4, 384 NE 2nd St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2574">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Lot 19-3, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2575">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2814">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3046">Parking Lot</a><small>Southside, Vice City</small></div><div class="gercek">Gerçekte: ?</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2445">X Hotel Parking Lot</a><small>Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2425">Parking Lot</a><small>Vice City International Airport</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1495">Paradise Garage</a> <small>(girilebilir)</small><small>Watson Bay</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Benzinlikler">Benzinlikler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L4799">Adı bilinmeyen yer</a><small>Ambrosia</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L406">Xero Gas Station</a> <small>(girilebilir)</small><small>Ambrosia</small></div><div class="gercek">Gerçekte: 517 E Sugarland Hwy, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L165">Arrow Gas Station</a> <small>(doğrulanmadı)</small><small>Belville</small></div><div class="gercek">Gerçekte: 9500 NW 7th Ave, Miami, FL 33150, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3801">Derelict Gas Station</a><small>Buck Creek</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5113">Xero Gas Station</a><small>Omega Pkwy, Buckskin</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1612">Xero Gas Station</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 7916 U.S. Hwy 27 S, Sebring, FL 33876, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1619">Xero Gas Station</a><small>Capri</small></div><div class="gercek">Gerçekte: 3030 U.S. Hwy 27 S, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2016">Abandoned Gas Station</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L260">LTD Gas Station</a><small>Hamlet</small></div><div class="gercek">Gerçekte: Chevron Florida City, 893 W Palm Dr, Homestead, FL 33034, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2015">Xero Gas Station</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L308">Alpha Gas Station</a> <small>(girilebilir)</small><small>Historic Route 628, Kelly County</small></div><div class="gercek">Gerçekte: 9826 FL-121, Macclenny, FL 32063, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2245">Gas Station</a><small>Kelly County</small></div><div class="gercek">Gerçekte: 17696 SW 8th St, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3283">Arrow Gas Station</a><small>Route 1, Key Lento</small></div><div class="gercek">Gerçekte: Olimar Stone - Key Largo, 106580 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4794">Redshaw&#x27;s Gas Station</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1188">Gas Station</a> <small>(doğrulanmadı)</small><small>Mariana County</small></div><div class="gercek">Gerçekte: 999 W Flagler St, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2875">Adı bilinmeyen yer</a><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: 5904 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L283">Eager Beaver Gas</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: 4937 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1541">Gas Station</a> <small>(girilebilir)</small><small>I-404, Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4811">Xero Gas Station</a><small>Southwind</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3064">LTD Gas Station</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: 1100 5th St, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2576">Adı bilinmeyen yer</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3295">Adı bilinmeyen yer</a><small>Southside, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1589">Gas Station</a><small>Southside, Vice City</small></div><div class="gercek">Gerçekte: Chevron, 18400 S Dixie Hwy, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2424">Gas Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3099">Gas Station</a><small>Vice Decor District, Vice City</small></div><div class="gercek">Gerçekte: 5402 Biscayne Blvd, Miami, FL 33137</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3197">Gas Station</a><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L553">Xero Gas Station</a> <small>(doğrulanmadı)</small><small>Crosstown, Vice City</small></div><div class="gercek">Gerçekte: Caraf Oil Gas Station, 2522 NE 2nd Ave, Miami, FL 33137, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L608">Xero Gas Station</a><small>Rockridge, Vice City</small></div><div class="gercek">Gerçekte: Valero Gas Station, 1705 NW 7th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2559">Xero Gas Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L161">Arrow Gas Station</a> <small>(girilebilir)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3093">Xero Gas Station</a> <small>(girilebilir)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Hastaneler">Hastaneler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3784">Adams-Olsen Medical Center</a><small>Ambrosia</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3872">Donald West Medical Center</a><small>Belville</small></div><div class="gercek">Gerçekte: 1056 SW 1st Ave, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1895">Capri Regional Medical Center</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L875">Hamilton Private Health Clinic</a><small>Dolphin Dr, Key Lento</small></div><div class="gercek">Gerçekte: Baptist Health Cancer Care, 3426 N Roosevelt Blvd, Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L96">St. Vitus Medical Center</a><small>Vice Beach</small></div><div class="gercek">Gerçekte: Polly &amp; Baron DeHirsch Meyer Tower, 4300 Alton Rd, Miami, FL 33140, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1587">Brooks Health Care</a><small>Southside, Vice City</small></div><div class="gercek">Gerçekte: 16501 S Dixie Hwy, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2760">Vice City Hospital</a> <small>(doğrulanmadı)</small><small>Rockridge, Vice City</small></div><div class="gercek">Gerçekte: Jackson Behavioral Health Hospital, 1695 NW 9th Ave, Miami, FL 33136, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1097">Wellbeing Medical Center</a><small>Rockridge, Vice City</small></div><div class="gercek">Gerçekte: 78 SW 13th Ave, Miami, FL 33135, USA</div></div>
+</div>
+<h2 id="Polis Merkezleri">Polis Merkezleri</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L832">Ambrosia Police Department</a><small>Ambrosia</small></div><div class="gercek">Gerçekte: DeSoto County Sheriff&#x27;s Office, 208 E Cypress St, Arcadia, FL 34266, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3870">Belville Police</a><small>Belville</small></div><div class="gercek">Gerçekte: 14 SE 3rd St, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3871">Belville Police</a><small>Belville</small></div><div class="gercek">Gerçekte: 14 SE 3rd St, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3104">Leonard County Sheriff&#x27;s Office</a> <small>(doğrulanmadı)</small><small>Belville</small></div><div class="gercek">Gerçekte: 112 S 1st St, Immokalee, FL 34142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3685">Capri Police Station</a><small>Capri</small></div><div class="gercek">Gerçekte: 128 W Center Ave, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3252">Hamlet Police Department</a><small>Route 61, Hamlet</small></div><div class="gercek">Gerçekte: 419 E Beaver St, Jacksonville, FL 32202, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L290">Adı bilinmeyen yer</a><small>I-404, Port Gellhorn</small></div><div class="gercek">Gerçekte: Parker Police Station, 1001 W Park St, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1838">Vice Beach Police</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">Gerçekte: 9293 Harding Ave, Surfside, FL 33154, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1954">Vice City Police Department</a><small>Tequesta, Vice City</small></div><div class="gercek">Gerçekte: 1324 SW 1st Ave, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3118">Waning Sands Police Department</a> <small>(girilebilir)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L770">City Hall &amp; Police Dept</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: Cedar Key Police Department, 490 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Giyim Mağazaları">Giyim Mağazaları</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L1614">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 10404 U.S. Hwy 27 S, Sebring, FL 33876, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2382">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 796 5th Ave S, Naples, FL 34102, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2383">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2381">NOLA</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 104 Circle Park Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L335">Adı bilinmeyen yer</a><small>Route 1, Key Lento</small></div><div class="gercek">Gerçekte: 82661 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1186">Billie&#x27;s Key Lento Gift Shop</a><small>US-1, Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3177">Flip Flop House</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1716">We Have Shoes</a> <small>(girilebilir)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3309">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3310">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1227">Alpha Sports</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2872">Alpha Sports</a> <small>(girilebilir)</small><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4893">Beach Please</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1229">Larry&#x27;s Lagoon</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: 216 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4902">Mid</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4838">Nola</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4896">Nola</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4899">Slinger</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2869">This / That</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4835">This / That</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2361">A1 Fashions</a> <small>(girilebilir)</small><small>El Joven Blvd, Southside, Vice City</small></div><div class="gercek">Gerçekte: 10200 SW 183rd St, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3302">Callus Footwear</a> <small>(girilebilir)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1504">Ferruccio Tucci</a> <small>(girilebilir)</small><small>Vice Decor District, Vice City</small></div><div class="gercek">Gerçekte: BVLGARI, 140 NE 39th St Ste 127, Miami, FL 33137, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3747">Nola</a><small>Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3325">Podium Sports</a> <small>(girilebilir)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3324">Slinger</a> <small>(girilebilir)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1488">Stock 305</a> <small>(girilebilir)</small><small>Stockyard, Vice City</small></div><div class="gercek">Gerçekte: 295 NW 26th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3303">This / That</a> <small>(girilebilir)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Berberler">Berberler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L2403">A Better You</a> <small>(girilebilir)</small><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2380">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Capri</small></div><div class="gercek">Gerçekte: 107 W Center Ave, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4364">Jackson&#x27;s Barber Shop</a><small></small></div><div class="gercek">Gerçekte: 445 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5098">Deandra&#x27;s Beauty Salon &amp; Spa</a><small>Cicada Ave, Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L370">Kurt&#x27;s Barber Shop</a> <small>(girilebilir)</small><small>Route 61, Hamlet</small></div><div class="gercek">Gerçekte: Krome Barbershop, 25 S Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L360">Sara&#x27;s Unisex Salon</a> <small>(girilebilir)</small><small>Hamlet</small></div><div class="gercek">Gerçekte: 51 N Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L334">Adı bilinmeyen yer</a><small>Route 1, Key Lento</small></div><div class="gercek">Gerçekte: 82245 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3396">The Old Mill Barber Shop</a> <small>(girilebilir)</small><small>Millport</small></div><div class="gercek">Gerçekte: 18761 GA-85, Gay, GA 30218, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L952">Adı bilinmeyen yer</a><small>I-404, Port Gellhorn</small></div><div class="gercek">Gerçekte: 6242 Tyndall Pkwy, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4926">Amber&#x27;s Beauty Salon</a><small>Huevo St, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4914">Coronet Beauty Salon</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5695">Nail Bar</a><small>Ondas Court, Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5694">Royal Hair</a><small>Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5070">Salon Celosa Hair &amp; Nail</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2367">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2867">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3786">Au Courant Unisex Hair Salon</a><small>Peacock Bay, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3768">Leon&#x27;s Wholesale Shoes-???-Keziah&#x27;s Beauty Salon-Darnell&#x27;s-Chez Lovelie Restaurant</a><small>La Perle, Vice City</small></div><div class="gercek">Gerçekte: 2601 NW 5th Ave, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4668">Solana Beauty Salon</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5229">Lori Scott Hair &amp; Beauty</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: 497 2nd St Unit A, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L726">The Good Place</a> <small>(doğrulanmadı, girilebilir)</small><small>Watson Bay</small></div><div class="gercek">Gerçekte: Cedar Key Arts Center, 457 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Dövmeciler">Dövmeciler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3290">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L964">Freedom Tattoo</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2871">Adı bilinmeyen yer</a> <small>(girilebilir)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4918">Ink Again Tattoo Studio</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5075">Mantra Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5088">Paragon Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4934">Saint Ink Tattoo Studio</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4968">Skin Sin Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5686">Vice Ink Tattoos</a><small>Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1482">Electric Fang Tattoo</a> <small>(girilebilir)</small><small>Stockyard, Vice City</small></div><div class="gercek">Gerçekte: 450 NW 28th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3758">Grasshook Tattoo</a><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2832">Hookah Lounge-Cell Center-Tattoo-Money Shift</a><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Spor Salonları">Spor Salonları</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L1869">Ajax Gym</a> <small>(girilebilir)</small><small>SW 4th St, Vice Beach</small></div><div class="gercek">Gerçekte: 768 W 41st St, Miami Beach, FL 33140, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2849">Duke&#x27;s Iron Boxing Gym</a><small>Rockridge, Vice City</small></div><div class="gercek">Gerçekte: 301 NW 54th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2859">Vice Seven Condominiums Gym</a> <small>(girilebilir)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Barlar ve Kulüpler">Barlar ve Kulüpler</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L3600">Capri Country Club</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1618">Top Score Sports Bar &amp; Grill</a><small>Capri</small></div><div class="gercek">Gerçekte: 536 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3676">Wild Goat Tavern</a><small>Capri</small></div><div class="gercek">Gerçekte: 209 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1887">Mojito Mae&#x27;s</a><small>Gloriana Key</small></div><div class="gercek">Gerçekte: 3301 Rickenbacker Cswy, Key Biscayne, FL 33149, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3810">Stick&#x27;s Bar</a><small>Grayson</small></div><div class="gercek">Gerçekte: 100 Lake Lure Hwy, Hendersonville, NC 28792, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4719">Skeeter&#x27;s</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4396">Nudist Bar</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L325">The Rusty Anchor</a> <small>(girilebilir)</small><small>Key Lento</small></div><div class="gercek">Gerçekte: Caribbean Club, 104080 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3398">Jacob&#x27;s Tavern Bar</a> <small>(girilebilir)</small><small>Millport</small></div><div class="gercek">Gerçekte: 23427 GA-85, Gay, GA 30218, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L629">Delights</a> <small>(doğrulanmadı, girilebilir)</small><small>I-404, Port Gellhorn</small></div><div class="gercek">Gerçekte: Bambi&#x27;s Dollhouse, 2915 US-98 BUS, Panama City, FL 32401, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4813">Tiki Bar</a><small>Southwind</small></div><div class="gercek">Gerçekte: The Pit Bar-B-Q, 16400 SW 8th St, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1133">Acai Dreams</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: The Goodtime Hotel, 601 Washington Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L29">Cirque de Cuisine</a><small>Shore Dr, Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: The Villa Casa Casuarina, 1116 Ocean Dr, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4916">Elements Bar &amp; Lounge</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4972">Happy Juice Juice Bar</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4814">Laurie&#x27;s Cocktail Lounge</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L431">Leaf Links Golf Club?</a><small>Leaf Links, Vice Beach</small></div><div class="gercek">Gerçekte: Indian Creek Country Club, 55 Indian Creek Island Rd, Indian Creek, FL 33154, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4956">Ramen Sushi Bar &amp; Hot Meals</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4795">Romeo Cole</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3416">The Atoll Bar &amp; Grill</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L43">The Banana Hole</a> <small>(girilebilir)</small><small>Shore Dr, Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: 760 Ocean Dr, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5201">Cazzotto Espresso Bar</a><small>Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2950">Cornerback Sports Bar &amp; Grill</a><small>Rockridge, Vice City</small></div><div class="gercek">Gerçekte: 1700 NW 7th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4878">Full Plate Brasserie</a><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2444">Gator&#x27;s Piano Bar?</a><small>Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L172">Jack of Hearts</a> <small>(girilebilir)</small><small>Miramar Dr, Crosstown, Vice City</small></div><div class="gercek">Gerçekte: 120 NE 19th Terrace, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L190">NINE1NINE</a> <small>(girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: E11EVEN, 29 NE 11th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5149">Rosa&#x27;s Cocktail Bar</a><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L181">The Shore Club</a><small>Bayside, Vice City</small></div><div class="gercek">Gerçekte: 1800 Club, 1800 N Bayshore Dr, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L556">The Vault</a> <small>(girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Club Space, 34 NE 11th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1701">Wiener Club</a><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: 165 SW 7th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3595">Back Paddlers Raw Bar</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: 313 Water St, Apalachicola, FL 32320, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L727">Beachie&#x27;s Bar</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: 433 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Yarış Pistleri">Yarış Pistleri</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L590">Ambrosia Raceway Park</a> <small>(doğrulanmadı)</small><small>Ambrosia</small></div><div class="gercek">Gerçekte: Hendry County Motorsports Park, 9985 US-27, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L512">Thrillbilly Mud Club</a><small>Route 32, Kelly County</small></div><div class="gercek">Gerçekte: Redneck Mud Park, 44570 Bermont Rd, Punta Gorda, FL 33982, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1567">Adı bilinmeyen yer</a><small>Leonard County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L281">Gellhorn International Raceway</a><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: Sebring International Raceway, 113 Midway Dr, Sebring, FL 33870, USA</div></div>
+</div>
+<h2 id="Havalimanları">Havalimanları</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L1391">Airfield</a> <small>(doğrulanmadı)</small><small>Ambrosia</small></div><div class="gercek">Gerçekte: Airglades Airport, 1090 Airglades Blvd, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L354">Mile Zero Air Station</a><small>Goose Key</small></div><div class="gercek">Gerçekte: Naval Air Station Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1542">Airfield</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1565">Private Airfield</a> <small>(doğrulanmadı)</small><small>Leonard County</small></div><div class="gercek">Gerçekte: CJP3+W83 Immokalee, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1560">Airfield</a> <small>(doğrulanmadı)</small><small>Lummox County</small></div><div class="gercek">Gerçekte: Blue Ridge Skyport, 526 Red Bush School Rd, Blue Ridge, GA 30513, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1568">Airfield</a><small>Mariana County</small></div><div class="gercek">Gerçekte: Cedars Airfield (FA71), Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1562">Southpoint Airfield</a> <small>(doğrulanmadı)</small><small>Mariana County</small></div><div class="gercek">Gerçekte: Ocean Reef Club Airport, 60 Barracuda Ln, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1554">Wild Hog Airfield</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L345">VCIA Control Tower</a><small>Vice City International Airport</small></div><div class="gercek">Gerçekte: FAA Miami ATCT (MIA), 6400 NW 22nd St, Miami, FL 33122, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1566">Sundown Private Airfield</a><small>Sundown, Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1561">Henry J Edwards Airport</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: Cedar Key Airport, 1 SW Airport Rd, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3764">Wild Hog Airfield ATC Tower</a><small>Wild Hog Airfield, Wild Hog Point</small></div><div class="gercek">Gerçekte: 5001 US-17, Bartow, FL 33830, USA</div></div>
+</div>
+<h2 id="Marinalar">Marinalar</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L1427">Boat Ramp</a><small>Abismo Key</small></div><div class="gercek">Gerçekte: 33767 Jimmy Buffett Mem Hwy, Big Pine Key, FL 33043, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1782">Adı bilinmeyen yer</a><small>Buckskin</small></div><div class="gercek">Gerçekte: Miccosukee Airboat Rides, Mile Marker 36, US-41, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1728">Pier</a><small>Capri</small></div><div class="gercek">Gerçekte: Naples Pier, 25 12th Ave S, Naples, FL 34102, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2884">Adı bilinmeyen yer</a> <small>(doğrulanmadı)</small><small>Goose Key</small></div><div class="gercek">Gerçekte: 7001 Shrimp Rd, Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L333">Adı bilinmeyen yer</a><small>Key Lento</small></div><div class="gercek">Gerçekte: IslaMarina, 85920 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L326">Brian&#x27;s Boat Works &amp; Marina</a> <small>(girilebilir)</small><small>Key Lento</small></div><div class="gercek">Gerçekte: Marina Club at Blackwater Sound, 103950 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3269">Brian&#x27;s Marina Boat Racks</a><small>Key Lento</small></div><div class="gercek">Gerçekte: 4JV2+8P6 Key Largo, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1421">Brian&#x27;s Marina Workshop</a><small>Key Lento</small></div><div class="gercek">Gerçekte: 103900 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4394">Island Dreams Boat Charters</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L322">Dry Dock</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L945">Pier</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L946">Pier</a><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: 7933+9JF Lynn Haven, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L4803">Shoreman Shipbuilding &amp; Boatyard</a><small>Southwind</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2995">Adı bilinmeyen yer</a><small>Vice Beach</small></div><div class="gercek">Gerçekte: RRXM+XV9 Miami, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5125">The Dock</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L120">Vice Beach Marina</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">Gerçekte: Miami Beach Marina, 300 Alton Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1149">Adı bilinmeyen yer</a><small>Bayside, Vice City</small></div><div class="gercek">Gerçekte: Venetian Marina &amp; Yacht Club, 1635 N Bayshore Dr, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2525">Marina</a><small>Peacock Bay, Vice City</small></div><div class="gercek">Gerçekte: Dinner Key Marina, SW 27th Ave, Miami, FL 33133, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2352">Perfecto Boatyard &amp; Marina</a> <small>(girilebilir)</small><small>Little Cuba, Vice City</small></div><div class="gercek">Gerçekte: 1270 NW 11th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L567">Vice City Marina</a><small>Shoreline, Vice City</small></div><div class="gercek">Gerçekte: QRH7+FXC Miami, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L724">Captain&#x27;s Pier</a> <small>(girilebilir)</small><small>Watson Bay</small></div><div class="gercek">Gerçekte: 390 Dock St, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L619">Marina</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: 4XP9+8WH Cedar Key, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L5226">Royal Bay Marina</a><small>Watson Bay</small></div><div class="gercek">Gerçekte: CK Marina, 12780 FL-24, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Tren ve Metro">Tren ve Metro</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="./#yer=L591">Ambrosia Station</a> <small>(doğrulanmadı)</small><small>Ambrosia</small></div><div class="gercek">Gerçekte: Orlando Station, 1400 Sligh Blvd, Orlando, FL 32806, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2028">Train Station?</a> <small>(doğrulanmadı)</small><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L672">Train Bridge</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1878">Train Station</a><small>Sweetbay Rd, Capri</small></div><div class="gercek">Gerçekte: Lakeland Train Station, 600 Lake Mirror Dr, Lakeland, FL 33801, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3149">Train Station</a><small>Draper Island</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2467">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2805">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2881">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2882">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1826">Train Tunnel</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2187">Train Tunnel</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3332">Train Bridge</a><small>Leonard County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1917">Adı bilinmeyen yer</a> <small>(doğrulanmadı)</small><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2104">Grayson Train Station</a><small>Grayson, Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1531">Train Tunnel</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2244">Train Tunnel</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1916">Train Station</a> <small>(doğrulanmadı)</small><small>Millport</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L538">Port Gellhorn Train Station</a><small>Port Gellhorn</small></div><div class="gercek">Gerçekte: Waldo Amtrak Station, Waldo, FL 32694, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1279">Adı bilinmeyen yer</a> <small>(doğrulanmadı, girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Government Center Station, 111 NW 1st St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1698">Downtown Metro Station</a> <small>(girilebilir)</small><small>NE 5th St, Downtown, Vice City</small></div><div class="gercek">Gerçekte: Miami Worldcenter Station, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L197">Fleeca Field Metro Station</a> <small>(girilebilir)</small><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3148">Metro Mover Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L720">Metro Station</a> <small>(girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: First Street Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L746">Metro Station</a> <small>(doğrulanmadı)</small><small>Catalan Blvd, Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2911">Metro Station</a> <small>(girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Tenth Street Promenade Station, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3145">Metro Station</a> <small>(girilebilir)</small><small>Peacock Bay, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3205">Metro Station</a><small>Crosstown, Vice City</small></div><div class="gercek">Gerçekte: School Board Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L218">VCIA Metro Mover Station</a> <small>(girilebilir)</small><small>Salton, Vice City</small></div><div class="gercek">Gerçekte: Miami International Airport Station, 3861 NW 21st St, Miami, FL 33142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3147">VCIA Metro Station</a> <small>(girilebilir)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L3146">VCIA Train Station</a> <small>(girilebilir)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L441">Vice City Arts Center Metro Station</a> <small>(girilebilir)</small><small>Downtown, Vice City</small></div><div class="gercek">Gerçekte: Adrienne Arsht Metromover Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1274">Adı bilinmeyen yer</a> <small>(doğrulanmadı)</small><small>Vice City International Airport</small></div><div class="gercek">Gerçekte: MIA Mover Station, Doral, FL 33126, USA</div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L2029">Train Station?</a> <small>(doğrulanmadı)</small><small>Vice-Dale County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="./#yer=L1915">Train Station</a> <small>(doğrulanmadı)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+</div>
+<footer>Yer verisi: <a href="https://map.gtadb.org">gtadb.org</a> ve katkıda bulunanlar; koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ikisi de <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Bu site Rockstar Games ve Take-Two Interactive ile bağlantılı değildir; Grand Theft Auto, Take-Two Interactive Software, Inc.'nin ticari markasıdır.<br>Son güncelleme: 03.12.2026. <a href="https://gtarota.com">gtarota.com</a></footer>
+</main></body></html>

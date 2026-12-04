@@ -76,7 +76,8 @@ html, body { margin: 0; height: 100%; background: var(--zemin); color: var(--yaz
 #sonuclar small { display: block; color: var(--soluk); }
 
 /* --- panel: telefonda alttan, genis ekranda yandan ----------------------- */
-#panel { position: fixed; z-index: 1100; display: flex; flex-direction: column; overflow: hidden;
+#panel { position: fixed; z-index: 1100; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   left: 0; right: 0; bottom: 0; max-height: 78vh; transform: translateY(105%);
   padding-bottom: env(safe-area-inset-bottom); }
 #panel.acik { transform: none; }
@@ -91,6 +92,22 @@ body.hazir #panel { transition: transform .25s ease; }
 .marka .ust { font-size: 26px; letter-spacing: .04em; }
 .marka .alt { display: block; font-size: 13px; letter-spacing: .32em; margin-top: 4px;
   background: var(--gecis); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* Sayfalar menusu ve Instagram seridi (panelin ustu) */
+.menu { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px 16px 4px; }
+.menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; text-decoration: none; color: var(--yazi);
+  font-family: var(--hud); font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase;
+  background: rgba(255,255,255,.04); border: 1px solid var(--kenar);
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
+.menu a b { display: grid; place-items: center; min-width: 26px; height: 26px; font-size: 14px; color: var(--zemin);
+  background: var(--gecis); border-radius: 4px; letter-spacing: 0; }
+.menu a:hover { border-color: var(--camgobegi); color: var(--camgobegi); }
+.insta { display: flex; align-items: center; gap: 10px; margin: 4px 16px 6px; padding: 9px 12px; text-decoration: none;
+  color: #fff; font-family: var(--hud); font-weight: 700; font-size: 15px; letter-spacing: .06em;
+  background: linear-gradient(90deg, rgba(255,79,178,.28), rgba(139,92,246,.28)); border: 1px solid rgba(255,79,178,.5); }
+.insta span { flex: 1; text-transform: uppercase; }
+.insta b { color: var(--camgobegi); }
+.telif { flex-basis: 100%; margin: 2px 0 0; font-size: 11px; color: var(--soluk); line-height: 1.5; }
+.telif a { color: var(--camgobegi); }
 .ilerleme { margin: 8px 16px 6px; padding: 10px 12px; background: rgba(62,230,255,.06);
   border: 1px solid rgba(62,230,255,.18); }
 .ilerleme-ust { display: flex; justify-content: space-between; font-family: var(--hud); font-weight: 600;
@@ -107,7 +124,8 @@ body.hazir #panel { transition: transform .25s ease; }
   font-family: var(--hud); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase;
   clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
 .tusler button:hover, .panel-alt button:hover, .panel-alt .dugme:hover { border-color: var(--camgobegi); color: var(--camgobegi); }
-#kategoriler { overflow-y: auto; padding: 0 8px 8px; flex: 1; -webkit-overflow-scrolling: touch; }
+/* Panelin tamami kayar; menu eklenince ayri kayan liste sifir yukseklige sikisiyordu. */
+#kategoriler { padding: 0 8px 8px; flex: none; }
 .bolum { display: flex; align-items: center; gap: 10px; margin: 16px 8px 6px; font-family: var(--hud); font-weight: 700;
   font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--camgobegi); }
 .bolum::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(62,230,255,.5), transparent); }

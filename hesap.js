@@ -8,7 +8,9 @@
 const SURUM = "13.3.0";
 const AYAR = {
   apiKey: "AIzaSyCNhTsNGG1pDBL86sP_JMJwdaIcjt2NnkQ",
-  authDomain: "gtarota-ccd36.firebaseapp.com",
+  // Giris kendi alan adimizdan: Google ekraninda "gtarota.com" yazsin. Yardimci dosyalar
+  // /__/auth/ altinda (Firebase'in "self-host helper code" yontemi).
+  authDomain: "gtarota.com",
   projectId: "gtarota-ccd36",
   storageBucket: "gtarota-ccd36.firebasestorage.app",
   messagingSenderId: "1004300194987",

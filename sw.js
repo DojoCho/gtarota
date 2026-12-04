@@ -1,7 +1,7 @@
 /* Cevrimdisi calisma. Uygulama kabugu kurulumda onbellege alinir; karolar
  * ilk gorulduklerinde saklanir, boylece bakilan bolgeler internetsiz de acilir.
  * Surum degisince (KABUK) eski onbellek silinir. */
-var KABUK = "gta6tr-kabuk-v12";
+var KABUK = "gta6tr-kabuk-v13";
 var KAROLAR = "gta6tr-karolar-v1";
 var DOSYALAR = ["./", "index.html", "stil.css", "uygulama.js", "manifest.webmanifest",
   "simgeler.js", "hesap.js", "vendor/fonts/rajdhani.css", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
@@ -23,6 +23,8 @@ self.addEventListener("activate", function (e) {
 self.addEventListener("fetch", function (e) {
   var url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) { return; }
+  // Firebase giris yardimcilari (/__/auth/) onbellege girmez.
+  if (url.pathname.indexOf("/__/") === 0) { return; }
   if (url.pathname.indexOf("/karolar/") >= 0) {
     // Karolar degismez: once onbellek.
     e.respondWith(caches.open(KAROLAR).then(function (c) {

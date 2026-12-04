@@ -41,6 +41,8 @@
   }
   function kaydet() {
     try { localStorage.setItem(ANAHTAR, JSON.stringify(durum)); } catch (e) { }
+    // Giris yapilmissa hesap.js ilerlemeyi hesaba da yazar.
+    if (window.gtaRota && window.gtaRota.kaydedildi) { window.gtaRota.kaydedildi(); }
   }
 
   // --- harita -----------------------------------------------------------------
@@ -569,6 +571,29 @@
     clearTimeout(bildirimSure);
     bildirimSure = setTimeout(function () { b.hidden = true; }, 2600);
   }
+
+  // --- hesap.js icin arayuz ---------------------------------------------------
+  // Hesaptan gelen ilerleme yereldekiyle birlestirilir (bulunanlar ve kendi
+  // isaretler birlesim kumesi); hicbir cihazdaki ilerleme kaybolmaz.
+  window.gtaRota = {
+    durum: function () { return durum; },
+    birlestir: function (uzak) {
+      var degisti = false;
+      (uzak.bulunan || []).forEach(function (i) {
+        if (i && !durum.bulunan[i]) { durum.bulunan[i] = 1; degisti = true; }
+      });
+      (uzak.isaretler || []).forEach(function (m) {
+        if (!durum.isaretler.some(function (x) { return x.i === m.i; })) {
+          m.kendi = true; m.k = KENDI;
+          durum.isaretler.push(m); kimlikle[m.i] = m; degisti = true;
+        }
+      });
+      if (degisti) { kaydet(); ciz(); panelSayilari(); }
+      return degisti;
+    },
+    bildir: function (m) { bildir(m); },
+    kaydedildi: null
+  };
 
   // --- cevrimdisi -------------------------------------------------------------
   if ("serviceWorker" in navigator) {

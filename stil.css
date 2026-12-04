@@ -110,6 +110,23 @@ body.hazir #panel { transition: transform .25s ease; }
 .telif a { color: var(--camgobegi); }
 .ilerleme { margin: 8px 16px 6px; padding: 10px 12px; background: rgba(62,230,255,.06);
   border: 1px solid rgba(62,230,255,.18); }
+/* Hesap (giris) kutusu, ilerleme kutusunun icinde */
+.hesap { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(62,230,255,.15); font-size: 13px; }
+.hesap-not { margin: 0 0 8px; color: var(--soluk); line-height: 1.45; }
+.hesap-dugmeler { display: flex; gap: 6px; }
+.hesap button, .hesap-form button { flex: 1; padding: 8px 6px; border: 1px solid var(--kenar); background: rgba(255,255,255,.05);
+  color: var(--yazi); cursor: pointer; font-family: var(--hud); font-weight: 700; font-size: 13px; letter-spacing: .06em;
+  text-transform: uppercase; }
+.hesap button.google { background: var(--gecis); border-color: transparent; color: #fff; }
+.hesap button:hover { border-color: var(--camgobegi); }
+.hesap-form { display: flex; gap: 6px; }
+.hesap-form input { flex: 2; min-width: 0; padding: 8px; background: rgba(0,0,0,.3); border: 1px solid var(--kenar);
+  color: var(--yazi); font-size: 14px; }
+.hesap .hesap-geri { margin-top: 6px; width: 100%; background: none; border: none; color: var(--soluk); }
+.hesap-acik { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; color: var(--yazi); }
+.hesap-acik small { display: block; color: var(--soluk); }
+.hesap-acik .tik { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: var(--zemin);
+  background: var(--camgobegi); font-weight: 700; }
 .ilerleme-ust { display: flex; justify-content: space-between; font-family: var(--hud); font-weight: 600;
   font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
 .ilerleme-ust #yuzde { color: var(--camgobegi); }

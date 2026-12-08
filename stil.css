@@ -84,7 +84,8 @@ html, body { margin: 0; height: 100%; background: var(--zemin); color: var(--yaz
 body.hazir #panel { transition: transform .25s ease; }
 /* Panel kaydirma cubugu: ince, temaya uygun (varsayilan beyaz cubuk yerine) */
 /* Kaydirma ic kutuda: cercevenin kose suslari panelin kendisinde sabit kalsin, icerikle kaymasin */
-.panel-ic { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain;
+/* Ustten ve alttan pay: kaydirma cubugu kose suslarina degmesin */
+.panel-ic { flex: 1; min-height: 0; margin: 12px 4px 12px 0; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch; }
 .panel-ic { scrollbar-width: thin; scrollbar-color: rgba(255,79,178,.55) transparent; }
 .panel-ic::-webkit-scrollbar { width: 6px; }
@@ -96,7 +97,7 @@ body.hazir #panel { transition: transform .25s ease; }
     transform: translateX(-110%); }
   #panel.acik { transform: none; }
 }
-.panel-bas { display: flex; justify-content: space-between; align-items: flex-start; padding: 16px 16px 6px; }
+.panel-bas { display: flex; justify-content: space-between; align-items: flex-start; padding: 4px 12px 6px 16px; }
 .marka { font-family: var(--hud); font-weight: 700; line-height: 1; }
 .marka .ust { font-size: 26px; letter-spacing: .04em; }
 .marka .alt { display: block; font-size: 13px; letter-spacing: .32em; margin-top: 4px;
@@ -104,7 +105,7 @@ body.hazir #panel { transition: transform .25s ease; }
 /* Dil secici: TR / EN / ES */
 .panel-bas { position: relative; }
 /* Dil secici basligin ilk satiri hizasinda durur; alt baslik altindan tasabilsin diye akistan cikar */
-.dil { position: absolute; top: 16px; right: 58px; display: flex; border: 1px solid rgba(255,79,178,.45); background: rgba(18,8,31,.85); }
+.dil { position: absolute; top: 4px; right: 54px; display: flex; border: 1px solid rgba(255,79,178,.45); background: rgba(18,8,31,.85); }
 .dil button { background: transparent; color: var(--yazi); border: 0; padding: 6px 8px; cursor: pointer;
   font-family: var(--hud); font-weight: 700; font-size: 12px; letter-spacing: .08em; opacity: .6; }
 .dil button + button { border-left: 1px solid rgba(255,79,178,.3); }

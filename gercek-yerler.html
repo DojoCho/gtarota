@@ -29,7 +29,9 @@ nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:
 nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
 nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
 nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
-a { color:var(--camgobegi); }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
 h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
 h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
 h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;

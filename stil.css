@@ -277,3 +277,8 @@ body.isaret-modu #harita { cursor: crosshair; }
 .yer .islem button[data-is="sil"]:hover { border-color: #ff3b3b; color: #ff6b6b; box-shadow: inset 0 0 14px rgba(255,40,40,.4); }
 .yer .foto-sekme button:hover { color: #fff; border-color: var(--renk); }
 .leaflet-container a.leaflet-popup-close-button:hover { color: var(--camgobegi); background: transparent; }
+/* Metin icindeki baglantilar (kunye, telif, kartlar, harita alt bilgisi): uzerine gelince pembeye doner */
+.panel-alt a, .yer .gercek a, .leaflet-control-attribution a, .hesap a {
+  transition: color .15s ease, text-shadow .15s ease, text-decoration-color .15s ease; text-underline-offset: 2px; }
+.panel-alt a:hover, .yer .gercek a:hover, .leaflet-control-attribution a:hover, .hesap a:hover {
+  color: var(--pembe); text-decoration-color: var(--pembe); text-shadow: 0 0 10px rgba(255,79,178,.55); }

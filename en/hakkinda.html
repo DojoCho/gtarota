@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | GTA Rota</title>
+<meta name="description" content="About GTA Rota: sources, licenses, privacy.">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/en/hakkinda.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/hakkinda.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/hakkinda.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/hakkinda.html">
+<link rel="stylesheet" href="../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../?lang=en">← Map</a><a href="tuyolar.html">Tips</a><a href="hizmetler.html">Services</a><a href="gercek-yerler.html">Real places</a><a href="hakkinda.html" class="aktif">About</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../hakkinda.html" hreflang="tr">TR</a><a href="../en/hakkinda.html" hreflang="en" class="aktif">EN</a><a href="../es/hakkinda.html" hreflang="es">ES</a></span></nav>
+<h1>About</h1>
+<p>GTA Rota is a free companion for GTA 6 players, with no account required. It started as a Turkish map
+and is now also available in English.</p>
+<h2>What you can do</h2>
+<ul>
+<li>Show, hide and search more than 5,600 places in Leonida by category.</li>
+<li>Mark the places you've found and, if you like, hide them from the map.</li>
+<li>Add things we have no data for (hidden item spots, your own notes) as your own markers.</li>
+<li>Back up your progress to a file and restore it on another device.</li>
+<li>On your phone, tap "Add to Home Screen" in your browser's share menu and it opens like an app;
+areas you've already viewed stay visible offline.</li>
+</ul>
+<h2>Privacy and personal data</h2>
+<p><b>Without signing in:</b> Your progress stays only on your own device, in your browser's storage; nothing
+is sent to us.</p>
+<p><b>If you sign in (optional):</b> When you sign in with Google or an email link, we store your email address,
+your Google name and your map progress (places you've found and your own markers). The only purpose is to keep
+your progress the same across devices. The data is kept on Google Firebase, on servers in Europe;
+it is not shared with anyone or sold, and you won't get emails you didn't ask for. Choosing <b>Delete account</b>
+in the panel permanently deletes your account and your progress. For questions and requests under applicable data
+protection laws (KVKK / GDPR):
+<a href="mailto:gtarotatr@gmail.com">gtarotatr@gmail.com</a>.</p>
+<p><b>Visit statistics:</b> To see how many people visit which page, we use the cookie-free
+<a href="https://www.goatcounter.com">GoatCounter</a>. Your identity, IP address and cookies are not stored;
+only aggregate information such as page, country and browser type is kept.</p>
+<h2 id="youtube">YouTube API Services</h2>
+<p>GTA Rota uses YouTube API Services. Our internal upload tool, used only by the owner of the GTA Rota
+YouTube channel, uploads our own videos to our own channel and reads our own channel statistics. It does not
+access, store or share any other user's YouTube data. By using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time at
+<a href="https://security.google.com/settings/security/permissions">Google security settings</a>.
+Contact: <a href="mailto:gtarotatr@gmail.com">gtarotatr@gmail.com</a>.</p>
+<h2 id="kosullar">Terms of Service</h2>
+<p>GTA Rota is a free fan website provided "as is", without warranty. Map and guide content is for
+personal use. Our internal YouTube upload tool is used only by the channel owner to publish our own videos to
+our own channel (YouTube @gtarota); it is not offered to third parties. Use of YouTube API Services is subject to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Contact:
+<a href="mailto:gtarotatr@gmail.com">gtarotatr@gmail.com</a>.</p>
+<h2>Sources and licenses</h2>
+<ul>
+<li><b>Place data:</b> "GTA VI Landmarks Data":
+<a href="https://map.gtadb.org">gtadb.org</a> and contributors,
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Changes we made: categories were translated and grouped, editor tags were removed,
+and entries without an in-game location were left off the map.</li>
+<li><b>Collectibles, activities and robbery spots:</b> "Map data from Open GTA 6 Map (fbritoferreira)",
+<a href="https://github.com/fbritoferreira/gta6">github.com/fbritoferreira/gta6</a>,
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Changes we made: only location, name and type were taken; description texts and screenshots were not
+taken; types were translated; place and service types (shops, food, transport) were not taken
+to avoid duplicates. These points are community data and are marked as "Community data" on the map.</li>
+<li><b>Map image:</b> Yanis GTA VI Community Map v18, as "GTA VI Map Tiles" via
+<a href="https://map.gtadb.org">gtadb.org</a>,
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Change we made: the legend panel on the right side of the map was cropped. On the site it opens with the "Drawn map" option.</li>
+<li><b>Game map:</b> the default base layer is based on the game's own map and belongs to Rockstar Games.
+It is displayed via <a href="https://map.gtadb.org">gtadb.org</a>.</li>
+<li><b>Photos:</b> the "In game" and "In real life" photos of places come from gtadb.org and its contributors.
+In-game images belong to Rockstar Games; real-life photos belong to their owners.</li>
+<li><b>Map software:</b> <a href="https://leafletjs.com">Leaflet</a> (BSD-2-Clause).</li>
+</ul>
+<h2>Independence</h2>
+<p>This site is a fan project. It is not affiliated with or endorsed by Rockstar Games or
+Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive Software, Inc.
+The game map and in-game images belong to Rockstar Games; they are shown as part of a non-commercial fan
+project to help players find their way. They will be removed at the rights holder's request.</p>
+<h2>Contact</h2>
+<p>For a wrong location or a suggestion: <a href="https://instagram.com/gtarotatr">Instagram: @gtarotatr</a></p>
+
+<footer>Place data: <a href="https://map.gtadb.org">gtadb.org</a> and contributors; collectibles and activities: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); both <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This site is not affiliated with Rockstar Games or Take-Two Interactive; Grand Theft Auto is a trademark of Take-Two Interactive Software, Inc.<br>Last updated: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · An <a href="https://alitechit.com">AliTechIT</a> project. Site design and code: all rights reserved.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

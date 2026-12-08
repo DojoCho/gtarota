@@ -7,6 +7,9 @@
 <meta name="description" content="GTA 6 Türkçe interaktif harita. Leonida ve Vice City'deki 5.600'den fazla yer, oyundan ve gerçek hayattan fotoğraflar, sığınaklar, silahçılar, Pay'n'Spray, bankalar ve oyundaki yerlerin gerçek hayattaki karşılıkları. Bulduklarını işaretle, kendi işaretini ekle.">
 <meta name="theme-color" content="#14081f">
 <link rel="canonical" href="https://gtarota.com/">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/?lang=en">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/?lang=es">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="simge-192.png">
 <link rel="apple-touch-icon" href="simge-192.png">
@@ -20,40 +23,41 @@
 </head>
 <body>
 <div id="acilis" aria-hidden="true">
-  <div class="logo">GTA ROTA<b>GTA 6 TÜRKÇE HARİTA</b></div>
-  <div class="yuk">LEONIDA YÜKLENİYOR</div>
+  <div class="logo">GTA ROTA<b data-t="alt">GTA 6 TÜRKÇE HARİTA</b></div>
+  <div class="yuk" data-t="yukleniyor">LEONIDA YÜKLENİYOR</div>
   <div class="cubuk"><i></i></div>
 </div>
-<div id="harita" aria-label="GTA 6 Leonida haritası"></div>
+<div id="harita" aria-label="GTA 6 Leonida haritası" data-t-aria="harita_aria"></div>
 <div id="doku" aria-hidden="true"></div>
 
 <header id="ust">
-  <button id="panelAc" class="yuvarlak" aria-label="Menü ve filtreler">☰</button>
+  <button id="panelAc" class="yuvarlak" aria-label="Menü ve filtreler" data-t-aria="menu">☰</button>
   <div class="arama">
-    <input id="ara" type="search" placeholder="Ara: gun shop, safehouse, banka, Vice Beach..." autocomplete="off">
+    <input id="ara" type="search" placeholder="Ara: gun shop, safehouse, banka, Vice Beach..." data-t-ph="ara" autocomplete="off">
     <ul id="sonuclar" class="cerceve" hidden></ul>
   </div>
-  <button id="isaretModu" class="yuvarlak" aria-label="Kendi işaretini ekle" title="Kendi işaretini ekle">＋</button>
+  <button id="isaretModu" class="yuvarlak" aria-label="Kendi işaretini ekle" title="Kendi işaretini ekle" data-t-aria="isaret_ekle" data-t-title="isaret_ekle">＋</button>
 </header>
 
-<aside id="panel" class="cerceve" aria-label="Filtreler">
+<aside id="panel" class="cerceve" aria-label="Filtreler" data-t-aria="filtreler">
   <div class="panel-bas">
-    <h1 class="marka"><span class="ust">GTA ROTA</span><span class="alt">GTA 6 TÜRKÇE HARİTA</span></h1>
-    <button id="panelKapat" class="yuvarlak kucuk" aria-label="Kapat">✕</button>
+    <h1 class="marka"><span class="ust">GTA ROTA</span><span class="alt" data-t="alt">GTA 6 TÜRKÇE HARİTA</span></h1>
+    <div id="dilSecici" class="dil" role="group" aria-label="Dil / Language"></div>
+    <button id="panelKapat" class="yuvarlak kucuk" aria-label="Kapat" data-t-aria="kapat">✕</button>
   </div>
-  <nav class="menu" aria-label="Sayfalar">
-    <a href="tuyolar.html"><b>34</b>Tüyolar</a>
-    <a href="hizmetler.html"><b>⌖</b>Hizmetler</a>
-    <a href="gercek-yerler.html"><b>⇄</b>Gerçek yerler</a>
-    <a href="hakkinda.html"><b>i</b>Hakkında</a>
+  <nav class="menu" aria-label="Sayfalar" data-t-aria="sayfalar">
+    <a href="tuyolar.html" data-sayfa="tuyolar.html"><b>34</b><span data-t="tuyolar">Tüyolar</span></a>
+    <a href="hizmetler.html" data-sayfa="hizmetler.html"><b>⌖</b><span data-t="hizmetler">Hizmetler</span></a>
+    <a href="gercek-yerler.html" data-sayfa="gercek-yerler.html"><b>⇄</b><span data-t="gercek_yerler">Gerçek yerler</span></a>
+    <a href="hakkinda.html" data-sayfa="hakkinda.html"><b>i</b><span data-t="hakkinda">Hakkında</span></a>
   </nav>
   <a class="insta" href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>
-    <span>Instagram'da takip et</span><b>@gtarotatr</b>
+    <span data-t="insta">Instagram'da takip et</span><b>@gtarotatr</b>
   </a>
   <a class="insta yt" href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>
-    <span>YouTube'da abone ol</span><b>@gtarota</b>
+    <span data-t="yt">YouTube'da abone ol</span><b>@gtarota</b>
   </a>
   <div class="ilerleme">
     <div class="ilerleme-ust"><span id="ilerleme">0 / 0 bulundu</span><span id="yuzde">%0</span></div>
@@ -61,24 +65,24 @@
     <div id="hesap" class="hesap"></div>
   </div>
   <div class="anahtarlar">
-    <label><input type="checkbox" id="bulunanGizle"> Bulduklarımı gizle</label>
-    <label><input type="checkbox" id="dogrulanmisSadece"> Yalnız doğrulanmış yerler</label>
+    <label><input type="checkbox" id="bulunanGizle"> <span data-t="bulunanlari_gizle">Bulduklarımı gizle</span></label>
+    <label><input type="checkbox" id="dogrulanmisSadece"> <span data-t="dogrulanmis">Yalnız doğrulanmış yerler</span></label>
   </div>
   <div class="tusler">
-    <button id="hepsiAc">Hepsini aç</button>
-    <button id="hepsiKapat">Hepsini kapat</button>
+    <button id="hepsiAc" data-t="hepsini_ac">Hepsini aç</button>
+    <button id="hepsiKapat" data-t="hepsini_kapat">Hepsini kapat</button>
   </div>
   <div id="kategoriler"></div>
   <div class="panel-alt">
-    <button id="disaAktar">İlerlemeyi yedekle</button>
-    <label class="dugme">Yedekten yükle<input type="file" id="iceAktar" accept="application/json" hidden></label>
-    <p class="kunye">
+    <button id="disaAktar" data-t="yedekle">İlerlemeyi yedekle</button>
+    <label class="dugme"><span data-t="yedekten">Yedekten yükle</span><input type="file" id="iceAktar" accept="application/json" hidden></label>
+    <p class="kunye" data-t-html="kunye">
       Harita: oyunun haritası (Rockstar Games) ve Yanis GTA VI Community Map v18 · Yerler ve fotoğraflar: <a href="https://map.gtadb.org" target="_blank" rel="noopener">gtadb.org</a> ve katkıda bulunanlar ·
       Koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira) ·
       <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" target="_blank" rel="noopener">CC BY 4.0</a>.
       Rockstar Games ile bağlantımız yoktur.
     </p>
-    <p class="telif">© 2026 GTA Rota · Bir <a href="https://alitechit.com" target="_blank" rel="noopener">AliTechIT</a> projesidir.
+    <p class="telif" data-t-html="telif">© 2026 GTA Rota · Bir <a href="https://alitechit.com" target="_blank" rel="noopener">AliTechIT</a> projesidir.
       Site tasarımı ve kodu: tüm hakları saklıdır. Harita ve veriler, kaynaklarında belirtilen lisanslarla kullanılır.</p>
   </div>
 </aside>
@@ -86,6 +90,7 @@
 <div id="bildirim" class="cerceve" role="status" hidden></div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="dil.js"></script>
 <script src="simgeler.js"></script>
 <script src="uygulama.js"></script>
 <script type="module" src="hesap.js"></script>

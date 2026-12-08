@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consejos de GTA 6: 34 Cosas que el Juego No Te Cuenta | GTA Rota</title>
+<meta name="description" content="Consejos de GTA 6: dinero, escapar de la policía, Jason y Lucia, atracos, vehículos, mecánicas ocultas. Cada consejo tiene fuentes y está verificado.">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/es/tuyolar.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/tuyolar.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/tuyolar.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/tuyolar.html">
+<link rel="stylesheet" href="../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../?lang=es">← Mapa</a><a href="tuyolar.html" class="aktif">Consejos</a><a href="hizmetler.html">Servicios</a><a href="gercek-yerler.html">Lugares reales</a><a href="hakkinda.html">Acerca de</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../tuyolar.html" hreflang="tr">TR</a><a href="../en/tuyolar.html" hreflang="en">EN</a><a href="../es/tuyolar.html" hreflang="es" class="aktif">ES</a></span></nav>
+<h1>Consejos de <span>GTA 6</span></h1>
+<p class="giris">34 cosas que el juego no te cuenta. Cada consejo se verificó en al menos dos fuentes fiables y está escrito con nuestras propias palabras; las fuentes están debajo de cada punto. Algunas cosas pueden cambiar con las actualizaciones; si ves un error, escríbenos.</p>
+<a class="dugme" href="../?lang=es">Abrir el mapa</a>
+<h2>Dinero y primeros días</h2><div class="liste">
+<div class="satir tuyo"><div>Al principio del juego no tienes cuenta bancaria; todo es en efectivo. La cuenta se abre con la misión &quot;Buck Me&quot; del capítulo 1.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+<div class="satir tuyo"><div>Si mueres (Wasted) o te arrestan (Busted), pierdes el efectivo que llevas encima. No te metas en trabajos arriesgados cargando mucho dinero.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6" rel="noopener nofollow">gtabase.com</a></small></div></div>
+<div class="satir tuyo"><div>Hasta que se abra el banco, puedes esconder el dinero bajo las tablas sueltas del suelo en el dormitorio de Jason.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a></small></div></div>
+<div class="satir tuyo"><div>Cuando el banco esté abierto, deposita tu efectivo a menudo: con la app BuckMe del teléfono o en un cajero automático. El dinero depositado no se pierde al morir.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6" rel="noopener nofollow">gtabase.com</a></small></div></div>
+<div class="satir tuyo"><div>Las inmersiones en busca de tesoros con Kenton en Key Lento son un ingreso sin riesgo al principio del juego. Te paga después de vender el tesoro, así que puede que tengas que esperar un poco.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-best-things-to-do-first" rel="noopener nofollow">redbull.com</a>, <a href="https://www.vice.com/en/article/gta-6-how-to-make-money-fast/" rel="noopener nofollow">vice.com</a></small></div></div>
+<div class="satir tuyo"><div>A partir del capítulo 2 puedes venderle a Moses los autos que robes.<br><small class="kaynak">Fuente: <a href="https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6" rel="noopener nofollow">gtabase.com</a>, <a href="https://www.vice.com/en/article/gta-6-how-to-make-money-fast/" rel="noopener nofollow">vice.com</a></small></div></div>
+<div class="satir tuyo"><div>También puedes vender un auto robado en Pay&#x27;n&#x27;Spray.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.vice.com/en/article/gta-6-how-to-make-money-fast/" rel="noopener nofollow">vice.com</a></small></div></div>
+</div>
+<h2>Policía y nivel de búsqueda</h2><div class="liste">
+<div class="satir tuyo"><div>La policía no sabe por sí sola dónde estás: alguien tiene que ver el delito, denunciarlo o tiene que sonar una alarma. Si escapas sin que te vean, tu nivel de búsqueda no sube.<br><small class="kaynak">Fuente: <a href="https://www.dexerto.com/wikis/gta-6/wanted-system-explained/" rel="noopener nofollow">dexerto.com</a>, <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a></small></div></div>
+<div class="satir tuyo"><div>Los pequeños íconos bajo las estrellas muestran lo que la policía sabe de ti: grabaciones de cámaras, que buscan a una pareja, tu ropa, tu arma, tu vehículo.<br><small class="kaynak">Fuente: <a href="https://www.dexerto.com/wikis/gta-6/wanted-system-explained/" rel="noopener nofollow">dexerto.com</a>, <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a></small></div></div>
+<div class="satir tuyo"><div>Cambiarte de ropa o ponerte o quitarte un sombrero o un pañuelo arruina la descripción que tiene la policía. Llevar ropa de repuesto en la cajuela ayuda muchísimo.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/" rel="noopener nofollow">dexerto.com</a>, <a href="https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide" rel="noopener nofollow">gtabase.com</a></small></div></div>
+<div class="satir tuyo"><div>Si la policía busca a una &quot;pareja&quot;, separar a Jason y Lucia quita ese ícono.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/wanted-system-explained/" rel="noopener nofollow">dexerto.com</a>, <a href="https://readdork.com/features/how-do-you-switch-between-jason-lucia" rel="noopener nofollow">readdork.com</a></small></div></div>
+<div class="satir tuyo"><div>Puedes enfundar y ocultar una pistola; las armas largas no se pueden ocultar, así que tienes que soltarlas o guardarlas en la cajuela.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide" rel="noopener nofollow">gtabase.com</a></small></div></div>
+<div class="satir tuyo"><div>Después de un robo, si destruyes la grabación de la cámara de seguridad en la trastienda, desaparece el ícono de la cámara.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.thegamer.com/grand-theft-auto-6-complete-robbery-guide/" rel="noopener nofollow">thegamer.com</a></small></div></div>
+<div class="satir tuyo"><div>En un auto detenido, mantén pulsado Círculo (B en Xbox) para agacharte detrás del volante. No sirve si la policía ya reconoce el vehículo.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about" rel="noopener nofollow">purexbox.com</a></small></div></div>
+</div>
+<h2>Jason y Lucia</h2><div class="liste">
+<div class="satir tuyo"><div>Mantén pulsado derecha en la cruceta para darle órdenes a tu compañero: que maneje, que te siga, que se separen, etc.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you" rel="noopener nofollow">pushsquare.com</a>, <a href="https://readdork.com/features/how-do-you-switch-between-jason-lucia" rel="noopener nofollow">readdork.com</a></small></div></div>
+<div class="satir tuyo"><div>Jason y Lucia tienen cada uno su propio &quot;perfil criminal&quot; con cinco niveles: Professional, Hardened, Violent, Psycho, Irredeemable. El último es permanente; si matas a demasiada gente, no hay vuelta atrás.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/criminal-profile-system/" rel="noopener nofollow">dexerto.com</a></small></div></div>
+</div>
+<h2>Guardado y casa segura</h2><div class="liste">
+<div class="satir tuyo"><div>Si duermes en la casa de Jason, el tiempo avanza y puedes elegir a qué hora del día despertarte.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a></small></div></div>
+</div>
+<h2>Armas</h2><div class="liste">
+<div class="satir tuyo"><div>Las armas que compras en Ammu-Nation no se pierden al morir; las recuperas de la cajuela o del armario de armas. Las que recoges del suelo no son permanentes.<br><small class="kaynak">Fuente: <a href="https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide" rel="noopener nofollow">gtabase.com</a>, <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a></small></div></div>
+</div>
+<h2>Vehículos y garajes</h2><div class="liste">
+<div class="satir tuyo"><div>Escanea un auto con la app WAiNK del teléfono para ver su sistema de seguridad, su valor de venta y la tarifa de registro. Revísalo antes de robarlo.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6" rel="noopener nofollow">gtabase.com</a></small></div></div>
+<div class="satir tuyo"><div>Para quedarte un auto de forma permanente tienes que registrarlo en Pay&#x27;n&#x27;Spray. La tarifa depende del valor del auto y necesitas un lugar de estacionamiento libre.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+<div class="satir tuyo"><div>Puedes hacer que te traigan tu auto registrado, pagando una tarifa, con la app Scooter Bros del teléfono.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+<div class="satir tuyo"><div>Después de salir de Key Lento puedes comprar un garaje; guarda vehículos gratis. Los garajes extra se compran en la app Vice City Real Estate del teléfono.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+<div class="satir tuyo"><div>Si pulsas dos veces rápido el botón para bajarte del vehículo (Triángulo / Y), el motor sigue encendido y puedes volver a subirte al instante cuando huyes.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about" rel="noopener nofollow">purexbox.com</a></small></div></div>
+</div>
+<h2>Teléfono y transporte</h2><div class="liste">
+<div class="satir tuyo"><div>No hay viaje rápido con teletransporte en el mapa. Pides un vehículo con RydeMe; saltarte el trayecto cuesta 100 dólares extra.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+<div class="satir tuyo"><div>El teléfono se abre con arriba en la cruceta y ahí ves la hora del juego. Algunas tiendas cierran de noche, algunas misiones solo están disponibles a ciertas horas y el comportamiento de la policía también cambia según la hora.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a></small></div></div>
+</div>
+<h2>Robos</h2><div class="liste">
+<div class="satir tuyo"><div>Pasa el cursor sobre un punto de robo en el mapa para ver su nivel de seguridad. Haz los lugares de seguridad baja en solitario y los de seguridad media o alta con tu compañero.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://readdork.com/features/how-do-you-switch-between-jason-lucia" rel="noopener nofollow">readdork.com</a></small></div></div>
+<div class="satir tuyo"><div>Cada personaje puede cargar como máximo dos bolsas de botín; puedes lanzarle las bolsas a tu compañero.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://readdork.com/features/how-do-you-switch-between-jason-lucia" rel="noopener nofollow">readdork.com</a></small></div></div>
+<div class="satir tuyo"><div>La combinación de la caja fuerte suele estar dentro del lugar, a menudo escrita en una nota adhesiva. El modo Focus te ayuda a encontrarla; si no la encuentras, una bomba adhesiva también sirve.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.thegamer.com/grand-theft-auto-6-complete-robbery-guide/" rel="noopener nofollow">thegamer.com</a></small></div></div>
+<div class="satir tuyo"><div>Vende lo que robes (drogas, joyas, dinero marcado) a los peristas (fences). Cada perista paga mejor por distintos tipos de mercancía; revisa la categoría Peristas del mapa.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.thegamer.com/grand-theft-auto-6-complete-robbery-guide/" rel="noopener nofollow">thegamer.com</a></small></div></div>
+</div>
+<h2>Mecánicas que el juego no te explica</h2><div class="liste">
+<div class="satir tuyo"><div>Pulsa los dos sticks a la vez (L3 + R3) para activar el modo Focus: resalta con colores a los enemigos, los objetos interactivos y el dinero. En las puertas, blanco significa que puedes entrar y rojo que tiene alarma.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/best-console-settings/" rel="noopener nofollow">dexerto.com</a></small></div></div>
+<div class="satir tuyo"><div>Si alimentas a Dolores, la serpiente de Jason, obtienes un pequeño impulso de Focus al principio del juego.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a></small></div></div>
+<div class="satir tuyo"><div>En el mapa, los edificios azul oscuro se pueden visitar; los azul claro son solo decorado. En el minimapa también puedes ver si la puerta trasera de una tienda lleva a una habitación oculta o a una escalera.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.videogameschronicle.com/guide/gta-6-beginners-guide-6-tips-you-need-to-know-before-starting-gta-6/" rel="noopener nofollow">videogameschronicle.com</a>, <a href="https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about" rel="noopener nofollow">purexbox.com</a></small></div></div>
+<div class="satir tuyo"><div>Apunta a brazos y piernas para neutralizar sin matar. Una marca amarilla significa herido y una roja, muerto; matar lleva tu perfil criminal hacia un lado más violento.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a></small></div></div>
+</div>
+<h2>Ajustes de PS5 y Xbox</h2><div class="liste">
+<div class="satir tuyo"><div>No hay un ajuste de dificultad clásico. Si te cuesta, las opciones &quot;Accessible Combat&quot; y &quot;Reduced Vehicle Damage&quot; en Ajustes &gt; Gameplay hacen el juego más fácil.<br><small class="kaynak">Fuente: <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/best-console-settings/" rel="noopener nofollow">dexerto.com</a></small></div></div>
+</div>
+<h2>Cuidado: mitos comunes</h2><div class="liste">
+<div class="satir tuyo uyari"><div>La regla de &quot;entrar en Pay&#x27;n&#x27;Spray borra tus estrellas de búsqueda&quot; viene de GTA 5. Las fuentes fiables no la confirman para GTA 6 y aquí se contradicen. No confíes en Pay&#x27;n&#x27;Spray para escapar de la policía.<br><small class="kaynak">Fuente: <a href="https://www.redbull.com/int-en/gta-6-beginners-guide" rel="noopener nofollow">redbull.com</a>, <a href="https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know" rel="noopener nofollow">pushsquare.com</a>, <a href="https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/" rel="noopener nofollow">dexerto.com</a></small></div></div>
+</div>
+<footer>Datos de lugares: <a href="https://map.gtadb.org">gtadb.org</a> y colaboradores; coleccionables y actividades: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ambos <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Este sitio no tiene relación con Rockstar Games ni Take-Two Interactive; Grand Theft Auto es una marca de Take-Two Interactive Software, Inc.<br>Última actualización: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Un proyecto de <a href="https://alitechit.com">AliTechIT</a>. Diseño y código del sitio: todos los derechos reservados.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

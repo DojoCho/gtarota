@@ -13,6 +13,10 @@
 (function () {
   "use strict";
 
+  // Dil (dil.js): T ekrandaki metin, KAT kategori adinin secili dildeki karsiligi.
+  var DIL = window.gtaDil || { t: function (k) { return k; }, katAd: function (a) { return a; } };
+  var T = DIL.t, KAT = DIL.katAd;
+
   var OYUN_ICI = ["Sığınaklar", "Bankalar", "Mücevherciler", "Silahçılar", "Çalıntı Mal Alıcıları",
     "Modifiye Atölyeleri", "Pay'n'Spray", "Garajlar", "Oto Yıkama", "Benzinlikler", "Polis Merkezleri",
     "Hapishane", "Hastaneler", "Eczaneler", "Giyim Mağazaları", "Berberler", "Dövmeciler",
@@ -66,7 +70,7 @@
   // ve Yanis topluluk cizimi (bizim karolarimiz). Oyun haritasi ve fotograflar
   // 600 MB'i astigi icin gtadb deposundan jsDelivr ile, sabit bir surumden gelir.
   var GTADB = "https://cdn.jsdelivr.net/gh/rolux/gtadb.org@c47b7afd83b5578cfd4a8ecda4cb38684eeab658/";
-  var KUNYE = 'Yerler ve fotoğraflar: <a href="https://map.gtadb.org" target="_blank" rel="noopener">gtadb.org</a> · Koleksiyonlar: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (CC BY 4.0) · Rockstar ile bağlantısı yoktur';
+  var KUNYE = T("kunye_kisa");
   // jsDelivr, depo 50 MB'i astigi icin onbellegine almadigi dosyalari reddediyor;
   // gelmeyen dosya ayni surumden GitHub'in kendi sunucusundan istenir.
   var GTADB_YEDEK = "https://raw.githubusercontent.com/rolux/gtadb.org/c47b7afd83b5578cfd4a8ecda4cb38684eeab658/";
@@ -84,12 +88,12 @@
     oyun: new YedekliKaro(GTADB + "maps/tiles/6/day/{z}/{z},{y},{x}.jpg", {
       minZoom: -1, maxZoom: 7, minNativeZoom: 0, maxNativeZoom: 6, noWrap: true,
       bounds: L.latLngBounds([[-1024, 0], [0, 1024]]),
-      attribution: "Harita: oyunun haritası (Rockstar Games) · " + KUNYE
+      attribution: T("harita_oyun") + KUNYE
     }),
     cizim: L.tileLayer("karolar/{z}/{z},{y},{x}.jpg", {
       minZoom: -1, maxZoom: 7, minNativeZoom: 0, maxNativeZoom: 5, noWrap: true,
       bounds: L.latLngBounds([[-1024, 0], [0, 632]]),
-      attribution: "Harita: Yanis GTA VI Community Map v18 · " + KUNYE
+      attribution: T("harita_cizim") + KUNYE
     })
   };
   var DENIZ = { oyun: "rgb(47,144,176)", cizim: "#2b6da9" };
@@ -103,7 +107,7 @@
     harita.getContainer().style.background = DENIZ[ad];
     try { localStorage.setItem(ALTLIK, ad); } catch (e) { }
     var d = document.getElementById("altlikDugme");
-    if (d) { d.textContent = ad === "oyun" ? "Çizim harita" : "Oyun haritası"; }
+    if (d) { d.textContent = ad === "oyun" ? T("cizim_harita") : T("oyun_haritasi"); }
   }
   altliklar[altlik].addTo(harita);
   harita.getContainer().style.background = DENIZ[altlik];
@@ -113,8 +117,8 @@
       var b = L.DomUtil.create("button", "altlik cerceve");
       b.id = "altlikDugme";
       b.type = "button";
-      b.textContent = altlik === "oyun" ? "Çizim harita" : "Oyun haritası";
-      b.title = "Altlık haritayı değiştir";
+      b.textContent = altlik === "oyun" ? T("cizim_harita") : T("oyun_haritasi");
+      b.title = T("altlik_degistir");
       L.DomEvent.disableClickPropagation(b);
       b.onclick = function () { altlikSec(altlik === "oyun" ? "cizim" : "oyun"); };
       return b;
@@ -154,7 +158,7 @@
     acilisBitti();
   }).catch(function () {
     acilisBitti();
-    bildir("Veri yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.");
+    bildir(T("veri_yok"));
   });
   function acilisBitti() {
     var a = document.getElementById("acilis");
@@ -270,18 +274,18 @@
     var bulundu = !!durum.bulunan[y.i];
     // Bilgi karti: kategorinin renginde ust serit, HUD tarzi tur basligi.
     var h = '<div class="yer cerceve" style="--renk:' + (renk[y.k] || "#ddd") + '"><div class="serit"></div>' +
-      '<div class="icerik"><div class="tur">' + simgeResmi(y.k, 20) + kacir(y.k) + "</div>" +
+      '<div class="icerik"><div class="tur">' + simgeResmi(y.k, 20) + kacir(KAT(y.k)) + "</div>" +
       "<h3>" + kacir(y.a) + "</h3>";
     if (y.s) { h += '<div class="semt">' + kacir(y.s) + "</div>"; }
-    if (y.gir) { h += '<span class="etiket">Girilebilir</span>'; }
-    if (y.top) { h += '<span class="etiket" title="Open GTA 6 Map topluluk verisi">Topluluk verisi</span>'; }
-    else if (y.dog === false) { h += '<span class="etiket">Doğrulanmadı</span>'; }
-    if (y.yik) { h += '<span class="etiket">Oyunda yıkılmış</span>'; }
+    if (y.gir) { h += '<span class="etiket">' + T("girilebilir") + "</span>"; }
+    if (y.top) { h += '<span class="etiket" title="' + T("topluluk_t") + '">' + T("topluluk") + "</span>"; }
+    else if (y.dog === false) { h += '<span class="etiket">' + T("dogrulanmadi") + "</span>"; }
+    if (y.yik) { h += '<span class="etiket">' + T("yikilmis") + "</span>"; }
     if (y.not) { h += '<div class="gercek">' + kacir(y.not) + "</div>"; }
     // Fotograf: f bit 1 oyunda, bit 2 gercekte (gtadb). Ikisi varsa sekmeli.
     var fotolar = [];
-    if (y.f & 1) { fotolar.push(["ig", "Oyunda"]); }
-    if (y.f & 2) { fotolar.push(["rl", "Gerçekte"]); }
+    if (y.f & 1) { fotolar.push(["ig", T("oyunda")]); }
+    if (y.f & 2) { fotolar.push(["rl", T("gercekte")]); }
     if (fotolar.length) {
       h += '<div class="foto">';
       if (fotolar.length > 1) {
@@ -294,16 +298,16 @@
       h += '<img alt="' + kacir(y.a) + '" src="' + GTADB + "map/photos/6/" + y.i + "," + fotolar[0][0] + '.jpg"></div>';
     }
     if (y.g) {
-      h += '<div class="gercek"><b>Gerçek hayatta:</b> ' + kacir(y.g);
+      h += '<div class="gercek"><b>' + T("gercek_hayatta") + "</b> " + kacir(y.g);
       if (y.gk && y.gk.length === 2) {
         h += ' · <a href="https://www.google.com/maps?q=' + y.gk[0] + "," + y.gk[1] +
-          '" target="_blank" rel="noopener">Haritada gör</a>';
+          '" target="_blank" rel="noopener">' + T("haritada_gor") + "</a>";
       }
       h += "</div>";
     }
     h += '<div class="islem"><button data-is="bul" class="' + (bulundu ? "bulundu" : "") + '">' +
-      (bulundu ? "✓ Buldum" : "Buldum") + '</button><button data-is="paylas">Paylaş</button>';
-    if (y.kendi) { h += '<button data-is="sil">Sil</button>'; }
+      (bulundu ? "✓ " + T("buldum") : T("buldum")) + '</button><button data-is="paylas">' + T("paylas") + "</button>";
+    if (y.kendi) { h += '<button data-is="sil">' + T("sil") + "</button>"; }
     h += "</div></div></div>";
 
     var p = L.popup({ maxWidth: 300, autoPanPadding: [20, 80] })
@@ -358,9 +362,9 @@
     if (navigator.share) {
       navigator.share({ title: metin, url: url }).catch(function () { });
     } else if (navigator.clipboard) {
-      navigator.clipboard.writeText(url).then(function () { bildir("Bağlantı kopyalandı"); });
+      navigator.clipboard.writeText(url).then(function () { bildir(T("kopyalandi")); });
     } else {
-      prompt("Bağlantıyı kopyala:", url);
+      prompt(T("kopyala"), url);
     }
   }
 
@@ -408,13 +412,13 @@
       return kategoriler.filter(function (k) { return k.grup === g; }).map(function (k) { return k.ad; });
     }
     var bolumler = [
-      ["Kendi işaretlerin", [KENDI]],
-      ["Koleksiyon", grubu("Koleksiyon")],
-      ["Aktiviteler", grubu("Aktiviteler")],
-      ["Suç ve soygun", grubu("Suç ve Soygun")],
-      ["Oyun içi hizmetler", kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) >= 0; })
+      [T("b_kendi"), [KENDI]],
+      [T("b_koleksiyon"), grubu("Koleksiyon")],
+      [T("b_aktivite"), grubu("Aktiviteler")],
+      [T("b_suc"), grubu("Suç ve Soygun")],
+      [T("b_hizmet"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) >= 0; })
         .map(function (k) { return k.ad; })],
-      ["Yerler ve yapılar", kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) < 0; })
+      [T("b_yer"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) < 0; })
         .map(function (k) { return k.ad; })]
     ].filter(function (b) { return b[1].length; });
     bolumler.forEach(function (b) {
@@ -426,8 +430,8 @@
         var s = document.createElement("div");
         s.className = "kat";
         s.innerHTML = '<span class="nokta">' + simgeResmi(ad, 26) + '</span><span class="ad">' +
-          kacir(ad) + '</span><span class="sayi"></span><span class="mini"><i></i></span>' +
-          '<button class="yalniz" title="Yalnız bunu göster">yalnız</button>';
+          kacir(KAT(ad)) + '</span><span class="sayi"></span><span class="mini"><i></i></span>' +
+          '<button class="yalniz" title="' + T("yalniz_t") + '">' + T("yalniz") + "</button>";
         s.onclick = function (e) {
           if (e.target.classList.contains("yalniz")) {
             tumKategoriler().forEach(function (k) { durum.kapali[k] = true; });
@@ -460,7 +464,7 @@
   function ilerleme() {
     var n = Object.keys(durum.bulunan).length;
     var t = yerler.length + durum.isaretler.length;
-    document.getElementById("ilerleme").textContent = n + " / " + t + " bulundu";
+    document.getElementById("ilerleme").textContent = n + " / " + t + " " + T("bulundu");
     var yuzde = t ? Math.floor(1000 * n / t) / 10 : 0;
     document.getElementById("yuzde").textContent = "%" + yuzde;
     document.getElementById("ilerlemeBar").style.width = yuzde + "%";
@@ -487,7 +491,7 @@
       if (ad.indexOf(q) === 0) { p = 0; }
       else if (ad.indexOf(q) > 0) { p = 1; }
       else if (sade(y.s || "").indexOf(q) >= 0) { p = 2; }
-      else if (sade(y.k + " " + (ingilizce[y.k] || "")).indexOf(q) >= 0) { p = 3; }
+      else if (sade(y.k + " " + KAT(y.k) + " " + (ingilizce[y.k] || "")).indexOf(q) >= 0) { p = 3; }
       else if (sade(y.g || "").indexOf(q) >= 0) { p = 4; }
       if (p >= 0) { puanli.push([p, y]); }
     });
@@ -496,7 +500,7 @@
     bulunanlar.forEach(function (y) {
       var li = document.createElement("li");
       li.tabIndex = 0;
-      li.innerHTML = simgeResmi(y.k, 26) + "<div>" + kacir(y.a) + "<small>" + kacir(y.k) +
+      li.innerHTML = simgeResmi(y.k, 26) + "<div>" + kacir(y.a) + "<small>" + kacir(KAT(y.k)) +
         (y.s ? " · " + kacir(y.s) : "") + "</small></div>";
       li.onclick = function () {
         sonuclar.hidden = true;
@@ -509,7 +513,7 @@
       sonuclar.appendChild(li);
     });
     if (!bulunanlar.length) {
-      sonuclar.innerHTML = "<li>Sonuç yok</li>";
+      sonuclar.innerHTML = "<li>" + T("sonuc_yok") + "</li>";
     }
     sonuclar.hidden = false;
   });
@@ -522,14 +526,14 @@
     isaretModu = !isaretModu;
     isaretDugme.classList.toggle("aktif", isaretModu);
     document.body.classList.toggle("isaret-modu", isaretModu);
-    if (isaretModu) { bildir("Haritada işaret koymak istediğin yere dokun"); }
+    if (isaretModu) { bildir(T("isaret_dokun")); }
   };
   harita.on("click", function (e) {
     if (!isaretModu) { return; }
     isaretModu = false;
     isaretDugme.classList.remove("aktif");
     document.body.classList.remove("isaret-modu");
-    var ad = prompt("Bu işarete bir ad ver (örnek: Gizli paket, çatının üstü)");
+    var ad = prompt(T("isaret_ad"));
     if (!ad) { return; }
     var o = oyunKonumu(e.latlng);
     var k = { i: "K" + Date.now().toString(36), a: ad.slice(0, 80), s: "", x: o.x, y: o.y, k: KENDI, kendi: true };
@@ -537,7 +541,7 @@
     kimlikle[k.i] = k;
     delete durum.kapali[KENDI];
     kaydet(); ciz(); panelSayilari();
-    bildir("İşaret eklendi");
+    bildir(T("isaret_eklendi"));
   });
 
   // --- yedekle / yukle --------------------------------------------------------
@@ -558,8 +562,8 @@
       durum.isaretler.forEach(function (m) { kimlikle[m.i] = m; });
       kaydet(); gizle.checked = !!durum.gizle; dogru.checked = !!durum.dogrulanmis;
       ciz(); panelSayilari();
-      bildir("İlerleme yüklendi");
-    }).catch(function () { bildir("Bu dosya okunamadı"); });
+      bildir(T("yuklendi"));
+    }).catch(function () { bildir(T("okunamadi")); });
   };
 
   // --- bildirim ---------------------------------------------------------------

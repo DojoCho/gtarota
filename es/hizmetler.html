@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ubicaciones de Refugios, Armerías, Pay&#x27;n&#x27;Spray y Bancos en GTA 6 | GTA Rota</title>
+<meta name="description" content="Ubicaciones de refugios, armerías (Ammu-Nation), Pay&#x27;n&#x27;Spray, talleres de tuning, bancos y otros servicios en GTA 6, con mapa.">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/es/hizmetler.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/hizmetler.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/hizmetler.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/hizmetler.html">
+<link rel="stylesheet" href="../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../?lang=es">← Mapa</a><a href="tuyolar.html">Consejos</a><a href="hizmetler.html" class="aktif">Servicios</a><a href="gercek-yerler.html">Lugares reales</a><a href="hakkinda.html">Acerca de</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../hizmetler.html" hreflang="tr">TR</a><a href="../en/hizmetler.html" hreflang="en">EN</a><a href="../es/hizmetler.html" hreflang="es" class="aktif">ES</a></span></nav>
+<h1>Guía de <span>servicios de GTA 6</span></h1>
+<p class="giris">Refugios, armerías, Pay&#x27;n&#x27;Spray, talleres de tuning, bancos y más: los lugares conocidos de Leonida en una sola página. Toca un lugar para abrirlo en el mapa. La lista viene de datos de la comunidad y crece a medida que los jugadores encuentran nuevos lugares; los marcados &quot;sin verificar&quot; aún no están confirmados.</p>
+<a class="dugme" href="../?lang=es">Abrir el mapa</a>
+<p><a href="#Sığınaklar">Refugios (4)</a> · <a href="#Silahçılar">Armerías (8)</a> · <a href="#Pay&#x27;n&#x27;Spray">Pay&#x27;n&#x27;Spray (2)</a> · <a href="#Modifiye Atölyeleri">Talleres de tuning (6)</a> · <a href="#Bankalar">Bancos (8)</a> · <a href="#Mücevherciler">Joyerías (4)</a> · <a href="#Çalıntı Mal Alıcıları">Peristas (7)</a> · <a href="#Garajlar">Garajes (32)</a> · <a href="#Benzinlikler">Gasolineras (31)</a> · <a href="#Hastaneler">Hospitales (8)</a> · <a href="#Polis Merkezleri">Comisarías (11)</a> · <a href="#Giyim Mağazaları">Tiendas de ropa (28)</a> · <a href="#Berberler">Barberías (21)</a> · <a href="#Dövmeciler">Tatuadores (12)</a> · <a href="#Spor Salonları">Gimnasios (3)</a> · <a href="#Barlar ve Kulüpler">Bares y discotecas (33)</a> · <a href="#Yarış Pistleri">Circuitos (4)</a> · <a href="#Havalimanları">Aeropuertos (12)</a> · <a href="#Marinalar">Puertos deportivos (23)</a> · <a href="#Tren ve Metro">Tren y metro (34)</a></p>
+<h2 id="Sığınaklar">Refugios</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L304">Starlet Motel</a> <small>(se puede entrar)</small><small>Historic Route 628, Kelly County</small></div><div class="gercek">En la vida real: Economy Inn, 23750 US-301, Lawtey, FL 32058, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L266">Jason&#x27;s House</a> <small>(se puede entrar)</small><small>Key Lento</small></div><div class="gercek">En la vida real: 12522 FL-24, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L16">Y Vice City</a> <small>(se puede entrar)</small><small>Washington Beach, Vice Beach</small></div><div class="gercek">En la vida real: W South Beach, 2201 Collins Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L475">Vice City Heights Apartments</a> <small>(se puede entrar)</small><small>Bayside, Vice City</small></div><div class="gercek">En la vida real: 419 NE 4th Ave, Miami, FL 33132, USA</div></div>
+</div>
+<h2 id="Silahçılar">Armerías</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2874">Woodhatch Gunsmith</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 419 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1074">Phil&#x27;s Ammu-Nation</a> <small>(se puede entrar)</small><small>Leonida</small></div><div class="gercek">En la vida real: 11401 NW 12th St, Miami, FL 33172, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1676">Redshaw&#x27;s Gas &amp; General Store</a> <small>(se puede entrar)</small><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2413">Gellhorn Outfitters</a> <small>(se puede entrar)</small><small>Gellhorn Ave, Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L298">Pawn &amp; Gun</a> <small>(se puede entrar)</small><small>I-404, Port Gellhorn</small></div><div class="gercek">En la vida real: 6232 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1091">Ammu-Nation?</a> <small>(se puede entrar)</small><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1661">Iron &amp; Oak</a> <small>(se puede entrar)</small><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2406">Randy&#x27;s Big Gas Mart</a> <small>(se puede entrar)</small><small>Watson Bay</small></div><div class="gercek">En la vida real: 12810 FL-24, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Pay&#x27;n&#x27;Spray">Pay&#x27;n&#x27;Spray</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3652">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L348">Watkins Auto Parts</a> <small>(se puede entrar)</small><small>US-9 &amp; Cavalry St, Port Gellhorn</small></div><div class="gercek">En la vida real: R&amp;D Auto Electric, 5000 E Hwy 98, Panama City, FL 32404, USA</div></div>
+</div>
+<h2 id="Modifiye Atölyeleri">Talleres de tuning</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3492">Adı bilinmeyen yer</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L282">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek">En la vida real: Wine Country Motor Sports, 113 Midway Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L960">Gellhorn Taxi</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1369">Euroform Automotive</a> <small>(se puede entrar)</small><small>Little Cuba, Vice City</small></div><div class="gercek">En la vida real: 1779 W Flagler St, Miami, FL 33135, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2396">Lowballers Customs</a> <small>(se puede entrar)</small><small>Balsero, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2402">Stockyard Speedshop</a> <small>(se puede entrar)</small><small>Stockyard, Vice City</small></div><div class="gercek">En la vida real: 541 NW 27th St, Miami, FL 33127, USA</div></div>
+</div>
+<h2 id="Bankalar">Bancos</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3860">Druthers State Bank</a><small>Belville</small></div><div class="gercek">En la vida real: 1632 E Silver Springs Blvd, Ocala, FL 34470, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2842">Gibson Brothers Bank</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 200 Circle Park Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3267">Fleeca Bank</a> <small>(se puede entrar)</small><small>Key Lento</small></div><div class="gercek">En la vida real: 100430 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4869">Fleeca</a><small>Tequesta</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4987">Corked Wine Bank</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L84">Leonida National Bank</a><small>Thompson Ave &amp; Barlow St, Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: Bank of America Financial Center, 401 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L525">Leonida National Bank</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: SunTrust International Center, 1 SE 3rd Ave, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3211">Sinfrontera National Bank</a><small>South Vice Ave, Tequesta, Vice City</small></div><div class="gercek">En la vida real: 1428 Brickell Ave, Miami, FL 33131, USA</div></div>
+</div>
+<h2 id="Mücevherciler">Joyerías</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4620">Brilliant Cuts</a><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4900">Ayoka Jewelers</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1909">Donovan Banks &amp; Co.</a> <small>(se puede entrar)</small><small>Peacock Bay, Vice City</small></div><div class="gercek">En la vida real: 3413 Main Hwy, Miami, FL 33133, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4866">Plush</a><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Çalıntı Mal Alıcıları">Peristas</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1117">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L286">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek">En la vida real: Dan&#x27;s Pawn, 3214 E Hwy 98, Panama City, FL 32401, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1104">Pawn Shop?</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L910">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>La Perle, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4616">Adı bilinmeyen yer</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1009">Pawn Shop</a> <small>(se puede entrar)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L539">Vice City Pawn</a> <small>(se puede entrar)</small><small>Crosstown, Vice City</small></div><div class="gercek">En la vida real: Americash Pawn Shop, 2518 NE 2nd Ave, Miami, FL 33137, USA</div></div>
+</div>
+<h2 id="Garajlar">Garajes</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L887">Parking Lot</a><small>Ambrosia</small></div><div class="gercek">En la vida real: Parking Lot, Q36J+97W Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1886">Parking Lot</a><small>Gloriana Key</small></div><div class="gercek">En la vida real: Crandon Parking Lot #3, Unnamed Road, Key Biscayne, FL 33149, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1303">Parking Lot</a><small>Hamlet</small></div><div class="gercek">En la vida real: 403 N Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2936">Parking Lot</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5597">Colton Garage</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4483">Paradise Garage</a><small>Mariana County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1025">Parking Garage</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: 1100 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L893">Parking Lot</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">En la vida real: Miami Beach Parking Lot, 2101 Collins Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1366">Parking Lot</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">En la vida real: QVWF+J62 Miami Beach, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2423">Banner Parking Garage</a><small>Salton, Vice City</small></div><div class="gercek">En la vida real: 3900 Northwest 21st Street Miami Parking, 4000 NW 21st St, Miami, FL 33142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2292">Excavator Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2585">Fircroft Capital Garage</a><small>Tequesta, Vice City</small></div><div class="gercek">En la vida real: 151 SE 14th Terrace, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2796">Janjak&#x27;s Garage</a> <small>(sin verificar)</small><small>La Perle, Vice City</small></div><div class="gercek">En la vida real: 247 NW 25th St #25th, Miami, FL</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L582">Parking Garage</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Miami Parking Authority - Courthouse Garage, 40 NW 3rd St, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1354">Parking Garage</a><small>Crosstown, Vice City</small></div><div class="gercek">En la vida real: 401-499 NW 3rd Ave, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1030">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2291">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2324">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: 40 NW 1st St, Miami, FL 33128, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2326">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2337">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2355">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2356">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2553">Parking Lot</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2558">Parking Lot</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2573">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Lot 19 Section 4, 384 NE 2nd St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2574">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Lot 19-3, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2575">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2814">Parking Lot</a><small>Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3046">Parking Lot</a><small>Southside, Vice City</small></div><div class="gercek">En la vida real: ?</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2445">X Hotel Parking Lot</a><small>Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2425">Parking Lot</a><small>Vice City International Airport</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1495">Paradise Garage</a> <small>(se puede entrar)</small><small>Watson Bay</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Benzinlikler">Gasolineras</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4799">Adı bilinmeyen yer</a><small>Ambrosia</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L406">Xero Gas Station</a> <small>(se puede entrar)</small><small>Ambrosia</small></div><div class="gercek">En la vida real: 517 E Sugarland Hwy, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L165">Arrow Gas Station</a> <small>(sin verificar)</small><small>Belville</small></div><div class="gercek">En la vida real: 9500 NW 7th Ave, Miami, FL 33150, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3801">Derelict Gas Station</a><small>Buck Creek</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5113">Xero Gas Station</a><small>Omega Pkwy, Buckskin</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1612">Xero Gas Station</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 7916 U.S. Hwy 27 S, Sebring, FL 33876, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1619">Xero Gas Station</a><small>Capri</small></div><div class="gercek">En la vida real: 3030 U.S. Hwy 27 S, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2016">Abandoned Gas Station</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L260">LTD Gas Station</a><small>Hamlet</small></div><div class="gercek">En la vida real: Chevron Florida City, 893 W Palm Dr, Homestead, FL 33034, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2015">Xero Gas Station</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L308">Alpha Gas Station</a> <small>(se puede entrar)</small><small>Historic Route 628, Kelly County</small></div><div class="gercek">En la vida real: 9826 FL-121, Macclenny, FL 32063, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2245">Gas Station</a><small>Kelly County</small></div><div class="gercek">En la vida real: 17696 SW 8th St, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3283">Arrow Gas Station</a><small>Route 1, Key Lento</small></div><div class="gercek">En la vida real: Olimar Stone - Key Largo, 106580 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4794">Redshaw&#x27;s Gas Station</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1188">Gas Station</a> <small>(sin verificar)</small><small>Mariana County</small></div><div class="gercek">En la vida real: 999 W Flagler St, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2875">Adı bilinmeyen yer</a><small>Port Gellhorn</small></div><div class="gercek">En la vida real: 5904 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L283">Eager Beaver Gas</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek">En la vida real: 4937 E Hwy 98, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1541">Gas Station</a> <small>(se puede entrar)</small><small>I-404, Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4811">Xero Gas Station</a><small>Southwind</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3064">LTD Gas Station</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: 1100 5th St, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2576">Adı bilinmeyen yer</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3295">Adı bilinmeyen yer</a><small>Southside, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1589">Gas Station</a><small>Southside, Vice City</small></div><div class="gercek">En la vida real: Chevron, 18400 S Dixie Hwy, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2424">Gas Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3099">Gas Station</a><small>Vice Decor District, Vice City</small></div><div class="gercek">En la vida real: 5402 Biscayne Blvd, Miami, FL 33137</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3197">Gas Station</a><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L553">Xero Gas Station</a> <small>(sin verificar)</small><small>Crosstown, Vice City</small></div><div class="gercek">En la vida real: Caraf Oil Gas Station, 2522 NE 2nd Ave, Miami, FL 33137, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L608">Xero Gas Station</a><small>Rockridge, Vice City</small></div><div class="gercek">En la vida real: Valero Gas Station, 1705 NW 7th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2559">Xero Gas Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L161">Arrow Gas Station</a> <small>(se puede entrar)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3093">Xero Gas Station</a> <small>(se puede entrar)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Hastaneler">Hospitales</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3784">Adams-Olsen Medical Center</a><small>Ambrosia</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3872">Donald West Medical Center</a><small>Belville</small></div><div class="gercek">En la vida real: 1056 SW 1st Ave, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1895">Capri Regional Medical Center</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L875">Hamilton Private Health Clinic</a><small>Dolphin Dr, Key Lento</small></div><div class="gercek">En la vida real: Baptist Health Cancer Care, 3426 N Roosevelt Blvd, Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L96">St. Vitus Medical Center</a><small>Vice Beach</small></div><div class="gercek">En la vida real: Polly &amp; Baron DeHirsch Meyer Tower, 4300 Alton Rd, Miami, FL 33140, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1587">Brooks Health Care</a><small>Southside, Vice City</small></div><div class="gercek">En la vida real: 16501 S Dixie Hwy, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2760">Vice City Hospital</a> <small>(sin verificar)</small><small>Rockridge, Vice City</small></div><div class="gercek">En la vida real: Jackson Behavioral Health Hospital, 1695 NW 9th Ave, Miami, FL 33136, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1097">Wellbeing Medical Center</a><small>Rockridge, Vice City</small></div><div class="gercek">En la vida real: 78 SW 13th Ave, Miami, FL 33135, USA</div></div>
+</div>
+<h2 id="Polis Merkezleri">Comisarías</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L832">Ambrosia Police Department</a><small>Ambrosia</small></div><div class="gercek">En la vida real: DeSoto County Sheriff&#x27;s Office, 208 E Cypress St, Arcadia, FL 34266, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3870">Belville Police</a><small>Belville</small></div><div class="gercek">En la vida real: 14 SE 3rd St, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3871">Belville Police</a><small>Belville</small></div><div class="gercek">En la vida real: 14 SE 3rd St, Ocala, FL 34471, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3104">Leonard County Sheriff&#x27;s Office</a> <small>(sin verificar)</small><small>Belville</small></div><div class="gercek">En la vida real: 112 S 1st St, Immokalee, FL 34142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3685">Capri Police Station</a><small>Capri</small></div><div class="gercek">En la vida real: 128 W Center Ave, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3252">Hamlet Police Department</a><small>Route 61, Hamlet</small></div><div class="gercek">En la vida real: 419 E Beaver St, Jacksonville, FL 32202, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L290">Adı bilinmeyen yer</a><small>I-404, Port Gellhorn</small></div><div class="gercek">En la vida real: Parker Police Station, 1001 W Park St, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1838">Vice Beach Police</a><small>Washington Beach, Vice Beach</small></div><div class="gercek">En la vida real: 9293 Harding Ave, Surfside, FL 33154, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1954">Vice City Police Department</a><small>Tequesta, Vice City</small></div><div class="gercek">En la vida real: 1324 SW 1st Ave, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3118">Waning Sands Police Department</a> <small>(se puede entrar)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L770">City Hall &amp; Police Dept</a><small>Watson Bay</small></div><div class="gercek">En la vida real: Cedar Key Police Department, 490 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Giyim Mağazaları">Tiendas de ropa</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1614">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 10404 U.S. Hwy 27 S, Sebring, FL 33876, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2382">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 796 5th Ave S, Naples, FL 34102, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2383">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2381">NOLA</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 104 Circle Park Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L335">Adı bilinmeyen yer</a><small>Route 1, Key Lento</small></div><div class="gercek">En la vida real: 82661 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1186">Billie&#x27;s Key Lento Gift Shop</a><small>US-1, Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3177">Flip Flop House</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1716">We Have Shoes</a> <small>(se puede entrar)</small><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3309">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3310">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1227">Alpha Sports</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2872">Alpha Sports</a> <small>(se puede entrar)</small><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4893">Beach Please</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1229">Larry&#x27;s Lagoon</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: 216 Lincoln Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4902">Mid</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4838">Nola</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4896">Nola</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4899">Slinger</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2869">This / That</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4835">This / That</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2361">A1 Fashions</a> <small>(se puede entrar)</small><small>El Joven Blvd, Southside, Vice City</small></div><div class="gercek">En la vida real: 10200 SW 183rd St, Miami, FL 33157, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3302">Callus Footwear</a> <small>(se puede entrar)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1504">Ferruccio Tucci</a> <small>(se puede entrar)</small><small>Vice Decor District, Vice City</small></div><div class="gercek">En la vida real: BVLGARI, 140 NE 39th St Ste 127, Miami, FL 33137, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3747">Nola</a><small>Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3325">Podium Sports</a> <small>(se puede entrar)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3324">Slinger</a> <small>(se puede entrar)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1488">Stock 305</a> <small>(se puede entrar)</small><small>Stockyard, Vice City</small></div><div class="gercek">En la vida real: 295 NW 26th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3303">This / That</a> <small>(se puede entrar)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Berberler">Barberías</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2403">A Better You</a> <small>(se puede entrar)</small><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2380">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Capri</small></div><div class="gercek">En la vida real: 107 W Center Ave, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5098">Deandra&#x27;s Beauty Salon &amp; Spa</a><small>Cicada Ave, Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L370">Kurt&#x27;s Barber Shop</a> <small>(se puede entrar)</small><small>Route 61, Hamlet</small></div><div class="gercek">En la vida real: Krome Barbershop, 25 S Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L360">Sara&#x27;s Unisex Salon</a> <small>(se puede entrar)</small><small>Hamlet</small></div><div class="gercek">En la vida real: 51 N Krome Ave, Homestead, FL 33030, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L334">Adı bilinmeyen yer</a><small>Route 1, Key Lento</small></div><div class="gercek">En la vida real: 82245 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3396">The Old Mill Barber Shop</a> <small>(se puede entrar)</small><small>Millport</small></div><div class="gercek">En la vida real: 18761 GA-85, Gay, GA 30218, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4364">Jackson&#x27;s Barber Shop</a><small></small></div><div class="gercek">En la vida real: 445 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L952">Adı bilinmeyen yer</a><small>I-404, Port Gellhorn</small></div><div class="gercek">En la vida real: 6242 Tyndall Pkwy, Panama City, FL 32404, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4926">Amber&#x27;s Beauty Salon</a><small>Huevo St, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4914">Coronet Beauty Salon</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5695">Nail Bar</a><small>Ondas Court, Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5694">Royal Hair</a><small>Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5070">Salon Celosa Hair &amp; Nail</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2367">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2867">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Vice Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3786">Au Courant Unisex Hair Salon</a><small>Peacock Bay, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3768">Leon&#x27;s Wholesale Shoes-???-Keziah&#x27;s Beauty Salon-Darnell&#x27;s-Chez Lovelie Restaurant</a><small>La Perle, Vice City</small></div><div class="gercek">En la vida real: 2601 NW 5th Ave, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4668">Solana Beauty Salon</a><small>Little Cuba, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5229">Lori Scott Hair &amp; Beauty</a><small>Watson Bay</small></div><div class="gercek">En la vida real: 497 2nd St Unit A, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L726">The Good Place</a> <small>(sin verificar, se puede entrar)</small><small>Watson Bay</small></div><div class="gercek">En la vida real: Cedar Key Arts Center, 457 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Dövmeciler">Tatuadores</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3290">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L964">Freedom Tattoo</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2871">Adı bilinmeyen yer</a> <small>(se puede entrar)</small><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4918">Ink Again Tattoo Studio</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5075">Mantra Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5088">Paragon Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4934">Saint Ink Tattoo Studio</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4968">Skin Sin Tattoo</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5686">Vice Ink Tattoos</a><small>Shorefront Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1482">Electric Fang Tattoo</a> <small>(se puede entrar)</small><small>Stockyard, Vice City</small></div><div class="gercek">En la vida real: 450 NW 28th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3758">Grasshook Tattoo</a><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2832">Hookah Lounge-Cell Center-Tattoo-Money Shift</a><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Spor Salonları">Gimnasios</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1869">Ajax Gym</a> <small>(se puede entrar)</small><small>SW 4th St, Vice Beach</small></div><div class="gercek">En la vida real: 768 W 41st St, Miami Beach, FL 33140, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2849">Duke&#x27;s Iron Boxing Gym</a><small>Rockridge, Vice City</small></div><div class="gercek">En la vida real: 301 NW 54th St, Miami, FL 33127, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2859">Vice Seven Condominiums Gym</a> <small>(se puede entrar)</small><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+</div>
+<h2 id="Barlar ve Kulüpler">Bares y discotecas</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3600">Capri Country Club</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1618">Top Score Sports Bar &amp; Grill</a><small>Capri</small></div><div class="gercek">En la vida real: 536 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3676">Wild Goat Tavern</a><small>Capri</small></div><div class="gercek">En la vida real: 209 N Ridgewood Dr, Sebring, FL 33870, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1887">Mojito Mae&#x27;s</a><small>Gloriana Key</small></div><div class="gercek">En la vida real: 3301 Rickenbacker Cswy, Key Biscayne, FL 33149, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3810">Stick&#x27;s Bar</a><small>Grayson</small></div><div class="gercek">En la vida real: 100 Lake Lure Hwy, Hendersonville, NC 28792, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4719">Skeeter&#x27;s</a><small>Hamlet</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4396">Nudist Bar</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L325">The Rusty Anchor</a> <small>(se puede entrar)</small><small>Key Lento</small></div><div class="gercek">En la vida real: Caribbean Club, 104080 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3398">Jacob&#x27;s Tavern Bar</a> <small>(se puede entrar)</small><small>Millport</small></div><div class="gercek">En la vida real: 23427 GA-85, Gay, GA 30218, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L629">Delights</a> <small>(sin verificar, se puede entrar)</small><small>I-404, Port Gellhorn</small></div><div class="gercek">En la vida real: Bambi&#x27;s Dollhouse, 2915 US-98 BUS, Panama City, FL 32401, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4813">Tiki Bar</a><small>Southwind</small></div><div class="gercek">En la vida real: The Pit Bar-B-Q, 16400 SW 8th St, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1133">Acai Dreams</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: The Goodtime Hotel, 601 Washington Ave, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L29">Cirque de Cuisine</a><small>Shore Dr, Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: The Villa Casa Casuarina, 1116 Ocean Dr, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4916">Elements Bar &amp; Lounge</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4972">Happy Juice Juice Bar</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4814">Laurie&#x27;s Cocktail Lounge</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L431">Leaf Links Golf Club?</a><small>Leaf Links, Vice Beach</small></div><div class="gercek">En la vida real: Indian Creek Country Club, 55 Indian Creek Island Rd, Indian Creek, FL 33154, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4956">Ramen Sushi Bar &amp; Hot Meals</a><small>Thompson Ave, Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4795">Romeo Cole</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3416">The Atoll Bar &amp; Grill</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L43">The Banana Hole</a> <small>(se puede entrar)</small><small>Shore Dr, Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: 760 Ocean Dr, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5201">Cazzotto Espresso Bar</a><small>Decor District, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2950">Cornerback Sports Bar &amp; Grill</a><small>Rockridge, Vice City</small></div><div class="gercek">En la vida real: 1700 NW 7th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4878">Full Plate Brasserie</a><small>Tequesta, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2444">Gator&#x27;s Piano Bar?</a><small>Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L172">Jack of Hearts</a> <small>(se puede entrar)</small><small>Miramar Dr, Crosstown, Vice City</small></div><div class="gercek">En la vida real: 120 NE 19th Terrace, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L190">NINE1NINE</a> <small>(se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: E11EVEN, 29 NE 11th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5149">Rosa&#x27;s Cocktail Bar</a><small>Stockyard, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L181">The Shore Club</a><small>Bayside, Vice City</small></div><div class="gercek">En la vida real: 1800 Club, 1800 N Bayshore Dr, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L556">The Vault</a> <small>(se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Club Space, 34 NE 11th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1701">Wiener Club</a><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: 165 SW 7th St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3595">Back Paddlers Raw Bar</a><small>Watson Bay</small></div><div class="gercek">En la vida real: 313 Water St, Apalachicola, FL 32320, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L727">Beachie&#x27;s Bar</a><small>Watson Bay</small></div><div class="gercek">En la vida real: 433 2nd St, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Yarış Pistleri">Circuitos</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L590">Ambrosia Raceway Park</a> <small>(sin verificar)</small><small>Ambrosia</small></div><div class="gercek">En la vida real: Hendry County Motorsports Park, 9985 US-27, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L512">Thrillbilly Mud Club</a><small>Route 32, Kelly County</small></div><div class="gercek">En la vida real: Redneck Mud Park, 44570 Bermont Rd, Punta Gorda, FL 33982, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1567">Adı bilinmeyen yer</a><small>Leonard County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L281">Gellhorn International Raceway</a><small>Port Gellhorn</small></div><div class="gercek">En la vida real: Sebring International Raceway, 113 Midway Dr, Sebring, FL 33870, USA</div></div>
+</div>
+<h2 id="Havalimanları">Aeropuertos</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1391">Airfield</a> <small>(sin verificar)</small><small>Ambrosia</small></div><div class="gercek">En la vida real: Airglades Airport, 1090 Airglades Blvd, Clewiston, FL 33440, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L354">Mile Zero Air Station</a><small>Goose Key</small></div><div class="gercek">En la vida real: Naval Air Station Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1542">Airfield</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1565">Private Airfield</a> <small>(sin verificar)</small><small>Leonard County</small></div><div class="gercek">En la vida real: CJP3+W83 Immokalee, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1560">Airfield</a> <small>(sin verificar)</small><small>Lummox County</small></div><div class="gercek">En la vida real: Blue Ridge Skyport, 526 Red Bush School Rd, Blue Ridge, GA 30513, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1568">Airfield</a><small>Mariana County</small></div><div class="gercek">En la vida real: Cedars Airfield (FA71), Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1562">Southpoint Airfield</a> <small>(sin verificar)</small><small>Mariana County</small></div><div class="gercek">En la vida real: Ocean Reef Club Airport, 60 Barracuda Ln, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1554">Wild Hog Airfield</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L345">VCIA Control Tower</a><small>Vice City International Airport</small></div><div class="gercek">En la vida real: FAA Miami ATCT (MIA), 6400 NW 22nd St, Miami, FL 33122, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1566">Sundown Private Airfield</a><small>Sundown, Waning Sands</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1561">Henry J Edwards Airport</a><small>Watson Bay</small></div><div class="gercek">En la vida real: Cedar Key Airport, 1 SW Airport Rd, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3764">Wild Hog Airfield ATC Tower</a><small>Wild Hog Airfield, Wild Hog Point</small></div><div class="gercek">En la vida real: 5001 US-17, Bartow, FL 33830, USA</div></div>
+</div>
+<h2 id="Marinalar">Puertos deportivos</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1427">Boat Ramp</a><small>Abismo Key</small></div><div class="gercek">En la vida real: 33767 Jimmy Buffett Mem Hwy, Big Pine Key, FL 33043, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1782">Adı bilinmeyen yer</a><small>Buckskin</small></div><div class="gercek">En la vida real: Miccosukee Airboat Rides, Mile Marker 36, US-41, Miami, FL 33194, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1728">Pier</a><small>Capri</small></div><div class="gercek">En la vida real: Naples Pier, 25 12th Ave S, Naples, FL 34102, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2884">Adı bilinmeyen yer</a> <small>(sin verificar)</small><small>Goose Key</small></div><div class="gercek">En la vida real: 7001 Shrimp Rd, Key West, FL 33040, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L333">Adı bilinmeyen yer</a><small>Key Lento</small></div><div class="gercek">En la vida real: IslaMarina, 85920 Overseas Hwy, Islamorada, FL 33036, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L326">Brian&#x27;s Boat Works &amp; Marina</a> <small>(se puede entrar)</small><small>Key Lento</small></div><div class="gercek">En la vida real: Marina Club at Blackwater Sound, 103950 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3269">Brian&#x27;s Marina Boat Racks</a><small>Key Lento</small></div><div class="gercek">En la vida real: 4JV2+8P6 Key Largo, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1421">Brian&#x27;s Marina Workshop</a><small>Key Lento</small></div><div class="gercek">En la vida real: 103900 Overseas Hwy, Key Largo, FL 33037, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4394">Island Dreams Boat Charters</a><small>Key Lento</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L322">Dry Dock</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L945">Pier</a><small>Port Gellhorn</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L946">Pier</a><small>Port Gellhorn</small></div><div class="gercek">En la vida real: 7933+9JF Lynn Haven, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L4803">Shoreman Shipbuilding &amp; Boatyard</a><small>Southwind</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2995">Adı bilinmeyen yer</a><small>Vice Beach</small></div><div class="gercek">En la vida real: RRXM+XV9 Miami, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5125">The Dock</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L120">Vice Beach Marina</a><small>Ocean Beach, Vice Beach</small></div><div class="gercek">En la vida real: Miami Beach Marina, 300 Alton Rd, Miami Beach, FL 33139, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1149">Adı bilinmeyen yer</a><small>Bayside, Vice City</small></div><div class="gercek">En la vida real: Venetian Marina &amp; Yacht Club, 1635 N Bayshore Dr, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2525">Marina</a><small>Peacock Bay, Vice City</small></div><div class="gercek">En la vida real: Dinner Key Marina, SW 27th Ave, Miami, FL 33133, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2352">Perfecto Boatyard &amp; Marina</a> <small>(se puede entrar)</small><small>Little Cuba, Vice City</small></div><div class="gercek">En la vida real: 1270 NW 11th St, Miami, FL 33125, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L567">Vice City Marina</a><small>Shoreline, Vice City</small></div><div class="gercek">En la vida real: QRH7+FXC Miami, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L724">Captain&#x27;s Pier</a> <small>(se puede entrar)</small><small>Watson Bay</small></div><div class="gercek">En la vida real: 390 Dock St, Cedar Key, FL 32625, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L619">Marina</a><small>Watson Bay</small></div><div class="gercek">En la vida real: 4XP9+8WH Cedar Key, Florida, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L5226">Royal Bay Marina</a><small>Watson Bay</small></div><div class="gercek">En la vida real: CK Marina, 12780 FL-24, Cedar Key, FL 32625, USA</div></div>
+</div>
+<h2 id="Tren ve Metro">Tren y metro</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L591">Ambrosia Station</a> <small>(sin verificar)</small><small>Ambrosia</small></div><div class="gercek">En la vida real: Orlando Station, 1400 Sligh Blvd, Orlando, FL 32806, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2028">Train Station?</a> <small>(sin verificar)</small><small>Belville</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L672">Train Bridge</a><small>Capri</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1878">Train Station</a><small>Sweetbay Rd, Capri</small></div><div class="gercek">En la vida real: Lakeland Train Station, 600 Lake Mirror Dr, Lakeland, FL 33801, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3149">Train Station</a><small>Draper Island</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2467">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2805">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2881">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2882">Train Bridge</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1826">Train Tunnel</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2187">Train Tunnel</a><small>Kelly County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3332">Train Bridge</a><small>Leonard County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1917">Adı bilinmeyen yer</a> <small>(sin verificar)</small><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2104">Grayson Train Station</a><small>Grayson, Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1531">Train Tunnel</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2244">Train Tunnel</a><small>Lummox County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1916">Train Station</a> <small>(sin verificar)</small><small>Millport</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L538">Port Gellhorn Train Station</a><small>Port Gellhorn</small></div><div class="gercek">En la vida real: Waldo Amtrak Station, Waldo, FL 32694, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1279">Adı bilinmeyen yer</a> <small>(sin verificar, se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Government Center Station, 111 NW 1st St, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1698">Downtown Metro Station</a> <small>(se puede entrar)</small><small>NE 5th St, Downtown, Vice City</small></div><div class="gercek">En la vida real: Miami Worldcenter Station, Miami, FL 33130, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L197">Fleeca Field Metro Station</a> <small>(se puede entrar)</small><small>Rockridge, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3148">Metro Mover Station</a><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L720">Metro Station</a> <small>(se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: First Street Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L746">Metro Station</a> <small>(sin verificar)</small><small>Catalan Blvd, Downtown, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2911">Metro Station</a> <small>(se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Tenth Street Promenade Station, Miami, FL 33131, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3145">Metro Station</a> <small>(se puede entrar)</small><small>Peacock Bay, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3205">Metro Station</a><small>Crosstown, Vice City</small></div><div class="gercek">En la vida real: School Board Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L218">VCIA Metro Mover Station</a> <small>(se puede entrar)</small><small>Salton, Vice City</small></div><div class="gercek">En la vida real: Miami International Airport Station, 3861 NW 21st St, Miami, FL 33142, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3147">VCIA Metro Station</a> <small>(se puede entrar)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L3146">VCIA Train Station</a> <small>(se puede entrar)</small><small>Salton, Vice City</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L441">Vice City Arts Center Metro Station</a> <small>(se puede entrar)</small><small>Downtown, Vice City</small></div><div class="gercek">En la vida real: Adrienne Arsht Metromover Station, Miami, FL 33132, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1274">Adı bilinmeyen yer</a> <small>(sin verificar)</small><small>Vice City International Airport</small></div><div class="gercek">En la vida real: MIA Mover Station, Doral, FL 33126, USA</div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L2029">Train Station?</a> <small>(sin verificar)</small><small>Vice-Dale County</small></div><div class="gercek"></div></div>
+<div class="satir"><div class="oyun"><a href="../?lang=es#yer=L1915">Train Station</a> <small>(sin verificar)</small><small>Waning Sands</small></div><div class="gercek"></div></div>
+</div>
+<footer>Datos de lugares: <a href="https://map.gtadb.org">gtadb.org</a> y colaboradores; coleccionables y actividades: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ambos <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Este sitio no tiene relación con Rockstar Games ni Take-Two Interactive; Grand Theft Auto es una marca de Take-Two Interactive Software, Inc.<br>Última actualización: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Un proyecto de <a href="https://alitechit.com">AliTechIT</a>. Diseño y código del sitio: todos los derechos reservados.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

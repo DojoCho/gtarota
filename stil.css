@@ -98,6 +98,13 @@ body.hazir #panel { transition: transform .25s ease; }
 .marka .ust { font-size: 26px; letter-spacing: .04em; }
 .marka .alt { display: block; font-size: 13px; letter-spacing: .32em; margin-top: 4px;
   background: var(--gecis); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* Dil secici: TR / EN / ES */
+.dil { display: flex; margin: 4px 10px 0 auto; border: 1px solid rgba(255,79,178,.45); }
+.dil button { background: transparent; color: var(--yazi); border: 0; padding: 6px 8px; cursor: pointer;
+  font-family: var(--hud); font-weight: 700; font-size: 12px; letter-spacing: .08em; opacity: .6; }
+.dil button + button { border-left: 1px solid rgba(255,79,178,.3); }
+.dil button:hover { opacity: 1; }
+.dil button.secili { opacity: 1; background: var(--gecis); color: #14081f; }
 /* Sayfalar menusu ve Instagram seridi (panelin ustu) */
 .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px 16px 4px; }
 .menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; text-decoration: none; color: var(--yazi);

@@ -22,6 +22,8 @@ const kutu = document.getElementById("hesap");
 const R = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 const Y = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { } };
 const bildir = (m) => window.gtaRota && window.gtaRota.bildir(m);
+const T = (k, v) => (window.gtaDil ? window.gtaDil.t(k, v) : k);
+const DIL = window.gtaDil ? window.gtaDil.dil : "tr";
 let fb = null, kullanici = null, yazmaSure = null, epostaAcik = false;
 
 async function yukle() {
@@ -30,7 +32,7 @@ async function yukle() {
   const [app, auth, fs] = await Promise.all([import(k + "app.js"), import(k + "auth.js"), import(k + "firestore.js")]);
   const uyg = app.initializeApp(AYAR);
   const a = auth.getAuth(uyg);
-  a.languageCode = "tr";
+  a.languageCode = DIL;
   fb = { auth, fs, a, db: fs.getFirestore(uyg) };
   auth.onAuthStateChanged(a, degisti);
   return fb;
@@ -45,11 +47,11 @@ async function degisti(k) {
       if (snap.exists()) {
         const d = snap.data();
         const eklendi = window.gtaRota.birlestir({ bulunan: (d.b || "").split("|"), isaretler: d.i || [] });
-        if (eklendi) { bildir("Hesabındaki ilerleme yüklendi"); }
+        if (eklendi) { bildir(T("h_yuklendi")); }
       }
       await yaz();
     } catch (e) {
-      bildir("İlerleme hesaba aktarılamadı, birazdan tekrar denenecek");
+      bildir(T("h_aktarilamadi"));
     }
   } else {
     Y(ISARET, null);
@@ -86,7 +88,7 @@ async function googleIle() {
       Y(ISARET, "1");  // geri donuste Firebase yuklensin ki giris tamamlansin
       await auth.signInWithRedirect(a, saglayici);
     } else if (e.code !== "auth/popup-closed-by-user" && e.code !== "auth/cancelled-popup-request") {
-      bildir("Giriş yapılamadı: " + (e.code || e.message));
+      bildir(T("h_giris_hata") + (e.code || e.message));
     }
   }
 }
@@ -97,9 +99,9 @@ async function epostaGonder(adres) {
     await auth.sendSignInLinkToEmail(a, adres, { url: location.origin + location.pathname, handleCodeInApp: true });
     Y(EPOSTA, adres);
     epostaAcik = false;
-    ciz("Giriş bağlantısını " + adres + " adresine gönderdik. E-postandaki bağlantıya dokun; gelen kutunda yoksa gereksiz klasörüne bak.");
+    ciz(T("h_gonderildi", { a: adres }));
   } catch (e) {
-    bildir("Bağlantı gönderilemedi: " + (e.code || e.message));
+    bildir(T("h_gonderilemedi") + (e.code || e.message));
   }
 }
 
@@ -107,28 +109,28 @@ async function epostaBaglantisi() {
   const { auth, a } = await yukle();
   if (!auth.isSignInWithEmailLink(a, location.href)) { return; }
   let adres = R(EPOSTA);
-  if (!adres) { adres = prompt("Girişi tamamlamak için e-posta adresini yaz"); }
+  if (!adres) { adres = prompt(T("h_eposta_sor")); }
   if (!adres) { return; }
   try {
     await auth.signInWithEmailLink(a, adres, location.href);
     Y(EPOSTA, null);
-    bildir("Giriş yapıldı");
+    bildir(T("h_giris_yapildi"));
   } catch (e) {
-    bildir("Bağlantı geçersiz ya da süresi dolmuş, yeniden iste");
+    bildir(T("h_gecersiz"));
   }
   history.replaceState(null, "", location.pathname + location.hash);
 }
 
 async function hesabiSil() {
-  if (!confirm("Hesabın ve hesaptaki ilerlemen kalıcı olarak silinsin mi? Bu cihazdaki ilerleme kalır.")) { return; }
+  if (!confirm(T("h_sil_sor"))) { return; }
   try {
     await fb.fs.deleteDoc(belge());
     await fb.auth.deleteUser(kullanici);
-    bildir("Hesabın silindi");
+    bildir(T("h_silindi"));
   } catch (e) {
     bildir(e.code === "auth/requires-recent-login"
-      ? "Güvenlik için çıkış yapıp yeniden giriş yap, sonra tekrar sil"
-      : "Silinemedi: " + (e.code || e.message));
+      ? T("h_yeniden")
+      : T("h_silinemedi") + (e.code || e.message));
   }
 }
 
@@ -139,19 +141,19 @@ function kacir(s) {
 function ciz(mesaj) {
   if (!kutu) { return; }
   if (kullanici) {
-    const ad = kullanici.displayName || kullanici.email || "Hesabın";
-    kutu.innerHTML = `<div class="hesap-acik"><span class="tik">✓</span><div>İlerlemen hesabında kayıtlı<small>${kacir(ad)}</small></div></div>
-      <div class="hesap-dugmeler"><button data-h="cikis">Çıkış yap</button><button data-h="sil">Hesabı sil</button></div>`;
+    const ad = kullanici.displayName || kullanici.email || T("h_hesabin");
+    kutu.innerHTML = `<div class="hesap-acik"><span class="tik">✓</span><div>${T("h_kayitli")}<small>${kacir(ad)}</small></div></div>
+      <div class="hesap-dugmeler"><button data-h="cikis">${T("h_cikis")}</button><button data-h="sil">${T("h_sil")}</button></div>`;
   } else if (epostaAcik) {
-    kutu.innerHTML = `<form class="hesap-form"><input type="email" required placeholder="E-posta adresin" autocomplete="email">
-      <button type="submit">Bağlantı gönder</button></form><button class="hesap-geri" data-h="geri">Vazgeç</button>`;
+    kutu.innerHTML = `<form class="hesap-form"><input type="email" required placeholder="${T("h_eposta_adres")}" autocomplete="email">
+      <button type="submit">${T("h_baglanti")}</button></form><button class="hesap-geri" data-h="geri">${T("h_vazgec")}</button>`;
     const f = kutu.querySelector("form");
     f.onsubmit = (e) => { e.preventDefault(); epostaGonder(f.querySelector("input").value.trim()); };
     f.querySelector("input").focus();
     return;
   } else {
-    kutu.innerHTML = `<p class="hesap-not">${kacir(mesaj || "İlerlemen şu an sadece bu cihazda. Giriş yap, telefonda ve bilgisayarda aynı kalsın.")}</p>
-      <div class="hesap-dugmeler"><button data-h="google" class="google">Google ile giriş</button><button data-h="eposta">E-posta ile</button></div>`;
+    kutu.innerHTML = `<p class="hesap-not">${kacir(mesaj || T("h_not"))}</p>
+      <div class="hesap-dugmeler"><button data-h="google" class="google">${T("h_google")}</button><button data-h="eposta">${T("h_eposta")}</button></div>`;
   }
   kutu.querySelectorAll("[data-h]").forEach((b) => {
     b.onclick = () => ({
@@ -166,6 +168,6 @@ function ciz(mesaj) {
 
 ciz();
 if (R(ISARET) === "1" || /[?&]oobCode=/.test(location.search)) {
-  kutu && (kutu.innerHTML = '<p class="hesap-not">Hesap yükleniyor…</p>');
-  yukle().then(epostaBaglantisi).catch(() => ciz("Hesap servisine ulaşılamadı. İlerlemen bu cihazda güvende."));
+  kutu && (kutu.innerHTML = '<p class="hesap-not">' + T("h_yukleniyor") + "</p>");
+  yukle().then(epostaBaglantisi).catch(() => ciz(T("h_ulasilamadi")));
 }

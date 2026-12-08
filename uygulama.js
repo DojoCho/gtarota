@@ -15,7 +15,7 @@
 
   // Dil (dil.js): T ekrandaki metin, KAT kategori adinin secili dildeki karsiligi.
   var DIL = window.gtaDil || { t: function (k) { return k; }, katAd: function (a) { return a; } };
-  var T = DIL.t, KAT = DIL.katAd;
+  var T = DIL.t, KAT = DIL.katAd, KAT_TUM = DIL.katTum || KAT;
 
   var OYUN_ICI = ["Sığınaklar", "Bankalar", "Mücevherciler", "Silahçılar", "Çalıntı Mal Alıcıları",
     "Modifiye Atölyeleri", "Pay'n'Spray", "Garajlar", "Oto Yıkama", "Benzinlikler", "Polis Merkezleri",
@@ -491,7 +491,7 @@
       if (ad.indexOf(q) === 0) { p = 0; }
       else if (ad.indexOf(q) > 0) { p = 1; }
       else if (sade(y.s || "").indexOf(q) >= 0) { p = 2; }
-      else if (sade(y.k + " " + KAT(y.k) + " " + (ingilizce[y.k] || "")).indexOf(q) >= 0) { p = 3; }
+      else if (sade(KAT_TUM(y.k) + " " + (ingilizce[y.k] || "")).indexOf(q) >= 0) { p = 3; }
       else if (sade(y.g || "").indexOf(q) >= 0) { p = 4; }
       if (p >= 0) { puanli.push([p, y]); }
     });

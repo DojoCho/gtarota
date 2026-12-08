@@ -177,6 +177,8 @@
     return s;
   }
   function katAd(ad) { return dil === "tr" || !K[ad] ? ad : K[ad][dil === "en" ? 0 : 1]; }
+  // Aramada her dil gecerli olsun: secili dil ne olursa olsun Turkce, Ingilizce ve Ispanyolca ad aranir.
+  function katTum(ad) { return K[ad] ? ad + " " + K[ad].join(" ") : ad; }
 
   // Statik HTML'deki metinler: data-t (metin), data-t-html, data-t-ph (placeholder), data-t-aria, data-t-title.
   function uygula() {
@@ -210,7 +212,7 @@
     };
   }
 
-  window.gtaDil = { dil: dil, t: t, katAd: katAd };
+  window.gtaDil = { dil: dil, t: t, katAd: katAd, katTum: katTum };
   uygula();
   seciciKur();
 })();

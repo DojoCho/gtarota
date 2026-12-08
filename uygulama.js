@@ -470,6 +470,37 @@
     document.getElementById("ilerlemeBar").style.width = yuzde + "%";
   }
 
+  // --- uygulama olarak ekle (PWA) ----------------------------------------------
+  // Android/Chrome yukleme penceresini kendisi sunar (beforeinstallprompt); iPhone'da
+  // Apple buna izin vermez, adimlari gosteririz. Uygulama olarak acildiysa dugme gizli.
+  var yukleDugme = document.getElementById("yukleDugme");
+  var yukleKutu = document.getElementById("yukleKutu");
+  var yukleOlayi = null;
+  var uygulamada = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var dokunmatik = window.matchMedia && matchMedia("(pointer: coarse)").matches;
+  if (!uygulamada && (ios || dokunmatik)) { yukleDugme.hidden = false; }
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    yukleOlayi = e;
+    if (!uygulamada) { yukleDugme.hidden = false; }
+  });
+  window.addEventListener("appinstalled", function () { yukleDugme.hidden = true; bildir(T("yuklendi_app")); });
+  var PAYLAS_SIMGE = '<svg class="paylas-simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="#3ee6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="#3ee6ff" stroke-width="2"/></svg>';
+  yukleDugme.onclick = function () {
+    if (yukleOlayi) {
+      yukleOlayi.prompt();
+      yukleOlayi.userChoice.then(function () { yukleOlayi = null; });
+      return;
+    }
+    var adimlar = T(ios ? "yukle_ios" : "yukle_diger");
+    yukleKutu.innerHTML = "<h3>" + kacir(T("yukle_baslik")) + "</h3><ol>" + adimlar.map(function (a) {
+      return "<li>" + a.replace("{s}", PAYLAS_SIMGE) + "</li>";
+    }).join("") + '</ol><button type="button">' + kacir(T("tamam")) + "</button>";
+    yukleKutu.hidden = false;
+    yukleKutu.querySelector("button").onclick = function () { yukleKutu.hidden = true; };
+  };
+
   // --- arama ------------------------------------------------------------------
   var ara = document.getElementById("ara");
   var sonuclar = document.getElementById("sonuclar");

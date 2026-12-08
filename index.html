@@ -59,6 +59,10 @@
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>
     <span data-t="yt">YouTube'da abone ol</span><b>@gtarota</b>
   </a>
+  <button id="yukleDugme" class="insta yukle" type="button" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span data-t="yukle">Telefona uygulama olarak ekle</span><b>⤓</b>
+  </button>
   <div class="ilerleme">
     <div class="ilerleme-ust"><span id="ilerleme">0 / 0 bulundu</span><span id="yuzde">%0</span></div>
     <div class="bar"><i id="ilerlemeBar"></i></div>
@@ -88,6 +92,7 @@
 </aside>
 
 <div id="bildirim" class="cerceve" role="status" hidden></div>
+<div id="yukleKutu" class="cerceve" role="dialog" aria-modal="true" hidden></div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="dil.js"></script>

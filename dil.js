@@ -16,6 +16,10 @@
 
   var S = {
     en: {
+      "yukle": "Add to your phone as an app", "yukle_baslik": "Add GTA Rota to your home screen",
+      "yukle_ios": ["Tap the Share button {s} in Safari's toolbar.", "Scroll down and choose <b>Add to Home Screen</b>.", "Tap <b>Add</b>. GTA Rota now opens like an app."],
+      "yukle_diger": ["Open your browser's menu (⋮ or ☰).", "Choose <b>Install app</b> or <b>Add to Home screen</b>.", "Confirm. GTA Rota now opens like an app."],
+      "tamam": "Got it", "yuklendi_app": "GTA Rota was added to your home screen",
       "baslik": "GTA Rota: GTA 6 Interactive Map, 5,600+ Places in Leonida",
       "alt": "GTA 6 MAP", "yukleniyor": "LOADING LEONIDA",
       "ara": "Search: gun shop, safehouse, bank, Vice Beach...", "menu": "Menu and filters",
@@ -53,6 +57,10 @@
       "h_ulasilamadi": "Could not reach the account service. Your progress is safe on this device."
     },
     es: {
+      "yukle": "Agrégala a tu celular como app", "yukle_baslik": "Agrega GTA Rota a tu pantalla de inicio",
+      "yukle_ios": ["Toca el botón Compartir {s} en la barra de Safari.", "Desliza hacia abajo y elige <b>Agregar a inicio</b>.", "Toca <b>Agregar</b>. GTA Rota se abrirá como una app."],
+      "yukle_diger": ["Abre el menú del navegador (⋮ o ☰).", "Elige <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>.", "Confirma. GTA Rota se abrirá como una app."],
+      "tamam": "Entendido", "yuklendi_app": "GTA Rota se agregó a tu pantalla de inicio",
       "baslik": "GTA Rota: mapa interactivo de GTA 6, más de 5.600 lugares en Leonida",
       "alt": "MAPA DE GTA 6", "yukleniyor": "CARGANDO LEONIDA",
       "ara": "Buscar: gun shop, safehouse, banco, Vice Beach...", "menu": "Menú y filtros",
@@ -92,6 +100,10 @@
   };
   // Turkce metinler: uygulamadaki ozgun metinler (ceviri yoksa bunlar gosterilir).
   S.tr = {
+    "yukle": "Telefona uygulama olarak ekle", "yukle_baslik": "GTA Rota'yı ana ekrana ekle",
+    "yukle_ios": ["Safari'nin alt çubuğundaki Paylaş düğmesine {s} dokun.", "Listeyi aşağı kaydır, <b>Ana Ekrana Ekle</b>'yi seç.", "<b>Ekle</b>'ye dokun. GTA Rota artık uygulama gibi açılır."],
+    "yukle_diger": ["Tarayıcının menüsünü aç (⋮ ya da ☰).", "<b>Uygulamayı yükle</b> ya da <b>Ana ekrana ekle</b>'yi seç.", "Onayla. GTA Rota artık uygulama gibi açılır."],
+    "tamam": "Tamam", "yuklendi_app": "GTA Rota ana ekrana eklendi",
     "baslik": "GTA Rota: GTA 6 Türkçe Harita, Leonida'daki 5.600+ Yer",
     "alt": "GTA 6 TÜRKÇE HARİTA", "yukleniyor": "LEONIDA YÜKLENİYOR",
     "ara": "Ara: gun shop, safehouse, banka, Vice Beach...", "menu": "Menü ve filtreler",

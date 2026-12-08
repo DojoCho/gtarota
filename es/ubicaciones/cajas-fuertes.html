@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas las Ubicaciones de Cajas fuertes en GTA 6 (311) con Mapa | GTA Rota</title>
+<meta name="description" content="Las 311 ubicaciones de Cajas fuertes en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:title" content="Todas las Ubicaciones de Cajas fuertes en GTA 6 (311) con Mapa | GTA Rota">
+<meta property="og:description" content="Las 311 ubicaciones de Cajas fuertes en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:image" content="https://gtarota.com/og-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/es/ubicaciones/cajas-fuertes.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/kasalar.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/safes.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/cajas-fuertes.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/safes.html">
+<link rel="stylesheet" href="../../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Mapa</a><a href="../tuyolar.html">Consejos</a><a href="../ubicaciones.html">Ubicaciones</a><a href="../hizmetler.html">Servicios</a><a href="../gercek-yerler.html">Lugares reales</a><a href="../hakkinda.html">Acerca de</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../../konum/kasalar.html" hreflang="tr">TR</a><a href="../../en/locations/safes.html" hreflang="en">EN</a><a href="../../es/ubicaciones/cajas-fuertes.html" hreflang="es" class="aktif">ES</a></span></nav>
+<h1>GTA 6: <span>Cajas fuertes</span></h1>
+<p class="giris">En GTA 6 hay 311 ubicaciones en la categoría Cajas fuertes. La mayoría están en Vice City (98), Vice Beach (29) y Port Gellhorn (23). Abajo aparecen región por región; toca una para abrirla en el mapa y marca lo que encuentres para guardar tu progreso.</p>
+<a class="dugme" href="../#yalniz=Kasalar">Ver todas en el mapa</a>
+<h2>Por región</h2><p><a href="#vice-city">Vice City (98)</a> · <a href="#vice-beach">Vice Beach (29)</a> · <a href="#port-gellhorn">Port Gellhorn (23)</a> · <a href="#capri">Capri (17)</a> · <a href="#ambrosia">Ambrosia (15)</a> · <a href="#hamlet">Hamlet (15)</a> · <a href="#lummox-county">Lummox County (12)</a> · <a href="#mariana-county">Mariana County (12)</a> · <a href="#key-lento">Key Lento (11)</a> · <a href="#waning-sands">Waning Sands (11)</a> · <a href="#rialto-islands">Rialto Islands (9)</a> · <a href="#leonard-county">Leonard County (7)</a> · <a href="#watson-bay">Watson Bay (7)</a> · <a href="#kelly-county">Kelly County (6)</a> · <a href="#millport">Millport (5)</a> · <a href="#belville">Belville (4)</a> · <a href="#port-vice-city">Port Vice City (3)</a> · <a href="#grassrivers">Grassrivers (2)</a> · <a href="#southwind">Southwind (2)</a> · <a href="#peregrine-bay">Peregrine Bay (2)</a> · <a href="#emerald-springs">Emerald Springs (2)</a> · <a href="#catalan-key">Catalan Key (2)</a> · <a href="#grayson">Grayson (2)</a> · <a href="#la-perle">La Perle (2)</a> · <a href="#vice-dale-county">Vice-Dale County (2)</a> · <a href="#buckskin">Buckskin (2)</a> · <a href="#vinewood-beach">Vinewood Beach (2)</a> · <a href="#starfish-island">Starfish Island (2)</a> · <a href="#belpoint">Belpoint (1)</a> · <a href="#frampton-islands">Frampton Islands (1)</a> · <a href="#leonida">Leonida (1)</a> · <a href="#vice-city-international-airport">Vice City International Airport (1)</a> · <a href="#tequesta">Tequesta (1)</a></p>
+<h2 id="vice-city">Vice City (98)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-308">Cash Box (behind a locked door)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-091">Office Safe</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-028">Office Safe - Chatfield Storage &amp; Logistics</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-029">Office Safe - Saber Shipping Facility</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-068">Safe</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-081">Safe</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-087">Safe</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-140">Safe (Decor Plaza)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-106">Safe (Fast Cash pawn shop)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-120">Safe (Pawn City)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-111">Safe (Richardson Jewelry)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-136">Safe (Vice City Narcos office)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-137">Safe (White Sand Jewelry Pawn)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-144">Safe (apartment across from the Kitty Litter apartment)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-116">Safe (back office)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-060">Safe (gaming room)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-064">Safe (gas station staff room)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-110">Safe (house)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-311">Safe (house)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-309">Safe (no code)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-132">Safe (pawn shop back room)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-122">Safe (second floor)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-130">Safe (second safe in the building)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-058">Safe (slum house)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-105">Safe (top-floor office)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-027">Safe - Casa Guardia</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-019">Safe - Cigar Import Front</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-102">Safe - Haunted House</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-032">Safe - Illegal Goods Store</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-018">Safe - Illegal Sneaker Trade</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-023">Safe - Leonida Carrier Warehouse</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-024">Safe - Parlor Apartments</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-026">Safe - Saber Shipping Facility</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-031">Safe - Slator Towing Inc</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-017">Safe - Sound4Sound Studio</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-053">Safe - Stormy</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-050">Safe - Vanessa</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-022">Safe -Janjak&#x27;s Garage</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-209">Safe: Balsero #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-213">Safe: Balsero #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-214">Safe: Balsero #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-215">Safe: Balsero #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-267">Safe: Balsero #7</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-237">Safe: Bayside</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-239">Safe: Bayside #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-240">Safe: Bayside #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-158">Safe: Crosstown #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-156">Safe: Decor District</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-157">Safe: Decor District #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-238">Safe: Decor District #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-253">Safe: Decor District #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-146">Safe: Downtown</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-147">Safe: Downtown #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-149">Safe: Downtown #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-192">Safe: Downtown #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-193">Safe: Downtown #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-194">Safe: Downtown #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-175">Safe: La Perle #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-148">Safe: Little Cuba</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-178">Safe: Little Cuba #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-180">Safe: Little Cuba #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-195">Safe: Little Cuba #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-196">Safe: Little Cuba #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-260">Safe: Little Cuba #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-263">Safe: Little Cuba #7</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-266">Safe: Little Cuba #8</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-301">Safe: Little Cuba #9</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-150">Safe: Peacock Bay</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-151">Safe: Peacock Bay #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-199">Safe: Peacock Bay #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-200">Safe: Peacock Bay #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-205">Safe: Peacock Bay #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-173">Safe: Rockridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-258">Safe: Rockridge #10</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-174">Safe: Rockridge #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-176">Safe: Rockridge #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-210">Safe: Rockridge #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-211">Safe: Rockridge #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-254">Safe: Rockridge #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-255">Safe: Rockridge #7</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-256">Safe: Rockridge #8</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-257">Safe: Rockridge #9</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-177">Safe: Salton #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-181">Safe: Salton #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-182">Safe: Salton #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-264">Safe: Salton #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-179">Safe: Southside</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-261">Safe: Southside #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-262">Safe: Southside #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-265">Safe: Southside #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-155">Safe: Stockyard</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-236">Safe: Stockyard #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-197">Safe: Tequesta #2</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-198">Safe: Tequesta #3</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-201">Safe: Tequesta #4</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-202">Safe: Tequesta #5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-203">Safe: Tequesta #6</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-204">Safe: Tequesta #7</a><small>Vice City</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (29)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-067">Safe</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-126">Safe (first floor)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-109">Safe (garage)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-025">Safe - Ocean Beach Lab</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-042">Safe - Ocean Beach Liquor Store</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-243">Safe: Decor District #4</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-246">Safe: Decor District #5</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-167">Safe: Ocean Beach</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-169">Safe: Ocean Beach #2</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-170">Safe: Ocean Beach #3</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-172">Safe: Ocean Beach #4</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-190">Safe: Ocean Beach #5</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-252">Safe: Ocean Beach #6</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-159">Safe: Vice Beach</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-251">Safe: Vice Beach #10</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-161">Safe: Vice Beach #2</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-162">Safe: Vice Beach #3</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-163">Safe: Vice Beach #4</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-164">Safe: Vice Beach #5</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-165">Safe: Vice Beach #6</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-166">Safe: Vice Beach #7</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-168">Safe: Vice Beach #8</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-171">Safe: Vice Beach #9</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-292">Safe: Vice City #2</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-293">Safe: Vice City #3</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-160">Safe: Washington Beach</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-241">Safe: Washington Beach #2</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-242">Safe: Washington Beach #3</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-247">Safe: Washington Beach #4</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="port-gellhorn">Port Gellhorn (23)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-009">Lieutenant Room Safe - La Cascara Motel</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-014">Locked Safe - Backroom Weed Front</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-090">Office Safe</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-006">Office Safe - Brooks Boatworks</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-015">Office Safe - Kingpin Bowling</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-108">Safe (Avery Pawn)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-123">Safe (Pawn &amp; Gun - Port Gellhorn)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-062">Safe (Prairie Court)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-094">Safe (destroyed room)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-138">Safe (ship, top deck)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-083">Safe (top of the ladder)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-013">Safe - June Warehouse</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-005">Safe - Stash House</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-220">Safe: Gellhorn International Raceway</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-270">Safe: Kelly County #6</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-302">Safe: Kelly County #7</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-303">Safe: Kelly County #8</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-216">Safe: Port Gellhorn</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-218">Safe: Port Gellhorn #3</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-271">Safe: Port Gellhorn #4</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-272">Safe: Port Gellhorn #5</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-098">Strongbox (pills)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-004">Warehouse Safe - Brooks Boatworks</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="capri">Capri (17)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-089">Safe</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-107">Safe (LTD office)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-095">Safe (bedroom closet)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-073">Safe (luxury watch inside)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-134">Safe (man tied to the bed)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-135">Safe (studio garage secret room)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-287">Safe: Capri #10</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-186">Safe: Capri #2</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-280">Safe: Capri #3</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-281">Safe: Capri #4</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-282">Safe: Capri #5</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-283">Safe: Capri #6</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-284">Safe: Capri #7</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-285">Safe: Capri #8</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-286">Safe: Capri #9</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-221">Safe: Mariana County #2</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-117">Security Box (jeweler)</a><small>Capri</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (15)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-114">Bedroom Safe</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-007">Locked Safe - Walker Farm</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-008">Office Safe - Hog Stars Garage</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-084">Safe</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-119">Safe (gas station)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-011">Safe - Biker Hideout</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-010">Safe - Irons Building Supply</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-133">Safe - Room 103</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-055">Safe - Room 115</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-052">Safe - Wash House</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-185">Safe: Ambrosia #2</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-276">Safe: Ambrosia #3</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-277">Safe: Ambrosia #4</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-278">Safe: Ambrosia #5</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-279">Safe: Ambrosia #6</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (15)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-036">Garage Safe - Nova Auto Junkyard</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-124">Safe</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-097">Safe (2nd-floor apartment)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-142">Safe (Globe Oil Food Center, Hamlet)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-129">Safe (Payline Loans)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-139">Safe (Quick Buck Loan)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-141">Safe (Ramon&#x27;s Groceries)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-143">Safe (Righto Cash &amp; Carry, Hamlet)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-096">Safe (back office)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-086">Safe Deposit Box (warehouse)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-184">Safe: Hamlet</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-191">Safe: Hamlet #2</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-273">Safe: Hamlet #4</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-274">Safe: Hamlet #5</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-275">Safe: Vice-Dale County #2</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-001">Locked Safe - Carter Mining Boathouse</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-002">RV Safe - Weed Grow</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-079">Safe (Lake Tallaloko cabin)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-121">Safe (no code)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-077">Safe - Angler&#x27;s Retreat</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-003">Safe - Weed Grow</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-085">Safe - Wood Mill</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-078">Safe - Woodland Whisper</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-103">Safe: Lummox County</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-206">Safe: Lummox County #2</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-208">Safe: Lummox County #3</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-207">Safe: Mount Kalaga</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="mariana-county">Mariana County (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-039">Dock Warehouse Safe - Sunset RV Park</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-033">Locked Safe - Mill Station Radar Base</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-038">Office Safe - Sunrise RV Park</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-071">Reinforced Safe (boat)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-131">Safe</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-104">Safe (Kingfishers camp)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-041">Safe (code 44017)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-092">Safe (gas station)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-057">Safe (shipwreck)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-030">Safe - Industrial Weed Grow</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-223">Safe: Mariana County #3</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-268">Safe: Mariana County #4</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-101">Cash Box (clothing store)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-061">Exotic Animals Front: Hidden Stash</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-082">Safe</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-044">Safe (bedroom)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-046">Safe - Canoes and Kayaks</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-040">Safe - Exotic Animal Front</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-049">Safe - Fleeca Bank (Key Lento)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-048">Safe - Gun Nut House</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-047">Safe - Keyline Paint Shop</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-051">Safe - VR Gamer House</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-269">Safe: Key Lento #2</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-118">Safe (Kowalski)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-127">Safe (garage)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-307">Safe: Leonard County #4</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-154">Safe: Waning Sands</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-225">Safe: Waning Sands #2</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-226">Safe: Waning Sands #3</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-227">Safe: Waning Sands #4</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-228">Safe: Waning Sands #5</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-229">Safe: Waning Sands #6</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-230">Safe: Waning Sands #7</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-231">Safe: Waning Sands #8</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="rialto-islands">Rialto Islands (9)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-020">Armory Safe - Vespucci Mansion</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-021">Armory Safe 2 - Vespucci Mansion</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-066">Safe</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-063">Safe (garage)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-065">Safe (garage)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-125">Safe (garage)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-296">Safe: Vice City #5</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-297">Safe: Vice City #6</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-298">Safe: Vice City #7</a><small>Rialto Islands</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-088">Safe</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-112">Safe ($9,000)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-310">Safe (underground bunker)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-012">Safe - Farm Fix Meth Lab</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-212">Safe: Balsero #3</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-305">Safe: Leonard County #2</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-306">Safe: Leonard County #3</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-115">Marina Warehouse Safe</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-035">Safe - Palmer Fishing Warehouse</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-034">Safe - Watson Bay Safe House</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-290">Safe: Mariana County #5</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-188">Safe: Watson Bay</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-189">Safe: Watson Bay #2</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-291">Safe: Watson Bay #3</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-099">Deposit Box (Tucker&#x27;s stand)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-016">Safe</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-093">Safe</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-153">Safe: Kelly County #3</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-219">Safe: Kelly County #4</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-217">Safe: Port Gellhorn #2</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="millport">Millport (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-076">Safe (no keypad)</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-235">Safe: Lummox County #4</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-232">Safe: Millport</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-233">Safe: Millport #2</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-234">Safe: Millport #3</a><small>Millport</small></div></div>
+</div>
+<h2 id="belville">Belville (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-113">Safe ($1,000)</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-187">Safe: Belville</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-288">Safe: Belville #2</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-289">Safe: Belville #3</a><small>Belville</small></div></div>
+</div>
+<h2 id="port-vice-city">Port Vice City (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-248">Safe: Port Vice City</a><small>Port Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-249">Safe: Port Vice City #2</a><small>Port Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-250">Safe: Port Vice City #3</a><small>Port Vice City</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-070">Safe - Abandoned Research Lab</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-037">Safe - Manatee Motel</a><small>Grassrivers</small></div></div>
+</div>
+<h2 id="southwind">Southwind (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-043">Safe - Southwind Gas Station ($458)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-183">Safe: Mariana County</a><small>Southwind</small></div></div>
+</div>
+<h2 id="peregrine-bay">Peregrine Bay (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-054">Safe - Drug Warehouse</a><small>Peregrine Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-222">Safe: Hamlet #3</a><small>Peregrine Bay</small></div></div>
+</div>
+<h2 id="emerald-springs">Emerald Springs (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-056">Safe (abandoned house)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-304">Safe: Kelly County #9</a><small>Emerald Springs</small></div></div>
+</div>
+<h2 id="catalan-key">Catalan Key (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-069">Safe</a><small>Catalan Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-300">Safe: Catalan Key #2</a><small>Catalan Key</small></div></div>
+</div>
+<h2 id="grayson">Grayson (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-075">Safe - Huck&#x27;s Pump N Go</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-072">Safe - Oceanside Trap House</a><small>Grayson</small></div></div>
+</div>
+<h2 id="la-perle">La Perle (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-080">Safe</a><small>La Perle</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-259">Safe: La Perle #3</a><small>La Perle</small></div></div>
+</div>
+<h2 id="vice-dale-county">Vice-Dale County (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-100">Safe (coast guard building)</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-299">Safe: Port Vice City #4</a><small>Vice-Dale County</small></div></div>
+</div>
+<h2 id="buckskin">Buckskin (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-128">Safe (gas station office)</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-224">Safe: Kelly County #5</a><small>Buckskin</small></div></div>
+</div>
+<h2 id="vinewood-beach">Vinewood Beach (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-245">Safe: Leonard County</a><small>Vinewood Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-244">Safe: Waning Sands #9</a><small>Vinewood Beach</small></div></div>
+</div>
+<h2 id="starfish-island">Starfish Island (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-295">Safe: Vice Beach #11</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-294">Safe: Vice City #4</a><small>Starfish Island</small></div></div>
+</div>
+<h2 id="belpoint">Belpoint (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-045">Safe - Belpoint Shipwreck</a><small>Belpoint</small></div></div>
+</div>
+<h2 id="frampton-islands">Frampton Islands (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-059">Safe (caravan)</a><small>Frampton Islands</small></div></div>
+</div>
+<h2 id="leonida">Leonida (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-074">Safe (garage)</a><small>Leonida</small></div></div>
+</div>
+<h2 id="vice-city-international-airport">Vice City International Airport (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-145">Safe: Salton</a><small>Vice City International Airport</small></div></div>
+</div>
+<h2 id="tequesta">Tequesta (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-safe-152">Safe: Tequesta</a><small>Tequesta</small></div></div>
+</div>
+<footer>Datos de lugares: <a href="https://map.gtadb.org">gtadb.org</a> y colaboradores; coleccionables y actividades: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ambos <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Este sitio no tiene relación con Rockstar Games ni Take-Two Interactive; Grand Theft Auto es una marca de Take-Two Interactive Software, Inc.<br>Última actualización: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Un proyecto de <a href="https://alitechit.com">AliTechIT</a>. Diseño y código del sitio: todos los derechos reservados.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

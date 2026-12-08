@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Silah Noktaları: 270 Konumun Tamamı, Haritalı | GTA Rota</title>
+<meta name="description" content="GTA 6&#x27;daki 270 Silah Noktaları konumunun tamamı, bölge bölge ve interaktif haritada. Türkçe.">
+<meta property="og:title" content="GTA 6 Silah Noktaları: 270 Konumun Tamamı, Haritalı | GTA Rota">
+<meta property="og:description" content="GTA 6&#x27;daki 270 Silah Noktaları konumunun tamamı, bölge bölge ve interaktif haritada. Türkçe.">
+<meta property="og:image" content="https://gtarota.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/konum/silah-noktalari.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/silah-noktalari.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/weapon-locations.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/ubicaciones-de-armas.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/weapon-locations.html">
+<link rel="stylesheet" href="../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Harita</a><a href="../tuyolar.html">Tüyolar</a><a href="../konumlar.html">Konumlar</a><a href="../hizmetler.html">Hizmetler</a><a href="../gercek-yerler.html">Gerçek yerler</a><a href="../hakkinda.html">Hakkında</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../konum/silah-noktalari.html" hreflang="tr" class="aktif">TR</a><a href="../en/locations/weapon-locations.html" hreflang="en">EN</a><a href="../es/ubicaciones/ubicaciones-de-armas.html" hreflang="es">ES</a></span></nav>
+<h1>GTA 6 <span>Silah Noktaları</span></h1>
+<p class="giris">GTA 6'da Silah Noktaları kategorisinde toplam 270 konum var. En çok Port Gellhorn (60), Vice City (43) ve Key Lento (30) bölgelerinde. Aşağıda hepsi bölge bölge listeleniyor; birine dokunursan haritada açılır. Bulduklarını haritada işaretleyip ilerlemeni kaydedebilirsin.</p>
+<a class="dugme" href="../#yalniz=Silah%20Noktalar%C4%B1">Hepsini haritada göster</a>
+<h2>Bölgelere göre</h2><p><a href="#port-gellhorn">Port Gellhorn (60)</a> · <a href="#vice-city">Vice City (43)</a> · <a href="#key-lento">Key Lento (30)</a> · <a href="#mariana-county">Mariana County (20)</a> · <a href="#lummox-county">Lummox County (15)</a> · <a href="#kelly-county">Kelly County (13)</a> · <a href="#grassrivers">Grassrivers (11)</a> · <a href="#leonard-county">Leonard County (10)</a> · <a href="#ambrosia">Ambrosia (10)</a> · <a href="#watson-bay">Watson Bay (9)</a> · <a href="#hamlet">Hamlet (7)</a> · <a href="#vice-beach">Vice Beach (7)</a> · <a href="#emerald-springs">Emerald Springs (3)</a> · <a href="#waning-sands">Waning Sands (3)</a> · <a href="#peregrine-bay">Peregrine Bay (2)</a> · <a href="#frampton-islands">Frampton Islands (2)</a> · <a href="#port-vice-city">Port Vice City (2)</a> · <a href="#rialto-islands">Rialto Islands (2)</a> · <a href="#hyde-island">Hyde Island (2)</a> · <a href="#southwind">Southwind (2)</a> · <a href="#capri">Capri (2)</a> · <a href="#leonida">Leonida (2)</a> · <a href="#millport">Millport (2)</a> · <a href="#maroon-key">Maroon Key (1)</a> · <a href="#abismo-key">Abismo Key (1)</a> · <a href="#belpoint">Belpoint (1)</a> · <a href="#vice-dale-county">Vice-Dale County (1)</a> · <a href="#vice-city-international-airport">Vice City International Airport (1)</a> · <a href="#belville">Belville (1)</a> · <a href="#bluegrass">Bluegrass (1)</a> · <a href="#little-hardin-island">Little Hardin Island (1)</a> · <a href="#ocean-beach">Ocean Beach (1)</a> · <a href="#key-largo">Key Largo (1)</a> · <a href="#starfish-island">Starfish Island (1)</a></p>
+<h2 id="port-gellhorn">Port Gellhorn (60)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-123">2 Crates (Focus)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-169">556 Assault Rifle (Rodgers Ranch, stand 8)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-034">556 Shortcut</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-072">ADB M350 Longarm</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-044">AT-T</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-133">Aluminum Bat (motel, 2nd floor)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-164">Baseball Bat</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-137">Baseball Bat (by a container)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-001">Basher Gorse 425</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-031">Clunker 556</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-078">Couch Potato Mustang .357</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-157">Cut Shovel</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-021">Darknite Drifter (Legendary)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-087">Duke Mustang .357 (trailer)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-118">Fortune &amp; Son Laird 350</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-041">Frag Grenades</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-045">Frag Grenades</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-158">Gas Can</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-162">Gas Can</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-145">Gorse Shotgun (June Warehouse)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-029">Grenade Launcher</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-094">Grenade Launcher &amp; Body Armor</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-002">Gutterball Moreland 850</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-097">H&amp;L .38 Revolver</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-161">Hammer</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-114">Hauners H-AT Rocket Launchers</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-070">Kolt &amp; Associates 556</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-062">Kolt &amp; Associates Vatra</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-085">LMG 6</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-036">Machete</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-151">Molotov Cocktail (garden box)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-023">Molotov Cocktails</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-091">Molotov Cocktails (box)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-050">Nightmare KZ-59</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-134">Nipper .38 Pistol</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-136">Pool Cue</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-065">Rocket Launcher</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-127">SM-69 Sniper Rifle</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-178">Scorpio Revolver (billboard)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-048">Scraper VF5C</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-081">Shotgun (Kingpin Bowling)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-163">Shovel</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-126">Small Hunting Rifle (rooftop)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-173">Smasher Aluminum Bat</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-135">Smasher Baseball Bat</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-148">Spade</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-152">Spade</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-153">Spade</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-042">Sticky Bombs</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-043">Sticky Bombs</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-046">Sticky Bombs</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-122">Sticky Bombs (ammo box)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-146">Vatra SMG</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-120">W-10 SMG (roadhouse)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-156">WCR-1 Compact Revolver</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-160">WCR-1 Compact Revolver</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-138">Wrench</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-144">Wrench</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-159">Wrench</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-147">Wrench (trailer tool box)</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="vice-city">Vice City (43)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-058">Backdoor Hobo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-056">Bruiser Super400</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-082">Candy Suxxx Bat</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-057">Chromium W-10</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-037">Cockroach Xtreme 556 Assault Rifle</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-028">Conspiracist Type 9 SMG</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-068">Dazzler DW-9</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-017">Deever Tech GLR40</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-089">Dumpster K17 MCD</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-125">ES9 (Quarter Mile)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-024">Eris Fresh DSG</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-166">Fairview FF-SR Sniper Rifle (billboard)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-032">GRX 556</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-139">Golf Clubs &amp; Shovel (garage)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-035">Guardia Brothers FRA</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-060">Guardia Brothers VF5</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-177">Hauners H-AT Rocket Launcher (Casa Guardia roof)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-131">Hawk &amp; Little Mediator</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-074">Hobo Shotgun (for sale)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-062">Honky Tonk Mustang .357</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-063">Iron &amp; Oak WCR-1</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-061">Laird 350 Sniper Rifle</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-048">Little Cuba Hind</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-083">Low Point Nipper .38</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-080">Molotov Cocktails &amp; Hammer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-061">Moneymaker W-10</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-060">Neon Sunset Type 9</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-119">Nipper .38 Pistol</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-004">PTT Youngin$ K17</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-086">Raul&#x27;s 1922</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-180">Rocket Launcher (crate)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-064">Rogue Alpha DRX</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-026">San4San Gorse 425</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-005">San4San K17</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-034">San4San KZ-59</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-130">San4San KZ-59 Assault Rifle</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-174">Sledgehammer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-093">Sniper Rifle &amp; Cleaver (butcher&#x27;s workshop)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-059">Spangled Vatra</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-010">Sticky Bombs</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-058">Sticky Bombs</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-084">Sticky Bombs (crate)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-044">The Guardian ES18</a><small>Vice City</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (30)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-086">Baseball Bat</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-167">Baseball Bat (apartment 1)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-168">Baseball Bat (trailer steps)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-116">Baseball Bat (trailer)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-070">Comshot</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-012">Comshot 12</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-039">Donnie&#x27;s H&amp;L .38</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-142">Girardi ES9 Pistol (Pay &#x27;n&#x27; Spray office)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-113">Golf Club</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-143">Golf Club (under the house)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-018">Golf Clubs</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-004">Gun Nut House</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-009">Gun Nut House: SMS-01</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-038">Gun Nut SMS-01</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-069">Gun Nut SMS-01</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-098">Gun Stash House</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-088">Hammer</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-141">Hammer</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-019">Los Santos Corkers Baseball Bat</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-047">Mahi Nipper .38</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-150">Molotov&#x27;s</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-015">Pump Shotgun</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-110">Ratchet Wrench</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-031">Scorpio Nipper .38</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-005">Sniper SM69 - Early game</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-115">W-22 Small Game Rifle</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-100">W-22 Small Hunting Rifle</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-079">Wortham WCR-1</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-090">Wrench</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-112">Wrench</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="mariana-county">Mariana County (20)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-002">Assassin Pistol</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-071">Brainwasher 1922</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-025">Chronic Vatra</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-012">Cold War 556</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-022">Deever Tech DSG, Girardi Super400, Fortune &amp; Son Laird 350</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-042">Donnie&#x27;s Knife</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-069">Double Cross Vatra (Heavy SMG)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-039">Drug Mule KZ-59</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-029">Hostile Super400</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-073">Kingfishers Akulus</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-017">Kozlov KZ-59 Assault Rifle</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-016">Laird 350 Longarm Rifle (Hunters event reward)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-170">Laird 350 Sniper Rifle (shack)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-101">Laird 350 Sniper Rifle (tower)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-003">Legendary Shotgun</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-103">Molotov Cocktails (crate)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-051">Shack Attack W-14</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-021">Soldier&#x27;s Combat Knife</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-104">Sticky Bombs (Wastelander crate)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-175">Wrench, Shovel and Gasoline (barn)</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (15)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-010">Dirty Drifter</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-052">Firebreak SM-69</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-041">Hunter&#x27;s Sniper Rifle (reward)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-085">Killtelligence SM-69</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-176">Laird 350 Sniper Rifle (hallway table)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-009">Lyle&#x27;s H&amp;L .38</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-023">Marabunta Grande Type 9</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-067">Martha&#x27;s 1922 Pistol</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-035">Redneck W-22</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-040">Rocket Launcher</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-171">Sticky Bombs (monster truck shed)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-018">Tallaloko Knife</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-008">The Patriarch DRX</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-096">Twin Laird 350 Sniper Rifle</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-013">Twin&#x27;s Laird 350</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (13)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-132">Baseball Bat (souvenir)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-165">Baseball Bat and Melee Weapons</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-051">Convict Kalinga .50</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-084">EJ&#x27;s K17</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-109">Golf Clubs (mini golf)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-006">Hellspawn Comshot 12</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-011">Laird 350 Sniper Rifle</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-080">Midlife Crisis VF5</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-155">Shovel and Spade</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-099">Shovels (hangar wall)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-106">Shrewsbury SM-69 Longarm</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-102">Sniper Rifle (hunter stand)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-117">Sticky Bombs (highway construction site)</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-024">Crabshack VF5 SMG (Unique Variant)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-036">Cruel Huntsman&#x27;s SM-69</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-032">Duke 556 Assault Rifle</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-083">Fortune &amp; Son Laird 350</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-025">Gold Revolver</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-013">Kingfishers Laird 350 (Legendary Sniper Rifle)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-014">Kingfishers W-22 (Legendary)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-121">Machete</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-073">Mister Mangrove Laird 350</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-179">Molotov Cocktails (barrels)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-026">Sniper Rifle</a><small>Grassrivers</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-050">Black Eagle Import Kalinga .50</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-053">Hillinger Boomer</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-020">M306 TMR Rifle (Black Eagle Import)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-065">Nite Raptor K17</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-057">Nitepower AZ1200</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-049">Pocketblast DSG</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-040">President Russo&#x27;s Pistol</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-129">Rocket Launcher (bunker)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-028">Throttler Verro</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-154">W-22 Small Game Rifle</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-033">Bat Batesaurio</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-030">Final Chapter KVGA-12</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-027">Final Chapter Shortstraw</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-068">Flare Gun</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-047">Gun Nut House: SM-01</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-090">Gun Nut SMS-01</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-045">Jack Sheepe H&amp;L .38</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-022">Ride Free H&amp;L .38</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-030">Shrewsbury SM69 Sniper Rifle</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-007">Stoner K17 MCD</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (9)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-124">FF-SR Sniper Rifle</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-053">Fincredible Laird 350</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-082">Flare Gun</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-007">Hobo Shotgun</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-079">Hunter&#x27;s Laird 350</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-063">La Polilla Negra KZ-59</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-043">La Polilla Negra VF-G1</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-008">Molotov Cocktails</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-049">Molotov Cocktails</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-087">Brian&#x27;s 1922</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-006">Hobo Shotgun (Marabunta Grande warehouse)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-033">Marabunta Grande KZ-59</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-056">Rocket Launcher</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-066">Sand Storm ES9</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-067">The Silver 1922</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-089">Weapons in Two Parked Cars</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-092">DWNPLY&#x27;s K17</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-016">FIB SM-69</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-014">IAA SMS-01</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-015">Internal Affairs FF-SR</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-011">Little Friend W-10</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-037">Vice City Heathen</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-064">Zodiac Nipper .38</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="emerald-springs">Emerald Springs (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-128">ADB M350</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-077">Explorer&#x27;s Knife</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-055">Swamp Bait Akulus</a><small>Emerald Springs</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-074">Pete&#x27;s KZ-59</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-081">Pete&#x27;s KZ-59 Assault Rifle</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-107">Wrench</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="peregrine-bay">Peregrine Bay (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-038">.50 Pistol</a><small>Peregrine Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-052">Molotov Cocktails</a><small>Peregrine Bay</small></div></div>
+</div>
+<h2 id="frampton-islands">Frampton Islands (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-077">Deadringer 1922</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-066">Money Bag &amp; Deadringer 1922 Pistols</a><small>Frampton Islands</small></div></div>
+</div>
+<h2 id="port-vice-city">Port Vice City (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-071">Cargo H&amp;L .38</a><small>Port Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-020">Mercenary LMG 6</a><small>Port Vice City</small></div></div>
+</div>
+<h2 id="rialto-islands">Rialto Islands (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-075">Kingpin Heathen</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-091">Monty&#x27;s 1922</a><small>Rialto Islands</small></div></div>
+</div>
+<h2 id="hyde-island">Hyde Island (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-072">Island Poacher FF-50</a><small>Hyde Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-019">Shark Knife</a><small>Hyde Island</small></div></div>
+</div>
+<h2 id="southwind">Southwind (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-092">Molotov Cocktails (crate)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-054">Mossy Mediator</a><small>Southwind</small></div></div>
+</div>
+<h2 id="capri">Capri (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-078">CPD Moreland 850</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-046">Woodhatch Longshot</a><small>Capri</small></div></div>
+</div>
+<h2 id="leonida">Leonida (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-111">Rocket Launcher H-AT</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-055">Star Spangled 556</a><small>Leonida</small></div></div>
+</div>
+<h2 id="millport">Millport (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-172">Cleaver</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-105">Copperheads W-14</a><small>Millport</small></div></div>
+</div>
+<h2 id="maroon-key">Maroon Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-001">Sniper Rifle</a><small>Maroon Key</small></div></div>
+</div>
+<h2 id="abismo-key">Abismo Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-027">Baseball Bat</a><small>Abismo Key</small></div></div>
+</div>
+<h2 id="belpoint">Belpoint (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-076">Turnt Nipper .38</a><small>Belpoint</small></div></div>
+</div>
+<h2 id="vice-dale-county">Vice-Dale County (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-003">Quarter Mile ES9</a><small>Vice-Dale County</small></div></div>
+</div>
+<h2 id="vice-city-international-airport">Vice City International Airport (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-095">Hauners H-AT</a><small>Vice City International Airport</small></div></div>
+</div>
+<h2 id="belville">Belville (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-059">Watcher Pro Moreland 850</a><small>Belville</small></div></div>
+</div>
+<h2 id="bluegrass">Bluegrass (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-108">Hillinger M306 TMR</a><small>Bluegrass</small></div></div>
+</div>
+<h2 id="little-hardin-island">Little Hardin Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-076">Cursed Knife</a><small>Little Hardin Island</small></div></div>
+</div>
+<h2 id="ocean-beach">Ocean Beach (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-140">Duke Mustang .357 Revolver</a><small>Ocean Beach</small></div></div>
+</div>
+<h2 id="key-largo">Key Largo (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-weapon-spawn-149">Fuel</a><small>Key Largo</small></div></div>
+</div>
+<h2 id="starfish-island">Starfish Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-unique-weapon-088">Furry DW-9</a><small>Starfish Island</small></div></div>
+</div>
+<footer>Yer verisi: <a href="https://map.gtadb.org">gtadb.org</a> ve katkıda bulunanlar; koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ikisi de <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Bu site Rockstar Games ve Take-Two Interactive ile bağlantılı değildir; Grand Theft Auto, Take-Two Interactive Software, Inc.'nin ticari markasıdır.<br>Son güncelleme: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Bir <a href="https://alitechit.com">AliTechIT</a> projesidir. Site tasarımı ve kodu: tüm hakları saklıdır.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

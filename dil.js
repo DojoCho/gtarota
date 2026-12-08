@@ -10,7 +10,7 @@
   var DILLER = ["tr", "en", "es"];
   var ANAHTAR = "gtarota.dil";
   var dil = "tr";
-  var m = location.search.match(/[?&]lang=(tr|en|es)\b/);
+  var m = location.search.match(/[?&]lang=(tr|en|es)\b/) || location.pathname.match(/^\/(en|es)\//);
   if (m) { dil = m[1]; try { localStorage.setItem(ANAHTAR, dil); } catch (e) { } }
   else { try { var d = localStorage.getItem(ANAHTAR); if (DILLER.indexOf(d) >= 0) { dil = d; } } catch (e) { } }
 
@@ -220,9 +220,15 @@
       var d = e.target.getAttribute && e.target.getAttribute("data-dil");
       if (!d || d === dil) { return; }
       try { localStorage.setItem(ANAHTAR, d); } catch (x) { }
-      location.href = location.pathname + (d === "tr" ? "" : "?lang=" + d) + location.hash;
+      location.href = "/" + (d === "tr" ? "" : d + "/") + location.hash;
     };
   }
+
+  // Ziyaret istatistigi dile gore ayrilsin: Turkce disindaki harita ziyaretleri /en/ ya da /es/ olarak sayilir.
+  window.goatcounter = window.goatcounter || {};
+  window.goatcounter.path = function (p) {
+    return dil !== "tr" && !/^\/(en|es)\//.test(location.pathname) ? "/" + dil + p : p;
+  };
 
   window.gtaDil = { dil: dil, t: t, katAd: katAd, katTum: katTum };
   uygula();

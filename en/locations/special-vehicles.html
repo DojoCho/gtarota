@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All GTA 6 Special Vehicles Locations (550) on a Map | GTA Rota</title>
+<meta name="description" content="All 550 Special Vehicles locations in GTA 6, region by region, on an interactive map. Track what you find.">
+<meta property="og:title" content="All GTA 6 Special Vehicles Locations (550) on a Map | GTA Rota">
+<meta property="og:description" content="All 550 Special Vehicles locations in GTA 6, region by region, on an interactive map. Track what you find.">
+<meta property="og:image" content="https://gtarota.com/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/en/locations/special-vehicles.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/ozel-araclar.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/special-vehicles.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/vehiculos-especiales.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/special-vehicles.html">
+<link rel="stylesheet" href="../../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Map</a><a href="../tuyolar.html">Tips</a><a href="../locations.html">Locations</a><a href="../hizmetler.html">Services</a><a href="../gercek-yerler.html">Real places</a><a href="../hakkinda.html">About</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../../konum/ozel-araclar.html" hreflang="tr">TR</a><a href="../../en/locations/special-vehicles.html" hreflang="en" class="aktif">EN</a><a href="../../es/ubicaciones/vehiculos-especiales.html" hreflang="es">ES</a></span></nav>
+<h1>GTA 6 <span>Special Vehicles</span></h1>
+<p class="giris">There are 550 locations in the Special Vehicles category in GTA 6. Most of them are in Vice City (88), Port Gellhorn (60) and Capri (41). Below they are listed region by region; tap one to open it on the map, and mark what you find to save your progress.</p>
+<a class="dugme" href="../#yalniz=%C3%96zel%20Ara%C3%A7lar">Show all on the map</a>
+<h2>By region</h2><p><a href="#vice-city">Vice City (88)</a> · <a href="#port-gellhorn">Port Gellhorn (60)</a> · <a href="#capri">Capri (41)</a> · <a href="#key-lento">Key Lento (40)</a> · <a href="#mariana-county">Mariana County (31)</a> · <a href="#vice-beach">Vice Beach (30)</a> · <a href="#ambrosia">Ambrosia (29)</a> · <a href="#lummox-county">Lummox County (27)</a> · <a href="#kelly-county">Kelly County (26)</a> · <a href="#waning-sands">Waning Sands (19)</a> · <a href="#rialto-islands">Rialto Islands (17)</a> · <a href="#starfish-island">Starfish Island (17)</a> · <a href="#watson-bay">Watson Bay (14)</a> · <a href="#grassrivers">Grassrivers (14)</a> · <a href="#hamlet">Hamlet (12)</a> · <a href="#grayson">Grayson (10)</a> · <a href="#leonard-county">Leonard County (10)</a> · <a href="#leonida">Leonida (7)</a> · <a href="#belville">Belville (7)</a> · <a href="#emerald-springs">Emerald Springs (6)</a> · <a href="#vice-city-international-airport">Vice City International Airport (6)</a> · <a href="#vinewood-beach">Vinewood Beach (5)</a> · <a href="#vice-dale-county">Vice-Dale County (4)</a> · <a href="#goose-key">Goose Key (3)</a> · <a href="#millport">Millport (3)</a> · <a href="#buckskin">Buckskin (3)</a> · <a href="#southwind">Southwind (3)</a> · <a href="#stafish-island">Stafish Island (3)</a> · <a href="#moreau">Moreau (2)</a> · <a href="#gellhorn-international-raceway">Gellhorn International Raceway (2)</a> · <a href="#port-vice-city">Port Vice City (2)</a> · <a href="#la-perle">La Perle (1)</a> · <a href="#peregrine-bay">Peregrine Bay (1)</a> · <a href="#buck-creek">Buck Creek (1)</a> · <a href="#belpoint">Belpoint (1)</a> · <a href="#dalton-island">Dalton Island (1)</a> · <a href="#maroon-key">Maroon Key (1)</a> · <a href="#catalan-key">Catalan Key (1)</a> · <a href="#hyde-island">Hyde Island (1)</a> · <a href="#gloriana-key">Gloriana Key (1)</a></p>
+<h2 id="vice-city">Vice City (88)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-188">&#x27;65 Albany Buccaneer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-075">Albany &#x27;77 Manana</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-275">Albany Booty Bang Cavalcade</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-243">Albany Narcos Cavalcade</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-114">Albany Sunrise Emperor</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-299">Albany Sunrise Emperor</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-211">Annis &#x27;90 Elegy</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-159">Annis Elegy &#x27;90</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-162">Annis Elegy &#x27;90 (wreck)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-223">Annis Venturas BLVD Elegy</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-210">Benefactor DWNPLY&#x27;s Schutzen</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-050">Benefactor Nightlight Schafer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-127">Bravado &#x27;69 Gauntlet (HWL YEAH)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-156">Bravado Aphid</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-014">Bravado Banshee (Randy&#x27;s request)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-238">Brute Cherry Popper Boxville</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-040">Buckingham Bourbon Windsor</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-265">Buckingham Dragonfly Volatus</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-165">Buckingham Jubilee (dealership)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-147">Buckingham SuperVolito (helicopter)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-270">Calder Ocean Pearl CB69</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-048">Canis Gunrunner Kamacho</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-115">Cargo Ship (drivable)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-030">Cheetah (1010 Murals reward)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-221">Declasse &#x27;20 Impaler (pink)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-227">Declasse Blue Silk Walton</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-045">Declasse Pink Gin Tulip</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-214">Declasse Tap-Tap Walton</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-208">Dinka Crushed Velvet Double-T</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-221">Dinka DIY Chavos</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-167">Donk Verus (Leonida Man)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-054">Dundreary Cherry Bomb Chino</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-196">Dundreary Chino &#x27;65</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-078">Dundreary Chino (1965)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-074">Emperor Sultan</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-083">Garage Tigers</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-068">Granforma Tsunami Zorrusso</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-098">Grotti Dolce Vita RSX</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-268">Grotti Preziosa Cheetah</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-062">Imponte Bloodbath Phoenix</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-153">Invetero Coquette Classic (Raul&#x27;s)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-125">Invetero Coquette D10 (Graffiti)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-012">Invetero Coquette D10 (Randy&#x27;s request)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-288">Invetero Oubliette Coquette</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-061">Lowrider (garage)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-228">Maibatsu Manchez (roof hatch)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-058">Maibatsu Speedy Boomazoom</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-254">Maibatsu Speedy Boomazoom</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-064">Maibatsu Tropical Manchez</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-181">PFISTER GROWLER</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-011">Pegassi &#x27;96 Infernus (Randy&#x27;s request)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-041">Pegassi Charred Toros</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-102">Pegassi Infernus (purple)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-236">Pegassi Lipgloss Vitello</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-271">Pegassi Mojito Tempesta</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-245">Pegassi Raul&#x27;s Tempesta</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-007">Pegassi Tempesta</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-024">Pegassi Tempesta</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-018">Pegassi Tempesta (Off-Road Kit)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-160">Pegassi Toros</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-203">Pegassi Vitello</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-052">Pfister Class Act Comet</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-272">Pfister Gentrifier Comet</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-204">Piccia Furia</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-015">Piccia Furia (Randy&#x27;s request)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-131">Pink Speedboat</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-106">Principe Emilio&#x27;s Lectro</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-274">Principe Thicc Esskey</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-149">Progen Emerus</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-235">Progen Honeycomb Emerus</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-051">Progen Purple Drank Emerus</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-108">Seaplanes and Helicopters (island)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-244">Tuff Millionaire BMX</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-035">Ubermacht FCR 1000</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-216">Vapid Anarchist Dominator</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-232">Vapid Garado &#x27;70</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-032">Vapid Guardian TX2 (Lowrider)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-233">Vapid Kinetic Dominator</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-225">Vapid Peppermint Stanier</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-069">Vapid Rumpo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-213">Vapid Shifter (Café Caballo van)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-233">Vapid Slamvan &#x27;56 (on a trailer)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-211">Western Blood Fever Sovereign</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-251">Western Cultist Nightblade</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-225">Willard Transient (tuned gang car)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-222">Übermacht &#x27;85 Sentinel</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-232">Übermacht Bareback Cypher</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-241">Übermacht Pop Art Cypher</a><small>Vice City</small></div></div>
+</div>
+<h2 id="port-gellhorn">Port Gellhorn (60)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-118">&#x27;95 Bison 900</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-298">Albany Cuban Hermes</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-133">Albany Emperor (&#x27;85)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-135">Albany Manana (&#x27;77)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-182">Albany Primo (wreck)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-009">Annis &#x27;95 Hellion (Moses&#x27; request)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-116">Annis Elegy (Drift)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-229">BMX (on the lawn)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-124">Benefactor Schafter V12</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-017">Bravado Banshee</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-024">Bravado Circles of Hell Youga</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-140">Bravado Gauntlet Hellfire (modified)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-123">Bravado Youga (&#x27;74)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-015">Buzzard (helicopter)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-139">Candyman Scorcher</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-004">Canis &#x27;82 Crawler (Moses&#x27; request)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-106">Canis Kamacho</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-117">Declasse &#x27;86 Rancher (Stars and Stripes)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-146">Declasse Beer Nuts Yosemite</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-035">Declasse Fruit Outlet Walton</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-018">Declasse Red Apple Orchard Rancher</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-007">Declasse Yosemite 1500 (Moses&#x27; request)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-190">Del Perro Glacier Erode</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-132">Dinka &quot;She&#x27;s All That&quot; Blista</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-113">Driveshaft Legends: Marshall</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-203">Dundreary Sal&#x27;s Chino</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-200">Emperor Moses&#x27; Sultan</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-186">HVY B3000 Excavator</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-170">HVY TH42 Telehandler</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-099">Imponte Phoenix (&#x27;77)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-122">Jet Ski (trailer)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-003">Karin &#x27;85 Futo (Moses&#x27; request)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-034">Karin Busted Cheater Rebel</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-105">Karin Cheshire Rebel (Barn Find)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-199">Lapwing Silver Bullet Mallard</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-110">MER-CAN Outlaw Love Buggy</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-124">Maibatsu Blue Drake Penumbra</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-094">Maibatsu Pharaoh Sanchez</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-122">Maibatsu Yesteryear Boomazoom</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-104">Partytime Caddy</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-005">R33 Skyline-style Sports Car</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-134">Rental Bus (church)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-136">Rumpo (wreck)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-179">Shitzu Shining Sea Squalo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-042">Truck (garage)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-013">Vapid &#x27;65 Dominator</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-202">Vapid Caracara 4x4 (doorless)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-204">Vapid Darkling Dominator</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-145">Vapid Dominator ASP</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-029">Vapid Firebug Dominator</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-008">Vapid Marshall</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-238">Vapid Sandking XT</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-214">Vapid Shifter (Uncle Jack&#x27;s Liquor van)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-216">Vapid Shifter (Uncle Jack&#x27;s Liquor van, garage)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-025">Vapid Smuggler Caracara</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-036">Vapid Truth &amp; Justice Caracara</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-037">Walter Ghost Cruiser</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-293">Western Obsidian Sovereign</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-193">Übermacht Cypher</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-100">Übermacht Cypher (track livery)</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="capri">Capri (41)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-292">Annis Pixel Elegy</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-179">Ascot Paragon</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-012">Bombora S23 CS (Boat)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-138">Bravado Banshee</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-047">Bravado Elven Queen Youga</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-300">Buckingham Diamond Jubilee</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-289">Buckingham GILF Windsor</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-052">Declasse &#x27;74 Vamos</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-301">Declasse Akane (Anime wrap)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-061">Declasse Beach Candy Bobcat</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-141">Declasse Bobcat 500 (1955, Jack Sheepe livery)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-059">Declasse Bugstars Burrito</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-055">Declasse Ghosts Exposed Parkland</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-050">Declasse Vamos (1974)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-096">Dundreary Chino (1965, Puerto Rican flag)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-055">Granforma Zorrusso</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-178">Infernus 1996</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-105">Invetero &#x27;64 Coquette</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-053">Invetero Enforcer Coquette</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-028">Kit Car (project car)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-252">Maibatsu Party Girl Penumbra</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-133">Manga-Livery Hatchback</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-057">Mer-Can Blast</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-100">Peacock Sovereign (motorcycle)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-115">Pegassi Splattered Vitello</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-039">Pegassi Tempesta</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-038">Pegassi Vitello</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-104">Pegassi Vitello</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-137">Pegassi Vitello (Orange)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-249">Pfister Buttermilk Comet Retro</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-135">Pfister Comet (&#x27;88)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-010">Pfister Neon</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-097">Principe Alvino</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-130">Progen Seaspray Emerus</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-046">Seaplane (Dodo)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-089">Sentinel &#x27;85 (custom)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-253">Sirius Springtime Sungrazer</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-126">Stallion (1968)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-264">Vapid Jackals Caracara</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-056">Vapid Red Hot Hustler</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-189">coquette 1964</a><small>Capri</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (40)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-019">Akane (custom paint job)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-086">Albany Devanity (1959)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-021">Bombora S23</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-118">Bravado Gauntlet Hellfire</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-102">Bravado Gauntlet Hellfire</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-169">Bravado Gauntlet Hellfire (under the house)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-082">Bravado Tropic Dawn Youga</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-172">Brute Taco Truck</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-291">Brute Tiny Frank&#x27;s Boxville</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-184">Bucket Truck</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-116">Canis Mesa (skull)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-187">Cement Truck</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-070">Crest Kayak</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-091">Declasse Akane (Anime wrap)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-085">Declasse Cousin Carlo&#x27;s Akane</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-200">Declasse Walton &#x27;81</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-069">Del Perro Scorcher</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-131">Dinka Blista (&#x27;85)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-068">Dinka Enduro (1972)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-128">Grotti Carbonizzare</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-287">Imponte Blazin&#x27; Phoenix</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-098">Imponte Ruiner Turbo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-092">Karin Futo &#x27;85 (collector condition)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-144">Maibatsu Penumbra (Shirley&#x27;s)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-083">Nagasaki Rudolph Tao</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-205">Nagasaki Tao (Kraken paint)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-150">Nagasaki Tao (boat)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-208">Nagasaki Trail Blazer</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-207">Rare Bicycle</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-071">Seashark Hydroblast</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-109">Seashark Sedna (Graffiti)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-095">Shyster Flower Child Woodland</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-107">Spiderweb Coquette</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-093">Squalo &quot;Street Art&quot;</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-183">Tractor Trailer</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-088">Twinstripe Vigero</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-121">Vapid DriveShaft Hustler</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-084">Vapid Shrimp and Save Shifter</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-009">Western Sovereign 107</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-219">Übermacht Apoc (Mandy&#x27;s house)</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="mariana-county">Mariana County (31)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-041">Airgator Airboat 09</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-224">Bottom Duster (biplane)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-281">Bravado King of Swing Youga</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-166">Bravado Swamp Blaster</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-073">Buckingham Maverick</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-142">Declasse Bobcat 500 (1955)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-261">Declasse Endurance Mamba GT</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-073">Declasse Mountain Yosemite</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-108">Gator Shack Bison</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-063">Hauners Ridgway</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-286">Lapwing Pussycat Mammatus</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-081">Lure Predator Rainbow Ripple L20S</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-127">Maibatsu Royal Sanchez</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-001">Mammatus</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-064">Mammoth Patriot &#x27;92</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-031">Military Helicopter</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-056">Nagasaki Sea Sparrow</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-081">Nagasaki Sea Sparrow</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-087">Nagasaki Sea Sparrow</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-210">Nagasaki Sea Sparrow</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-277">Osprey Erotic Journey</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-262">Reynolds Revival Kit Car</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-163">S23 CCS (riverboat)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-260">Schyster Born Free Deviant</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-016">Sea Sparrow (helicopter)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-259">Sirius Axanthic Transgressor</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-044">Tanks</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-257">Vapid Citrus Ganado</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-060">Vapid Cultivator Sandking</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-263">Vapid Survivor Riata</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-276">Vapid Wyman&#x27;s &#x27;67 Dominator Buggy</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (30)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-004">&#x27;55 Stainer (Ultimate Edition)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-246">Albany Cereza Manana</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-231">Annis Chameleon Elegy</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-143">Benefactor Lagoon Schafter</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-205">Benefactor Red Queen Dubsta</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-201">Buckingham Diamond Jubilee</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-125">Buckingham Swift (rooftop helipad)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-067">Canis Mesa</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-085">Decker Crake (helicopter)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-228">Declasse Seafoam Picador</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-206">Gallivanter Big Shot Baller-STD</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-013">Granforma Zorrusso (Randy&#x27;s request)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-086">Maibatsu Penumbra FF (Paul Walker tribute)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-014">Maverick (helicopter)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-090">Pegassi Gold Rush Tempesta</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-240">Pegassi Gold Rush Tempesta</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-234">Pegassi Interceptor (police recruitment event)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-089">Pegassi Tempesta (Gold)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-042">Pegassi Valiant Tempesta</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-123">Pfister &#x27;88 Comet</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-119">Pfister Comet S2 (orange)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-141">Pfister Hornet Growler</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-215">Piccia Dragon Gate Furia</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-145">Princess Jubilee</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-212">Shitzu Typhoon Squalo</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-039">Vapid Brimstone Golfer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-043">Vapid Golfer Infernale</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-139">Vapid Hustler (1932)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-217">Western Malibu Zombie Bobber</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-209">Western Oxygen Zombie Bobber</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (29)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-008">Ascot Paragon (Randy&#x27;s request)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-183">Bravado Allegiance Dorado</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-026">Bravado Copperheads Gauntlet</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-027">Bravado Devil&#x27;s Rope Gauntlet</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-096">Bravado Revenant Gauntlet</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-028">Classique Emancipator Stallion</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-173">Declasse Akane (anime wrap)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-170">Declasse Battler Picador</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-223">Dundreary &#x27;65 Chino (driveway)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-188">JoBuilt 1776 Phantom</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-185">Karin Trash Rebel</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-148">Kyle&#x27;s Mallard</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-180">LCC Final Chapter Avarus</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-030">LCC Monarch Avarus</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-172">Maibatsu Blue Drake Penumbra</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-302">Maibatsu Independence Boomazoom</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-193">Maibatsu Sweet Land Caddy</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-031">Nagasaki Hung Carbos RS</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-171">Osprey Erotic Journey</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-022">Pegassi Gold Rope Infernus</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-174">Rugger Henshaw Rhode</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-032">Sirius Holdout Sungrazer</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-152">Sungrazer (garage behind the building)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-180">Vapid Hustler</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-173">Vapid Murica Dominator</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-186">Vapid Old Glory Caracara</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-236">Vapid Reclaimer &#x27;70 (needs restoration)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-005">Western Nightblade (Moses&#x27; request)</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-178">Willard Getaway Grouse</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (27)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-010">Albany Verdant Buccaneer</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-008">Annis &#x27;95 Hellion</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-033">Bombora S23 CCS</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-034">Bombora S23 CCS</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-004">Bravado Bison 1800</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-185">Bravado bison 900 (1995) (wreck)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-009">Buckingham Volatus</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-006">Canis Nancy&#x27;s Crawler</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-152">Classique Apocalypse Stallion</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-014">Declasse Flower Powered Rancher</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-001">Declasse Martha&#x27;s Vamos</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-005">Del Perro Scorcher</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-022">Dinka Enduro</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-016">Dinka Verus</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-077">Dodo Seaplane</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-154">Maibatsu Tactical Caddy</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-023">Martha&#x27;s Declasse</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-045">Nagasaki Tao, Seashark Hydroblast &amp; Seashark Sedna (dock)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-047">National Park Rangers Maverick</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-002">Pegassi Tempesta (Randy&#x27;s request)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-143">Tormentor Street Blazer (ATV)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-218">Vapid Caracara 4x4 (garage)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-011">Vapid Finns Reclaimer</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-003">Vapid Grady&#x27;s Slamvan</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-113">Vapid Riata</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-153">Vapid Venomous Marshall</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-155">Western Dirt Rocket Zombie Bobber</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (26)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-126">BF &#x27;77 Bandito (Stars and Stripes)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-019">BF Sludge Wraith Injection</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-165">Benefactor Freddie&#x27;s Dubsta</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-162">Bottcher Meteor Duster</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-239">Bravado Acid Youga</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-076">Bravado Banshee</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-147">Buckingham Swift</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-088">Coast Guard Helicopter</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-120">Declasse Akane (Stripped)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-294">Declasse Applesauce Bobcat</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-182">Declasse Trippin&#x27; Picador</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-132">Declasse Yosemite (&#x27;67, dairy farm)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-065">HVY Airtug</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-184">Lapwing Kyle&#x27;s Mallard</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-192">MTL Dumper</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-136">Maibatsu Manchez (Pink/Blue)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-163">Maibatsu Spec Ops Boomazoom</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-040">Mer-Can Outlaw UTV (Purple)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-297">Nagasaki Chrome Street Blazer</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-027">Pegassi Toros</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-053">Vapid &#x27;56 Slamvan</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-020">Vapid Beer Monster Marshall</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-066">Vapid Sandking XT</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-046">Vapid Smush! Ganado</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-167">Vapid Venomous Marshall</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-237">Western DriveShaft Sovereign</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (19)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-120">Benefactor Spritz</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-021">Brute Boxville</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-176">Buckingham Black Dragon Maverick</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-181">Classique Rampant Stallion</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-157">Devanity &#x27;59 (garage)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-093">Emperor Vectre</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-177">Lapwing Black Dragon Mallard</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-175">Maibatsu Berserker Sanchez</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-191">Maibatsu Donk Boomazoom</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-189">Maibatsu Donk Caddy</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-169">Maibatsu Glamor Caddy</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-187">Maibatsu Lowrider Boomazoom</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-192">Maibatsu Lowrider Caddy</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-195">Maibatsu Memorial Sanchez</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-194">Maibatsu Pink Champagne Caddy</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-006">Pegassi Vitello (Randy&#x27;s request)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-146">Pfister Comet S2 (&#x27;SO SALTY&#x27; plate)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-023">Taci Ragno</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-121">Vapid Caracara 4x4</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="rialto-islands">Rialto Islands (17)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-209">Albany Devanity &#x27;59 (lowrider)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-158">Albany Manana</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-084">Benefactor Schutzen</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-129">Benefactor Schutzen</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-219">Calder Dot Matrix Dibnah</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-224">Grotti Dolce Vita RSX</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-103">Grotti Itali RSX (black &amp; white)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-226">Maibatsu Nugget Boomazoom</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-175">PFISTER COMET 88</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-197">Pegassi Infernus &#x27;96</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-140">Pegassi Lustrous Toros</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-191">Pegassi Toros</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-230">Pfister Bubblegum Growler</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-206">Pfister Comet &#x27;88 (purple, custom rims)</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-229">Pfister Pink Licorice Astron</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-044">Progen Royal Ruby Emerus</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-144">Vice Vinyl Coquette</a><small>Rialto Islands</small></div></div>
+</div>
+<h2 id="starfish-island">Starfish Island (17)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-057">Annis Elegy &#x27;90</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-226">Ascot Paragon (garage)</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-112">Benefactor Dubsta</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-250">Benefactor Fatstaks Dubsta</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-128">Benefactor Gilded Dubsta</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-090">Buckingham Windsor Drop</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-101">Cheetah (POUNCE plate)</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-091">Gallivanter Baller ST-D</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-235">Golden Jet Ski (garage)</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-111">Grotti Itali RSX</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-080">Manhole Tags: Reward Car</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-248">Pegassi Dante&#x27;s Vitello</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-110">Pegassi Vitello</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-155">Pegassi Vitello</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-092">Piccia Furia</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-242">Principe Burnished Alvino</a><small>Starfish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-049">Truffade Andrew Node&#x27;s Thrax</a><small>Starfish Island</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (14)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-111">Blazing Mallard</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-067">Brute Cherry Popper Boxville</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-071">Camus Black Moth Kamacho</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-065">Declasse Caliente Picador</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-095">Dundreary Chino (1965, Cuban flag)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-278">Imponte Soaring Phoenix</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-066">Lapwing Stolen Valor 300-H</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-279">Nagasaki Azalea Street Blazer</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-280">Osprey DriveShaft Journey</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-003">Pfister sports car</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-194">Sea Sparrow</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-072">Sirius &#x27;61 Sungrazer</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-282">Vapid Rocket Slamvan</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-070">Western Magma Cliffhanger</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (14)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-215">Airboat</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-079">Airgator Dr Sheehan&#x27;s Airboat</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-097">Bravado Swamp Blaster</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-154">Canis Mesa</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-190">Grapple Truck</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-011">HVY Waste Lander</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-059">HVY Wastelander</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-049">Karin Contender (blacked out)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-285">Lure Predator Cold Case L35P</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-026">Nagasaki Sea Sparrow</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-134">Seashark (Leonida Man)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-080">Seashark Hydroblast</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-078">Seashark Westbound Azure</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-051">Water Helicopter</a><small>Grassrivers</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-076">Albany Teniente Manana</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-077">BF Blood Moon Bandito</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-212">Bravado Banshee</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-284">Bravado DriveShaft Banshee</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-103">Bravado Driveshaft Banshee</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-016">Bravado Gauntlet Hellfire (Randy&#x27;s request)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-130">Declasse Akane (Hamlet)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-075">LCC Midnight Sun Avarus</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-063">Sea Sparrow</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-060">Truffade Thrax</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-074">Tuff Immortal BMX</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-283">Vapid Venomous Marshall</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="grayson">Grayson (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-156">Bravado DriveShaft Gauntlet</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-195">Bravado Gauntlet (for sale)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-012">Bravado Third Eye Youga</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-013">Bravado Third Eye Youga</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-227">Declasse &#x27;55 Bobcat 500</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-001">Declasse &#x27;74 Vamos (Moses&#x27; request)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-158">Declasse Gravekeeper Walton</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-199">Endurex Aerobike</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-168">Maibatsu Sunset Sanchez</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-157">Western Emerald Zombie Bobber</a><small>Grayson</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-197">Buckingham Cellerica Shamal</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-161">Declasse Broken Oak Bobcat</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-117">Dodo Seaplane</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-107">Enus Jubilee</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-087">Invetero &#x27;64 Coquette</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-164">Maibatsu Celebration Caddy</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-168">Maibatsu Jackals Sanchez</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-166">Maibatsu Punk Putter Caddy</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-220">Small Plane (hangar)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-033">Western Searing Zombie Bobber</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="leonida">Leonida (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-017">Albany Driveshaft Devanity</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-149">Delaney Racing Car</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-303">Dinka Flipside Enduro</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-198">HVY Wastelander</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-007">Maibatsu MyWays Manchez</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-048">Nagasaki Sea Sparrow</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-230">Nagasaki Street Blazer (under the bridge)</a><small>Leonida</small></div></div>
+</div>
+<h2 id="belville">Belville (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-161">Imponte &#x27;77 Phoenix</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-099">Obey Animus</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-038">Ocelot Bloodless Jugular</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-082">Ocelot Jugular</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-114">Pegassi Toros</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-119">Pink Gallivanter Baller II</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-202">Übermacht Glitterbomb APOC</a><small>Belville</small></div></div>
+</div>
+<h2 id="emerald-springs">Emerald Springs (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-218">Airgator Big Game Airboat</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-213">Airgator Kowaachobee Airboat</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-207">Airgator Will O&#x27; The Wisp Airboat</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-request-010">BF &#x27;77 Bandito (Moses&#x27; request)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-220">Maibatsu Camo Caddy</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-222">Maibatsu Swampy Sal&#x27;s Caddy</a><small>Emerald Springs</small></div></div>
+</div>
+<h2 id="vice-city-international-airport">Vice City International Airport (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-258">Bravado Love Fist Youga</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-266">Buckingham Atlantic Volatus</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-256">Buckingham Love Fist Shamal</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-174">Helicopter: Buckingham Maverick</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-255">Lapwing Booty Bang Nimbus</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-269">Übermacht Booty FCR 1000</a><small>Vice City International Airport</small></div></div>
+</div>
+<h2 id="vinewood-beach">Vinewood Beach (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-198">Albany Cotton Candy Devanity</a><small>Vinewood Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-137">Ascot Paragon</a><small>Vinewood Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-196">Ascot Queen Bee Paragon</a><small>Vinewood Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-129">Gold Scarab Windsor</a><small>Vinewood Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-142">Vapid Slamvan &#x27;56</a><small>Vinewood Beach</small></div></div>
+</div>
+<h2 id="vice-dale-county">Vice-Dale County (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-231">Albany Manana (Scarface car)</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-037">Coast Guard Helicopter</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-247">Maibatsu Seashell Boomazoom</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-176">Pfister Pink-Licorice-Astron</a><small>Vice-Dale County</small></div></div>
+</div>
+<h2 id="goose-key">Goose Key (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-217">Buckingham Maverick (helipad)</a><small>Goose Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-002">Fighter Jets</a><small>Goose Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-006">Helicopter</a><small>Goose Key</small></div></div>
+</div>
+<h2 id="millport">Millport (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-160">Bravado DriveShaft Youga</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-015">Declasse Truther Burrito</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-159">LCC Hellraiser Avarus</a><small>Millport</small></div></div>
+</div>
+<h2 id="buckskin">Buckskin (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-043">Airgator Naughty Boy Airboat</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-234">Nagasaki Bogskimmer Sea Sparrow</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-054">Schyster &#x27;85 Woodland</a><small>Buckskin</small></div></div>
+</div>
+<h2 id="southwind">Southwind (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-062">Dinka Enduro</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-079">Dodo Seaplanes</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-036">Riata (&#x27;70)</a><small>Southwind</small></div></div>
+</div>
+<h2 id="stafish-island">Stafish Island (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-109">Buckingham Windsor Cabrio</a><small>Stafish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-138">Invetero Coquette &#x27;64</a><small>Stafish Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-072">Pegassi Toros</a><small>Stafish Island</small></div></div>
+</div>
+<h2 id="moreau">Moreau (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-002">Del Perro Midsummer Erode</a><small>Moreau</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-150">Willard Preacher&#x27;s Moocher</a><small>Moreau</small></div></div>
+</div>
+<h2 id="gellhorn-international-raceway">Gellhorn International Raceway (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-029">Grotti RSX</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-290">Grotti Status RSX</a><small>Gellhorn International Raceway</small></div></div>
+</div>
+<h2 id="port-vice-city">Port Vice City (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-296">Progen Black Widow Emerus</a><small>Port Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-295">Vapid Murica Dominator</a><small>Port Vice City</small></div></div>
+</div>
+<h2 id="la-perle">La Perle (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-112">Pfister Growler (Vanessa&#x27;s)</a><small>La Perle</small></div></div>
+</div>
+<h2 id="peregrine-bay">Peregrine Bay (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-025">Buckingham SuperVolito</a><small>Peregrine Bay</small></div></div>
+</div>
+<h2 id="buck-creek">Buck Creek (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-151">Willard Thirsty Grouse</a><small>Buck Creek</small></div></div>
+</div>
+<h2 id="belpoint">Belpoint (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-267">Declasse Flamingo Bobcat</a><small>Belpoint</small></div></div>
+</div>
+<h2 id="dalton-island">Dalton Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-standout-vehicle-273">Calder Mosaic Dibnah</a><small>Dalton Island</small></div></div>
+</div>
+<h2 id="maroon-key">Maroon Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-058">Military Helicopter</a><small>Maroon Key</small></div></div>
+</div>
+<h2 id="catalan-key">Catalan Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-101">Vapid Dominator GT</a><small>Catalan Key</small></div></div>
+</div>
+<h2 id="hyde-island">Hyde Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-177">Gagasaki Sea Sparrow</a><small>Hyde Island</small></div></div>
+</div>
+<h2 id="gloriana-key">Gloriana Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-vehicle-spawn-237">Progen Emerus (parking lot)</a><small>Gloriana Key</small></div></div>
+</div>
+<footer>Place data: <a href="https://map.gtadb.org">gtadb.org</a> and contributors; collectibles and activities: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); both <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This site is not affiliated with Rockstar Games or Take-Two Interactive; Grand Theft Auto is a trademark of Take-Two Interactive Software, Inc.<br>Last updated: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · An <a href="https://alitechit.com">AliTechIT</a> project. Site design and code: all rights reserved.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

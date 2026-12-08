@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas las Ubicaciones de Vuelos bajo puentes en GTA 6 (202) con Mapa | GTA Rota</title>
+<meta name="description" content="Las 202 ubicaciones de Vuelos bajo puentes en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:title" content="Todas las Ubicaciones de Vuelos bajo puentes en GTA 6 (202) con Mapa | GTA Rota">
+<meta property="og:description" content="Las 202 ubicaciones de Vuelos bajo puentes en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:image" content="https://gtarota.com/og-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/es/ubicaciones/vuelos-bajo-puentes.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/kopru-alti-ucuslari.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/under-the-bridge-flights.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/vuelos-bajo-puentes.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/under-the-bridge-flights.html">
+<link rel="stylesheet" href="../../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Mapa</a><a href="../tuyolar.html">Consejos</a><a href="../ubicaciones.html">Ubicaciones</a><a href="../hizmetler.html">Servicios</a><a href="../gercek-yerler.html">Lugares reales</a><a href="../hakkinda.html">Acerca de</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../../konum/kopru-alti-ucuslari.html" hreflang="tr">TR</a><a href="../../en/locations/under-the-bridge-flights.html" hreflang="en">EN</a><a href="../../es/ubicaciones/vuelos-bajo-puentes.html" hreflang="es" class="aktif">ES</a></span></nav>
+<h1>GTA 6: <span>Vuelos bajo puentes</span></h1>
+<p class="giris">En GTA 6 hay 202 ubicaciones en la categoría Vuelos bajo puentes. La mayoría están en Vice City (41), Lummox County (18) y Ambrosia (17). Abajo aparecen región por región; toca una para abrirla en el mapa y marca lo que encuentres para guardar tu progreso.</p>
+<a class="dugme" href="../#yalniz=K%C3%B6pr%C3%BC%20Alt%C4%B1%20U%C3%A7u%C5%9Flar%C4%B1">Ver todas en el mapa</a>
+<h2>Por región</h2><p><a href="#vice-city">Vice City (41)</a> · <a href="#lummox-county">Lummox County (18)</a> · <a href="#ambrosia">Ambrosia (17)</a> · <a href="#vice-beach">Vice Beach (17)</a> · <a href="#port-gellhorn">Port Gellhorn (13)</a> · <a href="#waning-sands">Waning Sands (12)</a> · <a href="#watson-bay">Watson Bay (11)</a> · <a href="#leonida">Leonida (10)</a> · <a href="#kelly-county">Kelly County (10)</a> · <a href="#mariana-county">Mariana County (10)</a> · <a href="#leonard-county">Leonard County (8)</a> · <a href="#capri">Capri (8)</a> · <a href="#gellhorn-international-raceway">Gellhorn International Raceway (6)</a> · <a href="#hamlet">Hamlet (6)</a> · <a href="#vice-city-international-airport">Vice City International Airport (3)</a> · <a href="#gloriana-key">Gloriana Key (3)</a> · <a href="#key-lento">Key Lento (3)</a> · <a href="#vice-dale-county">Vice-Dale County (2)</a> · <a href="#bluegrass">Bluegrass (2)</a> · <a href="#millport">Millport (1)</a> · <a href="#grassrivers">Grassrivers (1)</a></p>
+<h2 id="vice-city">Vice City (41)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-153">Port VC Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-119">Rivo Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-103">S-17 Canal Drawbridge Central</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-091">S-17 Canal Drawbridge North</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-108">S-17 Canal Drawbridge South</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-122">S-17 Canal Swing Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-161">Tequesta Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-137">Tisha-Wocka Flea Market Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-129">Under the Bridge: Balsero Overpass Central</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-115">Under the Bridge: Balsero Overpass East</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-121">Under the Bridge: Balsero Overpass North</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-130">Under the Bridge: Balsero Overpass West</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-093">Under the Bridge: Belville Canal East</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-076">Under the Bridge: Belville East Overpass</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-072">Under the Bridge: Belville East Railroad</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-086">Under the Bridge: Belville Town Overpass</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-123">Under the Bridge: Buckskin Swamp Southeast</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-155">Under the Bridge: Caprice City Canal</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-084">Under the Bridge: Catalan Boulevard</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-166">Under the Bridge: Catalan Key West</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-087">Under the Bridge: Del Rio Boulevard</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-156">Under the Bridge: Downtown Southeast</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-157">Under the Bridge: Downtown Southwest</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-120">Under the Bridge: Fleeca Field Stadium</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-167">Under the Bridge: Fuzzard Drain Canal Railroad East</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-132">Under the Bridge: Leonida Auto World</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-117">Under the Bridge: Leonida Power and Light</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-135">Under the Bridge: Macalister Causeway</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-125">Under the Bridge: Omega Parkway</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-118">Under the Bridge: RON Gas - Balsero</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-142">Under the Bridge: Salton Overpass</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-180">Under the Bridge: South Vice-Dale County Overpass</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-170">Under the Bridge: Southside West</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-145">Under the Bridge: Starfish Island</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-128">Under the Bridge: Tish-Wocka Flea Market West</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-127">Under the Bridge: Tisha-Wocka Flea Market Central</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-126">Under the Bridge: Tisha-Wocka Flea Market East</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-136">Under the Bridge: Vice River North</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-148">Under the Bridge: Vice River South</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-150">Under the Bridge: West Royale Street</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-143">Under the Bridge: West Vice-Dale County North</a><small>Vice City</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (18)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-007">North Kalaga Bridge</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-008">Under the Bridge: East Lummox County Overpass</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-002">Under the Bridge: Interstate 297 Overpass</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-014">Under the Bridge: Kalaga Reservoir</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-012">Under the Bridge: Kalaga River South</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-006">Under the Bridge: Macalister Gold Mine</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-004">Under the Bridge: Macalister River Central</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-001">Under the Bridge: Macalister River North</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-015">Under the Bridge: Millport Overpass</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-020">Under the Bridge: North Kelly County Overpass West</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-021">Under the Bridge: Richard Barebone Overpass East</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-016">Under the Bridge: South Kalaga Overpass</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-013">Under the Bridge: Tallaloko River</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-010">Under the Bridge: West Kalaga Overpass North</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-011">Under the Bridge: West Kalaga Overpass South</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-019">Under the Bridge: West Kalaga Overpass West</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-003">Under the Bridge: West Moreau Overpass</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-009">Under the Bridge: West Moreau Railroad South</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (17)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-053">Under the Bridge: Allied Crystal Pipeline</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-057">Under the Bridge: Ambrosia East Railroad North</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-077">Under the Bridge: Ambrosia East Railroad South</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-054">Under the Bridge: Belville Canal North</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-056">Under the Bridge: Belville Canal Railroad</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-070">Under the Bridge: Belville Canal South</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-078">Under the Bridge: County Route 62</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-027">Under the Bridge: Kalaga River Mouth</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-026">Under the Bridge: Kalaga River Railroad</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-069">Under the Bridge: Kelly River Railroad East</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-067">Under the Bridge: Kelly River Railroad West</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-058">Under the Bridge: Kelly River South</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-075">Under the Bridge: Leonida Canal</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-068">Under the Bridge: Leonida Canal North</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-028">Under the Bridge: North Kelly County Overpass East</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-040">Under the Bridge: Saputka River Mouth</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-089">Under the Bridge: South Leonard County Railroad North</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (17)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-097">Bonita Court Footbridge</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-113">Casanova Island Bridge</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-071">Delamore Bridge</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-083">Oleander Bridge</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-102">Under the Bridge: Ajax Gym / Lawton Theater</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-080">Under the Bridge: Atlantic Avenue</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-066">Under the Bridge: Atlantic Causeway</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-062">Under the Bridge: Flamingo Parkway North</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-074">Under the Bridge: Flamingo Parkway South</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-085">Under the Bridge: Mariposa Avenue</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-100">Under the Bridge: Oleander Boulevard</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-073">Under the Bridge: Tidal Avenue</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-092">Under the Bridge: Vineyard Drive East</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-096">Under the Bridge: Vineyard Drive West</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-098">Under the Bridge: Washington Beach West</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-147">Under the Bridge: Waxman Island East</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-106">Washington Beach Footbridge</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="port-gellhorn">Port Gellhorn (13)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-035">Draper Island Bridge</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-046">Gowing Railroad Bridge</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-082">Raceway Paddock Bridge</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-025">Under the Bridge: Draper Island East</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-043">Under the Bridge: Draper Island South</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-081">Under the Bridge: Gellhorn International Raceway</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-079">Under the Bridge: Raceway Overpass East</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-094">Under the Bridge: Raceway Overpass North</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-095">Under the Bridge: Raceway Parking</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-038">Under the Bridge: Saputka River</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-034">Under the Bridge: Saputka River Railroad North</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-039">Under the Bridge: Saputka River Railroad West</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-037">Under the Bridge: Saputka River West</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-060">Evergreen Mall Bridge</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-063">Under the Bridge: Belville North Railroad</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-048">Under the Bridge: Leith River Central</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-049">Under the Bridge: Leith River South</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-050">Under the Bridge: Tybee Channel Central</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-065">Under the Bridge: Tybee Channel Mouth East</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-041">Under the Bridge: Tybee Channel North</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-042">Under the Bridge: Tybee Channel Railroad North</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-059">Under the Bridge: Tybee Channel Railroad South</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-064">Under the Bridge: Tybee Channel South</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-051">Under the Bridge: Waning Sands Central</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-055">Under the Bridge: West Mall Drive</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-169">SND Station Footbridge</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-177">Under the Bridge: Bobcat Key Central</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-186">Under the Bridge: Bobcat Key South</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-182">Under the Bridge: East Big Pine</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-189">Under the Bridge: Gavin&#x27;s Creek East</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-185">Under the Bridge: Gavin&#x27;s Creek West</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-178">Under the Bridge: North Mariana County Overpass</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-175">Under the Bridge: North Mariana County Railroad Southeast</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-176">Under the Bridge: North Mariana County Railroad Southwest</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-181">Under the Bridge: North Watson Bay</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-192">Under the Bridge: Watson Bay</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="leonida">Leonida (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-168">Under the Bridge: Bluegrass North</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-184">Under the Bridge: Catalan Key South</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-174">Under the Bridge: Fuzzard Drain Canal Railroad West</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-024">Under the Bridge: Kalaga River</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-105">Under the Bridge: Leonida Canal Railroad</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-090">Under the Bridge: Leonida Canal South</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-023">Under the Bridge: North Leonard County Overpass North</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-099">Under the Bridge: South Leonard County Railroad South</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-149">Under the Bridge: Terrapin Road</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-005">Under the Bridge: West Moreau Railroad North</a><small>Leonida</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-052">Graffiti Bridge</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-104">Under the Bridge: Buckskin Swamp Channels</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-124">Under the Bridge: Buckskin Swamp Southwest</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-047">Under the Bridge: Kelly River North</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-036">Under the Bridge: North Frogswater Railroad</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-061">Under the Bridge: North Gellhorn Overpass</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-031">Under the Bridge: Providence Canyon Railroad</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-045">Under the Bridge: Saputka River East</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-044">Under the Bridge: Saputka River Railroad</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-029">Under the Bridge: Saputka River Railroad East</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="mariana-county">Mariana County (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-202">Saltrock Bridge</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-160">Under the Bridge: Breakwater Quarry</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-190">Under the Bridge: East Watson Bay</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-165">Under the Bridge: Goliath Global Quarry</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-195">Under the Bridge: Isla Maldia</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-140">Under the Bridge: Muspachee River West</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-191">Under the Bridge: North Isla Maldia</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-163">Under the Bridge: North Mariana County Railroad West</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-200">Under the Bridge: Permit Causeway</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-196">Under the Bridge: South Isla Maldia</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (8)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-088">Under the Bridge: Caledonia Boulevard</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-033">Under the Bridge: Leith River North</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-114">Under the Bridge: Leonida Canal Southeast</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-112">Under the Bridge: Leonida Canal Southwest</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-018">Under the Bridge: North Leonard County Railway</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-022">Under the Bridge: Richard Barebone Overpass West</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-032">Under the Bridge: Waning Sands Overpass</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-030">Under the Bridge: Waning Sands Railroad</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="capri">Capri (8)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-139">Emerald Bridge</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-158">Under the Bridge: Bobcat Key North</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-131">Under the Bridge: Capri Bay Railroad</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-134">Under the Bridge: Capri Island</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-154">Under the Bridge: Nehrling River East</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-151">Under the Bridge: Nehrling River Railroad</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-152">Under the Bridge: Nehrling River West</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-133">Under the Bridge: South Kelly County Overpass</a><small>Capri</small></div></div>
+</div>
+<h2 id="gellhorn-international-raceway">Gellhorn International Raceway (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-111">Under the Bridge: Chepalle Billboard</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-101">Under the Bridge: Gellhorn Rally X</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-110">Under the Bridge: Raceway Overpass Central</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-116">Under the Bridge: Raceway Overpass South</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-107">Under the Bridge: Raceway Stands</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-109">Under the Bridge: Xero Billboard</a><small>Gellhorn International Raceway</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-187">Under the Bridge: Atlee River</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-179">Under the Bridge: Bluegrass South</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-194">Under the Bridge: Bright Maw Pass</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-188">Under the Bridge: Emory Avenue</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-193">Under the Bridge: Hamlet Overpass</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-183">Under the Bridge: Pelican River</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="vice-city-international-airport">Vice City International Airport (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-162">Under the Bridge: Seabell Avenue</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-144">Under the Bridge: West Vice-Dale County Northeast</a><small>Vice City International Airport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-146">Under the Bridge: West Vice-Dale County South</a><small>Vice City International Airport</small></div></div>
+</div>
+<h2 id="gloriana-key">Gloriana Key (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-164">Under the Bridge: Catalan Key East</a><small>Gloriana Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-159">Under the Bridge: Gloriana Key North</a><small>Gloriana Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-172">Under the Bridge: Gloriana Key West</a><small>Gloriana Key</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-201">Under the Bridge: Keylime Causeway</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-197">Under the Bridge: Lento Causeway</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-199">Under the Bridge: North Key Lento</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="vice-dale-county">Vice-Dale County (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-141">Under the Bridge: Cargo Road</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-138">Under the Bridge: Muspachee River East</a><small>Vice-Dale County</small></div></div>
+</div>
+<h2 id="bluegrass">Bluegrass (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-171">Bluegrass Railroad Bridge</a><small>Bluegrass</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-173">Under the Bridge: Fuzzard Drain Canal</a><small>Bluegrass</small></div></div>
+</div>
+<h2 id="millport">Millport (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-017">Under the Bridge: North Leonard County Overpass</a><small>Millport</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-under-the-bridge-198">Old Fort Road Bridge</a><small>Grassrivers</small></div></div>
+</div>
+<footer>Datos de lugares: <a href="https://map.gtadb.org">gtadb.org</a> y colaboradores; coleccionables y actividades: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ambos <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Este sitio no tiene relación con Rockstar Games ni Take-Two Interactive; Grand Theft Auto es una marca de Take-Two Interactive Software, Inc.<br>Última actualización: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Un proyecto de <a href="https://alitechit.com">AliTechIT</a>. Diseño y código del sitio: todos los derechos reservados.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

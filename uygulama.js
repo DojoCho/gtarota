@@ -345,7 +345,7 @@
         kaydet(); harita.closePopup(); ciz(); panelSayilari();
       };
     }
-    if (!y.kendi) { history.replaceState(null, "", "#yer=" + y.i); }
+    if (!y.kendi) { history.replaceState(null, "", location.pathname + location.search + "#yer=" + y.i); }
   }
 
   // Icerik metin degil oge olarak verilir: Leaflet update() metni yeniden
@@ -369,6 +369,17 @@
   }
 
   function hashAc() {
+    var y1 = location.hash.match(/yalniz=([^&]+)/);
+    if (y1) {
+      var kat = decodeURIComponent(y1[1]);
+      if (renk[kat]) {
+        tumKategoriler().forEach(function (k) { durum.kapali[k] = true; });
+        delete durum.kapali[kat];
+        kaydet(); ciz(); panelSayilari();
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+      return;
+    }
     var m = location.hash.match(/yer=([A-Za-z0-9_-]+)/);
     if (m && kimlikle[m[1]]) {
       var y = kimlikle[m[1]];

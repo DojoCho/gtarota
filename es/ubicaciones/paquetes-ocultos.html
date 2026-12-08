@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas las Ubicaciones de Paquetes ocultos en GTA 6 (270) con Mapa | GTA Rota</title>
+<meta name="description" content="Las 270 ubicaciones de Paquetes ocultos en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:title" content="Todas las Ubicaciones de Paquetes ocultos en GTA 6 (270) con Mapa | GTA Rota">
+<meta property="og:description" content="Las 270 ubicaciones de Paquetes ocultos en GTA 6, región por región, en un mapa interactivo. Marca lo que encuentres.">
+<meta property="og:image" content="https://gtarota.com/og-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/es/ubicaciones/paquetes-ocultos.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/gizli-paketler.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/hidden-packages.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/paquetes-ocultos.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/hidden-packages.html">
+<link rel="stylesheet" href="../../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Mapa</a><a href="../tuyolar.html">Consejos</a><a href="../ubicaciones.html">Ubicaciones</a><a href="../hizmetler.html">Servicios</a><a href="../gercek-yerler.html">Lugares reales</a><a href="../hakkinda.html">Acerca de</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../../konum/gizli-paketler.html" hreflang="tr">TR</a><a href="../../en/locations/hidden-packages.html" hreflang="en">EN</a><a href="../../es/ubicaciones/paquetes-ocultos.html" hreflang="es" class="aktif">ES</a></span></nav>
+<h1>GTA 6: <span>Paquetes ocultos</span></h1>
+<p class="giris">En GTA 6 hay 270 ubicaciones en la categoría Paquetes ocultos. La mayoría están en Mariana County (34), Port Gellhorn (29) y Vice City (29). Abajo aparecen región por región; toca una para abrirla en el mapa y marca lo que encuentres para guardar tu progreso.</p>
+<a class="dugme" href="../#yalniz=Gizli%20Paketler">Ver todas en el mapa</a>
+<h2>Por región</h2><p><a href="#mariana-county">Mariana County (34)</a> · <a href="#port-gellhorn">Port Gellhorn (29)</a> · <a href="#vice-city">Vice City (29)</a> · <a href="#lummox-county">Lummox County (25)</a> · <a href="#key-lento">Key Lento (23)</a> · <a href="#capri">Capri (16)</a> · <a href="#kelly-county">Kelly County (12)</a> · <a href="#emerald-springs">Emerald Springs (11)</a> · <a href="#watson-bay">Watson Bay (10)</a> · <a href="#hamlet">Hamlet (8)</a> · <a href="#southwind">Southwind (7)</a> · <a href="#belpoint">Belpoint (6)</a> · <a href="#grayson">Grayson (6)</a> · <a href="#grassrivers">Grassrivers (5)</a> · <a href="#leonard-county">Leonard County (5)</a> · <a href="#ambrosia">Ambrosia (5)</a> · <a href="#frampton-islands">Frampton Islands (4)</a> · <a href="#leonida">Leonida (4)</a> · <a href="#catalan-key">Catalan Key (4)</a> · <a href="#permit-keys">Permit Keys (3)</a> · <a href="#belville">Belville (3)</a> · <a href="#vice-beach">Vice Beach (3)</a> · <a href="#abismo-key">Abismo Key (2)</a> · <a href="#gloriana-key">Gloriana Key (2)</a> · <a href="#bluegrass">Bluegrass (2)</a> · <a href="#rialto-islands">Rialto Islands (2)</a> · <a href="#waning-sands">Waning Sands (2)</a> · <a href="#gellhorn-international-raceway">Gellhorn International Raceway (1)</a> · <a href="#buckskin">Buckskin (1)</a> · <a href="#moreau">Moreau (1)</a> · <a href="#vinewood-beach">Vinewood Beach (1)</a> · <a href="#salton-vice-city">Salton Vice City (1)</a> · <a href="#dalton-island">Dalton Island (1)</a> · <a href="#millport">Millport (1)</a> · <a href="#la-perle">La Perle (1)</a></p>
+<h2 id="mariana-county">Mariana County (34)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-058">Abandoned Train Car Stash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-251">Adrenaline Pills in First Aid Box</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-043">Aviator Sunglasses</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-264">Black Loot Box (near the hot dog stand)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-246">Cash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-049">Cash and Cocaine Stash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-231">Cocaine (green luggage bag)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-127">Cocaine (underwater)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-268">Cocaine (wooden crate)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-153">Cocaine Bags (tower)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-098">Cocaine Bags (underwater)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-079">Cocaine Crate</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-019">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-024">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-041">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-060">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-070">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-092">Cocaine Flamingo</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-118">Donnie&#x27;s Sunken Boat (cocaine)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-283">Drugs (hovercraft)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-282">Drugs (on the table)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-022">Easter Egg: QR Code (NoFlushers)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-265">Four Bags of Cocaine (plane wreck)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-021">Half Brick of Cocaine</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-075">Macizo Cigars</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-112">Secret Bunker (tank)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-002">Shipwreck</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-038">Shrooms Stash (toilet)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-025">Speed Boat Cocaine</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-046">Swamp Car Trunk Stash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-067">Tower Stash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-023">Two Bags of Cocaine ($640)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-117">Weed (table behind the house)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-208">Weed Stash (cabin)</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="port-gellhorn">Port Gellhorn (29)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-101">Acid Stash (bedroom)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-190">Anabolics</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-263">Black Loot Box (fruit stand)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-261">Car Trunk Loot</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-187">Cash (wall vent)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-236">Cash (wall vent, back rooms)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-270">Cash Box (McCarthy&#x27;s Fresh Fruit &amp; Veg)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-034">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-063">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-065">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-069">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-074">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-094">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-108">Cocaine Flamingo</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-154">Crate</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-247">Crystal (inside the car)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-254">Drug Stash (car next to a gnome)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-226">Mailbox</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-234">Mailbox (cash)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-253">Money Box (security room)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-232">Pills (convenience store bathroom)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-052">Purple Drank</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-148">Scuba Gear</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-229">Stash Bag (June Warehouse)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-158">Wallet (phone box)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-206">Wallet (trailer)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-131">Weed (table with a bong)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-223">Weed (two bags, in the drawer)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-116">Wooden Crate (under the bridge)</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="vice-city">Vice City (29)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-191">Black Lockbox (3rd-floor bedroom)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-273">Cash ($10,000+, Raul&#x27;s garage)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-214">Cash (electrical box, store roof)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-275">Cash (wall vent, Kitty Litter Lab)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-196">Cash Box</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-194">Cash Box (garage)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-134">Cocaine (hot rod trunk)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-062">Cocaine Flamingo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-081">Cocaine Flamingo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-100">Cocaine Flamingo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-149">Cocaine Flamingo</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-178">Cocaine Lab Stash ($1,200)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-284">Crystal (2 bags, trailer)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-174">Drug Lab</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-255">Drug Stash and Cash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-222">Ecstasy (pawn shop garage)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-242">Harvest Market</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-243">Harvest Market</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-278">Lockbox (table behind the sofas)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-170">Parachute Box</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-175">Parachutes (rooftop)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-227">Pills (apartment above the pharmacy)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-145">Purple Drank and Weed</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-256">Wall Vent Cash (Kitty Litter Lab)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-241">Wall vent (Cash)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-144">Weed (2 bags)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-147">Weed (2) and Cash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-279">Weed (back room)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-249">Weed (on the railing)</a><small>Vice City</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (25)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-244">Cash in fireplace</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-110">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-137">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-135">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-155">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-156">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-157">Cocaine Flamingo</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-143">Cocaine Flamingo (shipwreck container)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-142">Cocaine Flamingos (2)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-209">Cocaine Stash (washing machine)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-168">Drugs (red shack)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-272">Jewelry Box ($67,200)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-080">Pills Stash (gold mine)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-211">Purple Drank and Weed (building)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-185">Shrooms</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-215">Shrooms (by the sofa)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-139">Shrooms (under the logs)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-136">Shrooms Stash ($300)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-186">Weed (2 bags)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-188">Weed (2 bags, porch)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-189">Weed (derailed train)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-213">Weed (pallet behind the yellow box)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-217">Weed (ruins)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-276">Weed and Shrooms (tower)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-237">Wooden Boxes (grenade launcher, wallet)</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (23)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-083">Bag of Cocaine (pool)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-053">Cannabis Stash (gas station roof)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-036">Cocaine Flamingo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-042">Cocaine Flamingo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-055">Cocaine Flamingo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-111">Cocaine Flamingo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-113">Cocaine Flamingo</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-029">Cocaine Flamingo ($160)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-047">Crystal Stash (Keyline Paint Shop)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-140">Dolphin Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-141">Dolphin Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-202">Dolphin Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-218">Dolphin Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-072">Easter Egg: Evidence of a Murder</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-093">Easter Egg: Sex Dungeon</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-124">Jason&#x27;s Rainy Day Funds</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-045">Money</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-203">Pink Dolphin Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-030">Shrooms Stash ($240)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-216">Walrus Mailbox</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-033">Weed Bricks</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-115">Weed Stash (grow room)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-095">Weed Stash (mailbox)</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="capri">Capri (16)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-257">Black Box (site office)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-068">Cocaine Flamingo</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-073">Cocaine Flamingo</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-102">Cocaine Flamingo</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-125">Cocaine Flamingo</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-097">Easter Egg: Halloween House</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-129">Fountain of Youth</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-204">Jewelry</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-248">Jewelry (bedroom upstairs)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-212">Jewelry (main bedroom)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-228">Mailbox</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-219">Mailbox (use Focus)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-220">Mailbox (use Focus)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-245">Poisened house with cash and drugs</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-146">Purple Drank</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-269">Toolbox (car wash)</a><small>Capri</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-126">Cocaine (wooden box)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-044">Cocaine Flamingo</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-082">Easter Egg: Beeping Bed (observatory)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-105">Easter Egg: Porn Studio Basement</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-130">Greenhouse Weed</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-177">Hanging Sofa ($200)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-160">Macizo Cigars</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-159">Pills (crate)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-090">Scoop Shipping container</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-122">Weed Packages</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-210">Weed Stash (box)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-106">Wooden Crate (boat)</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="emerald-springs">Emerald Springs (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-089">$330 cash in box south side of this building</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-235">Cash (men&#x27;s bathroom)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-171">Crystal (Hollow Earther&#x27;s camper)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-066">LSD Stash (bus)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-107">Lickable Frog</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-161">Pills (toilet)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-087">Shrooms Stash</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-048">Stranded Boat Cocaine</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-200">Weed (treehouse)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-056">Weed Stash (boarded-up shack)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-104">Weed Stash (stranded house)</a><small>Emerald Springs</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-277">Cocaine (upstairs crate)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-035">Cocaine Flamingo</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-114">Cocaine Flamingo</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-180">Dolphin Mailbox (cash)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-224">Jewelry (Marina warehouse)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-207">Makeshift Toilet Stash</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-061">Pills Stash</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-197">Sticky Bombs and Wallet (crate)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-172">Weed Grow (garage)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-059">Weed Stash (house)</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (8)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-233">Cannabis Vape Oil (Ramon&#x27;s Groceries)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-032">Cocaine Flamingo</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-084">Cocaine Flamingo</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-086">Crystal Stash</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-085">Gentrificator Mask</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-176">Purple Drank and Weed</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-183">Weed Stash (apartment)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-195">Weed and Cash (M7 store)</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="southwind">Southwind (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-027">Bags of Acid ($300-$450)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-201">Brick of Cocaine (green light)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-138">Donnie&#x27;s Stash</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-015">Jewellery Lockbox ($300)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-267">Jewelry Box (wrecked boat)</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-028">Lockbox ($244) - Boat House</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-026">Money Box ($398)</a><small>Southwind</small></div></div>
+</div>
+<h2 id="belpoint">Belpoint (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-050">Cocaine Flamingo</a><small>Belpoint</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-071">Cocaine Flamingo</a><small>Belpoint</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-121">Cocaine Flamingo</a><small>Belpoint</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-120">Cocaine Flamingo (lighthouse)</a><small>Belpoint</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-051">Cocaine Flamingos (dock)</a><small>Belpoint</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-182">Drugs (flamingo pickup)</a><small>Belpoint</small></div></div>
+</div>
+<h2 id="grayson">Grayson (6)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-167">Cocaine Crate (Hillcroft Pasture)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-164">Cocaine Flamingo</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-289">Mailbox (Use focus)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-230">Mailbox (use Focus)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-225">Weed (7 bags, on the table)</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-109">Weed Stash (fridge)</a><small>Grayson</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-037">Bags of Acid (boat house)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-252">Cocaine (in the tree)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-018">Easter Egg: Giant Grab</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-128">Mutated Giant Crab (research lab)</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-286">Weed Package (shoreline)</a><small>Grassrivers</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-184">Cash and Cocaine (office)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-078">Dead Man&#x27;s Wallet</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-274">Drugs (packages around the room)</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-077">Half Brick of Cocaine</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-259">Weed Stash (big tree)</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-132">Biker Caravan Stash</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-258">Candy Cane Fishing Lure</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-162">Cocaine Flamingo</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-198">Crystal Meth</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-205">Drug Stash (trailer)</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="frampton-islands">Frampton Islands (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-288">Cocaine Bag (boat)</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-266">Cocaine in Shallow Water</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-250">Metal Box (with weed)</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-039">Three Bags of Cocaine (floating box)</a><small>Frampton Islands</small></div></div>
+</div>
+<h2 id="leonida">Leonida (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-285">Cocaine Brick (toilet)</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-054">Cocaine Flamingo</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-103">Cocaine Flamingo</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-262">Wooden Crate (Trauma Kit and Adrenaline)</a><small>Leonida</small></div></div>
+</div>
+<h2 id="catalan-key">Catalan Key (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-152">Crystal</a><small>Catalan Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-151">Pills</a><small>Catalan Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-179">Pills (tiger cage)</a><small>Catalan Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-281">Scuba Gear (garage door)</a><small>Catalan Key</small></div></div>
+</div>
+<h2 id="permit-keys">Permit Keys (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-020">Cocaine Flamingo (beach party)</a><small>Permit Keys</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-017">Scuba Gear</a><small>Permit Keys</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-016">Stamped Magazine Tattoo Scan</a><small>Permit Keys</small></div></div>
+</div>
+<h2 id="belville">Belville (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-221">Cash Box (Andy&#x27;s bedroom)</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-150">Cocaine Flamingo</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-123">Easter Egg: GTA San Andreas Definitive Edition House</a><small>Belville</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-239">Cocaine (rooftop)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-260">Three Bags of Cocaine (garage)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-238">Weed (rooftop)</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="abismo-key">Abismo Key (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-057">Cocaine Flamingo</a><small>Abismo Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-031">Small Bag of Drugs (under the bridge)</a><small>Abismo Key</small></div></div>
+</div>
+<h2 id="gloriana-key">Gloriana Key (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-040">Aqua Stadium Weed Stash</a><small>Gloriana Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-119">Cocaine (garage)</a><small>Gloriana Key</small></div></div>
+</div>
+<h2 id="bluegrass">Bluegrass (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-088">Cash Box ($300)</a><small>Bluegrass</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-076">Easter Egg: Bird Nest on the Mast</a><small>Bluegrass</small></div></div>
+</div>
+<h2 id="rialto-islands">Rialto Islands (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-163">Cocaine Flamingos</a><small>Rialto Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-199">Weed Bag</a><small>Rialto Islands</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-169">Purple Drank (garage)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-181">Weed and Purple Drank</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="gellhorn-international-raceway">Gellhorn International Raceway (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-091">Exploding Beached Whale</a><small>Gellhorn International Raceway</small></div></div>
+</div>
+<h2 id="buckskin">Buckskin (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-096">Cocaine Flamingo (floating)</a><small>Buckskin</small></div></div>
+</div>
+<h2 id="moreau">Moreau (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-099">Weed Stash (fireplace)</a><small>Moreau</small></div></div>
+</div>
+<h2 id="vinewood-beach">Vinewood Beach (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-133">Cocaine Flamingo</a><small>Vinewood Beach</small></div></div>
+</div>
+<h2 id="salton-vice-city">Salton Vice City (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-193">Cash Box and Scuba Gear (garage)</a><small>Salton Vice City</small></div></div>
+</div>
+<h2 id="dalton-island">Dalton Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-192">4 Parachutes (roof)</a><small>Dalton Island</small></div></div>
+</div>
+<h2 id="millport">Millport (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-271">Weed Jar (by the gnome)</a><small>Millport</small></div></div>
+</div>
+<h2 id="la-perle">La Perle (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-hidden-package-280">Weed (second floor)</a><small>La Perle</small></div></div>
+</div>
+<footer>Datos de lugares: <a href="https://map.gtadb.org">gtadb.org</a> y colaboradores; coleccionables y actividades: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ambos <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Este sitio no tiene relación con Rockstar Games ni Take-Two Interactive; Grand Theft Auto es una marca de Take-Two Interactive Software, Inc.<br>Última actualización: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Un proyecto de <a href="https://alitechit.com">AliTechIT</a>. Diseño y código del sitio: todos los derechos reservados.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

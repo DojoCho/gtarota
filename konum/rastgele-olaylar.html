@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Rastgele Olaylar: 632 Konumun Tamamı, Haritalı | GTA Rota</title>
+<meta name="description" content="GTA 6&#x27;daki 632 Rastgele Olaylar konumunun tamamı, bölge bölge ve interaktif haritada. Türkçe.">
+<meta property="og:title" content="GTA 6 Rastgele Olaylar: 632 Konumun Tamamı, Haritalı | GTA Rota">
+<meta property="og:description" content="GTA 6&#x27;daki 632 Rastgele Olaylar konumunun tamamı, bölge bölge ve interaktif haritada. Türkçe.">
+<meta property="og:image" content="https://gtarota.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14081f">
+<link rel="icon" href="../simge-192.png">
+<link rel="canonical" href="https://gtarota.com/konum/rastgele-olaylar.html">
+<link rel="alternate" hreflang="tr" href="https://gtarota.com/konum/rastgele-olaylar.html">
+<link rel="alternate" hreflang="en" href="https://gtarota.com/en/locations/random-events.html">
+<link rel="alternate" hreflang="es" href="https://gtarota.com/es/ubicaciones/eventos-aleatorios.html">
+<link rel="alternate" hreflang="x-default" href="https://gtarota.com/en/locations/random-events.html">
+<link rel="stylesheet" href="../vendor/fonts/rajdhani.css">
+<style>
+/* Haritayla ayni kimlik: Vice City gecesi + oyun HUD'u (stil.css). */
+:root { --zemin:#0f0619; --kart:rgba(31,15,51,.85); --pembe:#ff4fb2; --camgobegi:#3ee6ff; --mor:#8b5cf6; --yazi:#f3eaff; --soluk:#a99bc0;
+  --gecis:linear-gradient(90deg,var(--pembe),var(--mor) 55%,var(--camgobegi)); --hud:"Rajdhani",system-ui,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--yazi); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55;
+  background: radial-gradient(ellipse at 15% -10%, rgba(139,92,246,.35), transparent 50%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,79,178,.22), transparent 45%), var(--zemin); background-attachment:fixed; }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px); }
+main { max-width:880px; margin:0 auto; padding:20px 16px 48px; }
+nav { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:26px; }
+nav a { font-family:var(--hud); font-weight:700; font-size:14px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none;
+  color:var(--soluk); padding:7px 12px; border:1px solid rgba(255,79,178,.25); background:rgba(18,8,31,.7);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); }
+nav a:hover { color:var(--camgobegi); border-color:var(--camgobegi); }
+nav a.aktif { color:#fff; background:var(--gecis); border-color:transparent; }
+nav .dil { margin-left:auto; display:flex; gap:0; } nav .dil a { clip-path:none; padding:7px 9px; }
+a { color:var(--camgobegi); text-underline-offset:2px; transition:color .15s ease, text-shadow .15s ease; }
+p a:hover, li a:hover, .satir a:hover, footer a:hover { color:var(--pembe); text-shadow:0 0 10px rgba(255,79,178,.55); }
+.dugme:hover { filter:brightness(1.15); }
+h1 { font-family:var(--hud); font-weight:700; font-size:40px; line-height:1; letter-spacing:.02em; margin:0 0 12px; text-transform:uppercase; }
+h1 span { background:var(--gecis); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { display:flex; align-items:center; gap:12px; font-family:var(--hud); font-weight:700; font-size:20px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--camgobegi); margin:36px 0 12px; }
+h2::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(62,230,255,.55),transparent); }
+.giris { color:var(--soluk); max-width:680px; }
+.liste { display:grid; gap:8px; }
+.satir { position:relative; background:var(--kart); border:1px solid rgba(255,79,178,.18); border-left:3px solid var(--pembe);
+  padding:11px 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.satir:hover { border-color:rgba(62,230,255,.4); border-left-color:var(--camgobegi); }
+.satir .oyun a { color:var(--yazi); font-family:var(--hud); font-weight:700; font-size:18px; letter-spacing:.02em; text-decoration:none; }
+.satir .oyun small { display:block; color:var(--soluk); font-weight:400; }
+.satir .gercek { color:var(--camgobegi); font-size:14px; text-align:right; max-width:55%; }
+@media (max-width:600px) { .satir .gercek { text-align:left; max-width:none; } h1 { font-size:32px; } }
+.tuyo { font-size:15px; }
+.tuyo .kaynak { display:block; margin-top:6px; color:var(--soluk); font-size:12px; }
+.uyari { border-left-color:#ffb703; background:rgba(255,183,3,.08); }
+.dugme { display:inline-block; margin:14px 0; padding:12px 22px; background:var(--gecis); color:#fff; text-decoration:none;
+  font-family:var(--hud); font-weight:700; font-size:16px; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 0 22px rgba(255,79,178,.35); clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); }
+ul { padding-left:20px; } li { margin:6px 0; }
+footer { margin-top:44px; padding-top:14px; border-top:1px solid rgba(255,79,178,.2); font-size:12px; color:var(--soluk); }
+</style>
+</head>
+<body><main>
+<nav><a href="../">← Harita</a><a href="../tuyolar.html">Tüyolar</a><a href="../konumlar.html">Konumlar</a><a href="../hizmetler.html">Hizmetler</a><a href="../gercek-yerler.html">Gerçek yerler</a><a href="../hakkinda.html">Hakkında</a><a href="https://instagram.com/gtarotatr" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@gtarota" target="_blank" rel="noopener">YouTube</a><span class="dil"><a href="../konum/rastgele-olaylar.html" hreflang="tr" class="aktif">TR</a><a href="../en/locations/random-events.html" hreflang="en">EN</a><a href="../es/ubicaciones/eventos-aleatorios.html" hreflang="es">ES</a></span></nav>
+<h1>GTA 6 <span>Rastgele Olaylar</span></h1>
+<p class="giris">GTA 6'da Rastgele Olaylar kategorisinde toplam 632 konum var. En çok Vice City (130), Kelly County (75) ve Port Gellhorn (64) bölgelerinde. Aşağıda hepsi bölge bölge listeleniyor; birine dokunursan haritada açılır. Bulduklarını haritada işaretleyip ilerlemeni kaydedebilirsin.</p>
+<a class="dugme" href="../#yalniz=Rastgele%20Olaylar">Hepsini haritada göster</a>
+<h2>Bölgelere göre</h2><p><a href="#vice-city">Vice City (130)</a> · <a href="#kelly-county">Kelly County (75)</a> · <a href="#port-gellhorn">Port Gellhorn (64)</a> · <a href="#key-lento">Key Lento (57)</a> · <a href="#vice-beach">Vice Beach (51)</a> · <a href="#lummox-county">Lummox County (43)</a> · <a href="#mariana-county">Mariana County (35)</a> · <a href="#hamlet">Hamlet (33)</a> · <a href="#grassrivers">Grassrivers (16)</a> · <a href="#capri">Capri (12)</a> · <a href="#emerald-springs">Emerald Springs (11)</a> · <a href="#ambrosia">Ambrosia (11)</a> · <a href="#grayson">Grayson (10)</a> · <a href="#watson-bay">Watson Bay (9)</a> · <a href="#belville">Belville (7)</a> · <a href="#leonard-county">Leonard County (7)</a> · <a href="#abismo-key">Abismo Key (5)</a> · <a href="#buckskin">Buckskin (5)</a> · <a href="#waning-sands">Waning Sands (5)</a> · <a href="#leonida">Leonida (5)</a> · <a href="#vice-dale-county">Vice-Dale County (4)</a> · <a href="#frampton-islands">Frampton Islands (3)</a> · <a href="#gloriana-key">Gloriana Key (3)</a> · <a href="#gellhorn-international-raceway">Gellhorn International Raceway (3)</a> · <a href="#millport">Millport (3)</a> · <a href="#little-hardin-island">Little Hardin Island (2)</a> · <a href="#bluegrass">Bluegrass (2)</a> · <a href="#moreau">Moreau (2)</a> · <a href="#southwind">Southwind (2)</a> · <a href="#la-perle">La Perle (2)</a> · <a href="#port-vice-city">Port Vice City (2)</a> · <a href="#port-gellhorn-international-raceway">Port Gellhorn International Raceway (1)</a> · <a href="#ocean-beach">Ocean Beach (1)</a> · <a href="#maroon-key">Maroon Key (1)</a> · <a href="#vinewood-beach">Vinewood Beach (1)</a> · <a href="#dalton-island">Dalton Island (1)</a> · <a href="#catalan-key">Catalan Key (1)</a> · <a href="#little-cuba">Little Cuba (1)</a> · <a href="#tequesta">Tequesta (1)</a> · <a href="#vice-city-international-airport">Vice City International Airport (1)</a> · <a href="#belpoint">Belpoint (1)</a> · <a href="#rialto-islands">Rialto Islands (1)</a> · <a href="#crosstown">Crosstown (1)</a> · <a href="#wild-hog-point">Wild Hog Point (1)</a></p>
+<h2 id="vice-city">Vice City (130)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-430">ATM Theft</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-327">ATM Theft (tow truck)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-227">Animal Services Protest</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-350">Armored Truck Attack</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-328">Armored Truck Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-352">Armored Truck Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-529">Attack on the Store The Green Crows</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-531">BOTCHED ROBBERY</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-391">Bank Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-442">Bank Robbery (Lombank - Bayside)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-255">Bayside Apartments Gossip</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-348">Bear Truck Protest</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-243">Bikini Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-574">Broken-Down Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-249">Caden O (Influencer on the Bridge)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-086">Captive Ex-Cop</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-071">Car Accident</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-416">Car Broke Down</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-298">Car Crash Stash Bag</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-252">Car Crash with Stash Bag</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-375">Car Fight</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-259">Car Theft at Status Auto Imports</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-219">Car Thief at the Gym</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-342">Car Thieves</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-351">Car Thieves</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-623">Caught on Camera</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-287">Choke Challenge (Lucia)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-324">Cigarette Trick</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-353">Cop Tied to a Chair</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-355">Corrupt Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-228">Couch Trap</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-356">Criminal Transport</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-364">DUI Stop</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-345">Deal Gone Wrong</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-460">Delivery Help</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-268">Delivery Van Crash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-606">Drag Queen Pulled Over</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-467">Drug Bust</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-257">Drug Stop Arrest</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-473">Drunk Man Steals a Police Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-305">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-349">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-404">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-380">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-432">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-436">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-435">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-452">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-495">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-525">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-545">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-569">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-590">Dumpster Lawyer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-150">Dumpster Man</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-289">Dumpster Man</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-065">Fox Furry Cornered by Police</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-337">Fox House</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-169">Gang Car Crash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-423">Gang Music Video</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-509">Gangster Tells You to Leave</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-429">Gas Station Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-530">Gas station robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-303">Grocery Store Wrecked</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-617">Guardia Brothers Beat a Cop</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-212">Gym Bro Choke Challenge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-279">Gym Junkie</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-199">Handcuffed Cop</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-490">Help a Girl with a Sofa</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-481">Help the Robber Escape</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-587">Help the Sahara Delivery Driver</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-595">Help the Sahara Delivery Driver</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-532">Homeless Woman</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-624">Hungry Man in Your Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-401">I&#x27;mma Let You Rock</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-123">Influencer Falls from Overpass</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-068">Influencer Livestreaming on Bridge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-171">Insurance Fraud (van crash)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-188">Junkie Kicked Out of a Trap House</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-546">Junkie Offer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-498">Kidnapped Police Officer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-522">Kitty Claps</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-622">Kitty Claps</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-411">Lab Explosion</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-592">Lady Asks for Cheese</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-387">Lady Loading a Couch (Hyde Island)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-614">Man Shot Outside the Restaurant</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-550">Man Tied to a Chair</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-336">Man in a Fox Costume</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-357">Man in a Fox Costume</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-360">Man in a Fox Costume</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-284">Man in the Sewer (DNA)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-440">Matching Tattoos</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-449">Mugged by Two Women</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-122">Non-Flusher Movement Meeting (Frank&#x27;s Waffle)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-376">Old Man Asks for a Cigarette</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-250">PTT Youngin$ Car Crash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-493">Paid to Leave ($100)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-160">Polar Bear Protest (freeway)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-475">Police Arrest a San4San Member</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-389">Police Chase</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-194">Police Drug Bust</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-173">Police Raid</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-254">Quick Mug</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-547">Sahara Truck Crash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-269">Sahara Van Crash (car on fire)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-240">Sahara Van Crash (lawsuit)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-620">Sahara Van Crash (lawsuit)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-519">San4San Gang Assault</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-500">Sausage Photoshoot</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-456">Service Station Robbery</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-428">Shady Shipment</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-322">Snake Attack</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-517">Sobriety Test</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-347">Store Hold-up</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-185">Strange Voice in the Sewer</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-554">Stranger Sleeping in Your Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-329">Street Race Challenge</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-471">Street Race Challenge (green car)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-580">Stripper Seduces a Cop</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-354">The Hunt (sofa trap)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-225">Thieves Crash Their Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-575">Three Guys Try to Steal Your Car</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-179">Tigers in the Garages</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-424">Tow Truck Scuffle</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-041">Trailer Girl (yacht)</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-320">Vagrant Hijacker</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-304">Van Crash</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-080">Warehouse Hostage</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-310">Woman Arrested</a><small>Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-603">Woman at the Gym</a><small>Vice City</small></div></div>
+</div>
+<h2 id="kelly-county">Kelly County (75)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-148">Alien Aficionado</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-451">Alien Fan</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-599">Alien Nightmare</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-405">Alien Spotting</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-309">Angry Man on His Car</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-247">Apple Shot (Beefslap)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-238">Apple Shot (ride to the race track)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-191">Banana Robbery</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-308">Bear Attack</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-372">Bear Attack</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-299">Bear in a Dumpster</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-087">Beefslap</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-597">Beefslap&#x27;s Broken-Down Car</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-414">Bridge Jump &amp; Car Chase</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-102">Bridge Jumpers</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-433">Bridge Jumpers</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-507">Bridge Jumping</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-457">Bud (drinking on his car at night)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-178">Bud the Alien Hunter</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-450">Bud: Something Falls from the Sky</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-431">Burning Car</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-047">Caleb, the Drunk Tractor Driver</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-459">Capture Tootsie the Cow</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-581">Car Accident (cocaine in the trunk)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-138">Creepy Neighbour Zach</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-105">Crop Dusting Job (McKittrick Farm)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-142">Delirious Farmer</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-217">Drive-Thru Drama</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-094">Drunk Tractor Driver</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-040">Escaped Prisoners</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-083">Farm Wife Asking for Help</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-474">Final Chapter Beating</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-206">Gas Station Drug Stop</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-095">Gasoline Bath</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-264">Harper Hiding in Your Car</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-230">Helping Hunters</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-231">Helping Hunters</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-267">Helping Hunters</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-281">Helping Hunters</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-184">Jumbo the Gator</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-521">Kyle and Tootsie</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-445">Leave the Tower (loudspeaker)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-127">Linda&#x27;s Coupon Meltdown</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-209">Linda&#x27;s Night Warning</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-210">Man Stuck on a Dirt Road</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-128">Man Tied Up in a Barn</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-285">Naked Man Fleeing the Police</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-143">Overpass Droppings</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-208">Overpass Tyre Throwers</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-141">Overpass Vandals (computers)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-156">Paleo Bro</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-110">Paranoid Prepper&#x27;s Bunker</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-278">Peeping Tom</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-048">People Jumping in the Water</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-066">Plane Crash (highway)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-295">Plane Drug Deal</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-003">Redneck Shooting Party</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-192">Rich Man Attacked by a Bear</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-374">Runaway Cow</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-506">Satellite Crash Site</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-437">Shooting Contest (ecologists)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-626">Snake in the Trunk</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-527">Tiger in a Stuck Van</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-165">Toilet Talk</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-292">Tractor Request</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-085">Tutsi the Cow</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-276">Two Men Fight</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-067">UFO Believer (Human Sibling)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-505">UFO Believer (satellite crash)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-016">UFO Event: Suspicious Car</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-200">Vicki&#x27;s Phone Call with Mom</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-177">Wanted Posters (side mission)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-558">Woman Asking for Help (red room)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-544">Wyman Locked Out (Starlet Motel)</a><small>Kelly County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-557">Wyman and Vicki Talk About Zach</a><small>Kelly County</small></div></div>
+</div>
+<h2 id="port-gellhorn">Port Gellhorn (64)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-060">A Couple&#x27;s Dream</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-221">ATM Scam</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-135">ATV Rally</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-063">Alien Encounter</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-029">Alien Witness</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-368">Attacked by Kolts</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-113">Botched Robbery</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-341">Cannon Smokers</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-140">Car Jacking Lesson</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-552">Car on Fire</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-204">Carjackers at Gunpoint</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-492">Carjacking at Gunpoint</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-427">Cashier with Asthma</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-112">Clumsy Car Thief</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-125">Corrupt Cops Rob a Dealer</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-193">Corrupt Cops Rob a Dealer</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-384">Crooked Cops</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-180">Drugged Robber</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-059">Dumpster Diver</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-032">Garage Band</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-417">Gas Station Struggle</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-153">Gasoline Bath</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-277">Homeless Woman Asks for Money</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-251">Homeless Woman Car Theft</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-062">Iguana Target Practice</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-027">Investigate the Photos</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-079">Junkie Car Theft</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-121">Kolt &amp; Associates Highway Ambush</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-472">Kolts Posing with Your Car</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-616">Masked Carjacker</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-035">Missing Person Poster</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-044">Missing Person: Pink Car (PRTYGRL)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-043">Missing Person: Sunken Car</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-159">Mistaken Identity ($2,000)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-064">Mudslider Mechanic</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-117">Newlyweds&#x27; House</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-283">Night Plane Drop</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-480">Nudist Hippie</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-061">Payday Loan Crashout</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-609">Pig in a Pink Dress</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-618">Pissing on Your Car</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-300">Police Brutality</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-234">Police Bust (Kolt Associates)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-478">Police Drug Confiscation</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-154">Revenge on Kolt Associates</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-462">Revenge on Kolt Associates</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-413">Roadside Rollover</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-321">Robbed at the ATM</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-146">Sal, Shooting Victim</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-422">Scooter Robber</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-288">Sleeping Cashier</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-072">Stash Bust</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-359">Store Robbery (woman)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-323">Targeted Man</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-494">Tourist Mugging</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-454">Trailer Park Party</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-508">Trunk Thief (loot bags)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-630">Two-Car Crash</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-069">Undercover Cop Torture</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-018">Van Stuck in the Mud</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-482">Wounded Drug Dealer</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-006">X-Files Close Encounter</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-028">Yard Sale (Arthur Morgan hat)</a><small>Port Gellhorn</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-203">Zeke Pimple: Target Practice</a><small>Port Gellhorn</small></div></div>
+</div>
+<h2 id="key-lento">Key Lento (57)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-586">Bald Eagle Eating a Raccoon</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-053">Brofile Pic</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-516">Broken-Down Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-594">Broken-Down Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-213">Broken-Down Mobster</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-039">Cigarette Trick</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-263">Cigarette Trick</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-470">Cigarette Trick</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-512">Cigarette Trick</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-049">Cigarette Trick (outdoor bar)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-628">Crackhead Wants Money</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-115">Drug Export Threat</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-306">Drunk Driver Pulled Over</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-394">Drunk Guy on Police Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-334">Drunk Man and Police</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-058">Drunk Man at the Rusty Anchor</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-109">Drunk Man on a Police Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-563">Drunk Man on a Police Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-008">Drunkard Asking for Money</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-343">Drunken Sailor</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-385">Exercise Bike</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-031">Exploding Smuggler Boat</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-297">Festive Poodle</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-036">Fortune Teller</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-014">Gas Redneck</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-011">Hijack a Robbery</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-548">Husband Looking for His Wife</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-346">Jimmy the Drunk</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-172">Kingfisher Intimidation</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-326">Kingfisher Road Crew</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-149">Lady with a Broken Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-582">Lost Husband (broken-down car)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-627">Man Jumping on a Police Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-612">Man Looking for His Wife</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-052">Mandy Filming Her Neighbor</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-344">Meth Head</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-019">Missing Wife</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-170">Mobility Scooter Robber</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-222">Old Lady Robber</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-596">Pickup Truck Explosion</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-205">Police Car Theft</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-054">Robbed at the ATM</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-260">Rottweiler vs Iguana</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-533">Rottweiler vs iguana</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-534">Satanic lunatic</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-518">Serial killer?</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-075">Shirley, the Neighbor</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-469">Skunk Ape Poster</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-488">Snowbird Raccoon</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-013">Traffic Stop: Drunk Steals Cop Car</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-477">Trunk Thief</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-024">VR Gamer (house)</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-447">Van Robbery</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-010">Wheelchair Robbery</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-572">Wheelie Crash</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-559">Woman Ranting About Her Roommate</a><small>Key Lento</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-088">Yard Sale (Gary the alligator)</a><small>Key Lento</small></div></div>
+</div>
+<h2 id="vice-beach">Vice Beach (51)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-101">AI Ex-CEO</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-565">ATM Theft</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-487">Armed Carjacker at the Lights</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-613">Broken-Down Schafter V12</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-403">Car Crash</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-245">Cargo Thieves</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-098">Carjacker at Gunpoint</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-501">Cop Shoots Cop</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-486">Cops Searching a Woman</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-392">Cyclist Road Rage</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-601">Drag Queen Pulled Over</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-226">Drag Queen Sobriety Test</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-560">Drug Bust (Focus event)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-577">Drunk Man Sleeping in Your Car</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-434">Drunk Woman Arrested</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-293">Dumpster Lawyer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-466">Dumpster Lawyer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-497">Dumpster Lawyer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-514">Dumpster Lawyer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-611">Elevator Guy</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-568">Finbuster Sales Pitch</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-444">Former CEO</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-242">Give Two Girls a Ride Home</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-570">Give Two Women a Ride</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-302">Hippie AI-CEO</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-555">Homeless Woman Breaking Into a Car</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-591">Homeless Woman Wants a Car</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-246">Jewelry Store Heist</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-186">Killer Clown (elevator)</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-583">Lifeguard Needs Help</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-476">Liquor Van Robbery</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-578">Livestreamer in the Trunk</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-244">Man in the Sewer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-515">Meth Woman Advice</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-418">Mugging</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-567">Naked Man on the Beach</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-136">Robbed Naked Man</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-294">Robbed Naked Man</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-576">Robbed Naked Man</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-615">Robber with a Bag of Money</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-301">Rookie Police Mistake</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-237">Sahara Truck Crash</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-538">Sahara truck accident</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-386">Sobriety Test</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-489">Sobriety Test</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-464">Uncoordinated Cops</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-443">Voice in the Sewer</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-499">Waning Sands Run Challenge</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-395">Woman Arrested</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-400">Woman in Cuffs</a><small>Vice Beach</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-502">Wrecked Car</a><small>Vice Beach</small></div></div>
+</div>
+<h2 id="lummox-county">Lummox County (43)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-604">#NoFlushers Flyer (toilet block)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-248">Alien Conspiracy Ranter</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-421">Alien Conspiracy Ranter (2nd encounter)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-453">Bear Attack</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-553">Bear Attack</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-598">Bear Attack (rich man)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-045">Bear Encounter</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-202">Blow Dart Kidnapping (side mission)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-600">Bucks with Locked Antlers</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-504">Bud (second meeting)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-339">Bud on the Train Tracks</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-608">Bud the UFO Believer</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-619">Bud the UFO Believer</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-438">Bud: Watching the Sky</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-116">Former Final Chapter Member Attacked</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-290">Ghost Road</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-092">Ghost Woman</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-261">Ghost Woman (car)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-542">Guy waiting for aliens</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-272">Haunted Bridge</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-523">Hunters</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-158">Influencing Gone Fatal</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-588">Mortal Games (island)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-201">Paleo Bro</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-510">Paleo Bro (running race)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-585">Paranormal Activity (night)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-070">Polar Bear Activists</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-111">Roadside Forest Fire</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-037">Save the Bear Protest</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-315">Scarlet Sun</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-633">Scarlet Sun (Sunshine Aura Reader)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-632">Scarlet Sun (Sunshine Aura Reader)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-313">Sound Advice from a Local</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-362">Street Race Challenge (truck)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-388">Target Practice (fire extinguisher)</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-365">Target Practice with Rednecks</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-157">The Ghost of Rockledge Rd</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-274">Tourist Attacked by a Bear</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-312">Trip of a Lifetime</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-485">UFO Believer</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-229">UFO Van Abduction</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-275">Zeke &amp; Pimple: Target Practice</a><small>Lummox County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-162">Zeke Pimple: Target Practice</a><small>Lummox County</small></div></div>
+</div>
+<h2 id="mariana-county">Mariana County (35)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-621">Carjacker Kidnaps You</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-012">Cocaine Yacht</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-564">Cool Dog Camping (night)</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-038">Cool Dog on a Jet Ski</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-526">Cool Dog on a Jet Ski</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-253">Drowning Streamer</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-152">Drug Boat Crash</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-296">Finbuster</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-361">Finbuster</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-108">Gang Trade</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-023">Hunter Shoots His Friend</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-607">Hunting Accident</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-118">Kidnapped Cop</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-366">Kidnapping</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-076">Merman Encounter</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-137">Non-Flusher Movement QR Code</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-415">Sexy Times in Watson Bay</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-056">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-057">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-077">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-130">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-133">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-134">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-441">Skunk Ape Effigy</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-015">Smuggler Boat Explosion</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-605">Smugglers&#x27; Boat Explosion</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-311">Streamer Flips His Jet Ski</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-314">Streamer Flips His Jet Ski</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-241">Street Race Challenge</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-369">Swamp Witch</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-540">TWO ADULT AMERICAN GATORS FIGHTING EACHOTHER</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-258">Vagrant Informant</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-129">Van Stuck in the Mud</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-602">Van Stuck in the Mud</a><small>Mariana County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-022">Witch of the Swamp</a><small>Mariana County</small></div></div>
+</div>
+<h2 id="hamlet">Hamlet (33)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-002">Bigfoot</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-579">Broken-Down Car (two men)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-183">Caravan Fight</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-625">Caught on Camera</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-218">Corrupt Cops Shake Down a Driver</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-379">Corrupt Police Officer</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-535">Corrupted Cops</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-235">Couple Carjacking</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-426">Dirty Cops</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-216">Drive-By Shooting</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-139">Drive-Through Rant (Pollo Diablo)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-381">Gang Member Assaulted</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-096">Gang Revenge</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-330">Gang Robbery</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-543">Hammer Lady (Crazy Old Lady)</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-051">Hunter Shoots His Friend</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-332">Loot Exchange</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-402">M7 Beating</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-189">M7 Gang Initiation</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-318">M7 Gang Initiation</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-511">M7 Gang Warning</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-631">M7 Rob Hamlet Pawn</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-463">Mystery Delivery Killing</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-147">Package Delivery</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-004">Plane crash</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-383">Police Search</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-307">Primal Man</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-211">Snake in the Trunk</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-007">Store Hostage Rescue</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-082">Store Hostage Rescue</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-524">Tanken</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-005">Tree man</a><small>Hamlet</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-382">Woman of Nature</a><small>Hamlet</small></div></div>
+</div>
+<h2 id="grassrivers">Grassrivers (16)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-163">Boar Rams a Man</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-126">Loose Pet Tiger</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-539">Mutanted American Crocodile</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-338">Naked Yoga</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-398">Nude Camp</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-461">Nude Sunbathers</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-009">Plane Crash: Cocaine and Map</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-055">Skunk Ape Effigy</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-097">Skunk Ape Effigy</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-131">Skunk Ape Effigy</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-132">Skunk Ape Effigy</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-017">Skunk Apeology 101</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-050">Stolen Tiger in Van</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-001">Swamp Monster</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-042">Truck Stuck in the Mud</a><small>Grassrivers</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-236">Van Stuck in the Mud (tiger)</a><small>Grassrivers</small></div></div>
+</div>
+<h2 id="capri">Capri (12)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-319">Capri Cops Kidnap You</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-446">Golden Street Performer</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-120">Lady with a Couch</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-325">Living Statue</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-573">Man Gagged on a Bed</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-458">Road Rage (angry biker)</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-195">Street Percussionist</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-074">The Ritual of Sacrifice</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-124">Traffic Stop: Golf Clubs</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-412">Uptight Cops</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-198">VR Gamer</a><small>Capri</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-610">VR Gamer (Capri house)</a><small>Capri</small></div></div>
+</div>
+<h2 id="emerald-springs">Emerald Springs (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-399">Bigfoot Scare</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-571">Drunk Man on a Tractor</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-406">Ghost Girl</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-030">Hollow Earther&#x27;s Camp</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-033">Save the Cow</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-291">UFO Encounter</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-073">Van Stuck in the Mud</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-181">Van Stuck in the Mud</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-182">Van Stuck in the Mud</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-273">Woman in Your Car (dog rescue)</a><small>Emerald Springs</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-078">Wounded Hunter</a><small>Emerald Springs</small></div></div>
+</div>
+<h2 id="ambrosia">Ambrosia (11)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-390">Bikers Kill a Former Member</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-367">Field Fire</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-271">Gasoline Bath</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-316">High Dealers in a Hotel Room</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-046">Kitty Drug Bust</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-378">Kolts Pissing on Your Car</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-286">Lady with Car Trouble</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-358">Man with VR Glasses</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-479">Throwing Items off the Bridge</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-503">UFO Watcher</a><small>Ambrosia</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-513">VR Headset Guy</a><small>Ambrosia</small></div></div>
+</div>
+<h2 id="grayson">Grayson (10)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-114">Attempted Carjacking</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-099">Burning Car Collision</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-266">Couch Trap</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-155">Disgruntled Employee</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-562">Junkie Robbing the Store</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-100">Kitty Litter Drug Ring</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-331">Palm Reader</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-491">Panther in a Tree</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-265">Sunshine the Aura Reader</a><small>Grayson</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-593">Swatted Candle Maker</a><small>Grayson</small></div></div>
+</div>
+<h2 id="watson-bay">Watson Bay (9)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-363">Banana Robber</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-020">Cocaine Yacht Shark Attack</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-090">Cop Interrogated by Criminals</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-377">Costumed Deer Hunter</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-119">Dirty Cops (hangar)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-465">Kidnapping (sofa trap)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-174">Mushroom Trip (stamina boost)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-214">Police Raid (garage)</a><small>Watson Bay</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-409">Skunk Ape Sighting</a><small>Watson Bay</small></div></div>
+</div>
+<h2 id="belville">Belville (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-317">Caged Sphynx Cat</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-084">Car Accident (truck crash)</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-161">Couch Trap</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-541">Cyclist Confrontation</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-103">Insurance Fraud</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-407">Just Cheese</a><small>Belville</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-262">Self-Driving Car Security System</a><small>Belville</small></div></div>
+</div>
+<h2 id="leonard-county">Leonard County (7)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-197">Dumpster Lawyer</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-566">Dumpster Lawyer</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-629">Final Chapter Ambush</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-224">Jimmy Figg Robbery</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-282">Jimmy Figgs Seaplane Base</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-420">Kyle Returns</a><small>Leonard County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-340">Weapon Demo</a><small>Leonard County</small></div></div>
+</div>
+<h2 id="abismo-key">Abismo Key (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-220">Abandoned Vehicle Fire</a><small>Abismo Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-176">Assassination</a><small>Abismo Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-025">Drug Deal</a><small>Abismo Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-026">Kingfishers Ambush on the Road</a><small>Abismo Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-021">Van Stuck in the Mud</a><small>Abismo Key</small></div></div>
+</div>
+<h2 id="buckskin">Buckskin (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-104">Bear Protesters (animal transport)</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-468">Hunting Accident</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-419">Pest Shooting Contest</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-175">Rescue the Girl from Dru Kol</a><small>Buckskin</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-370">Van Stuck in the Mud</a><small>Buckskin</small></div></div>
+</div>
+<h2 id="waning-sands">Waning Sands (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-393">Bikers About to Kill a Man</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-584">Drive-Thru Karen</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-549">Man Mistakes You for a Homeless Person</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-167">Overheard Conversation (chimney)</a><small>Waning Sands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-168">Overheard Conversation (clinic)</a><small>Waning Sands</small></div></div>
+</div>
+<h2 id="leonida">Leonida (5)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-410">Bear Attack</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-190">Biker Gang Execution</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-256">Mines Encounter</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-196">Peak Productivity Brother</a><small>Leonida</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-536">Street Race</a><small>Leonida</small></div></div>
+</div>
+<h2 id="vice-dale-county">Vice-Dale County (4)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-187">Anti-Chimpanzee Sanctuary Protesters</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-107">Anti-Theft Car</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-551">Content Creator on the Bridge</a><small>Vice-Dale County</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-425">Getaway Fail</a><small>Vice-Dale County</small></div></div>
+</div>
+<h2 id="frampton-islands">Frampton Islands (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-089">Being Hunted</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-144">Caveman vs Panther</a><small>Frampton Islands</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-145">Man vs Bear</a><small>Frampton Islands</small></div></div>
+</div>
+<h2 id="gloriana-key">Gloriana Key (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-396">Influencer Fell off a Jet Ski</a><small>Gloriana Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-397">Meth Head Woman</a><small>Gloriana Key</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-207">Thieving Dog</a><small>Gloriana Key</small></div></div>
+</div>
+<h2 id="gellhorn-international-raceway">Gellhorn International Raceway (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-589">Alien Abduction</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-233">Ghost Encounter</a><small>Gellhorn International Raceway</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-270">Tourist Attacked by a Bear</a><small>Gellhorn International Raceway</small></div></div>
+</div>
+<h2 id="millport">Millport (3)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-455">Couch Trap Lady</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-280">Jacob&#x27;s Tavern Robbery</a><small>Millport</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-371">Riot Squad Raid</a><small>Millport</small></div></div>
+</div>
+<h2 id="little-hardin-island">Little Hardin Island (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-373">Dog on a Jetski</a><small>Little Hardin Island</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-093">Ghost Ship (lighthouse)</a><small>Little Hardin Island</small></div></div>
+</div>
+<h2 id="bluegrass">Bluegrass (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-215">Ghost of Rockledge Rd (car)</a><small>Bluegrass</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-151">Influencer (antenna)</a><small>Bluegrass</small></div></div>
+</div>
+<h2 id="moreau">Moreau (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-164">The San Fierro Tourist</a><small>Moreau</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-232">Zeke &amp; Pimple: Target Practice (2nd spot)</a><small>Moreau</small></div></div>
+</div>
+<h2 id="southwind">Southwind (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-223">Jimmy the Drunk Sea Captain</a><small>Southwind</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-448">Let Me Hold It (cashier)</a><small>Southwind</small></div></div>
+</div>
+<h2 id="la-perle">La Perle (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-483">Liquor Store Robbery</a><small>La Perle</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-335">Sofa Help (Manhunt)</a><small>La Perle</small></div></div>
+</div>
+<h2 id="port-vice-city">Port Vice City (2)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-528">Dumpster Lawyer</a><small>Port Vice City</small></div></div>
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-537">Help the Sahara Delivery Driver</a><small>Port Vice City</small></div></div>
+</div>
+<h2 id="port-gellhorn-international-raceway">Port Gellhorn International Raceway (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-081">Stranded Race Driver</a><small>Port Gellhorn International Raceway</small></div></div>
+</div>
+<h2 id="ocean-beach">Ocean Beach (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-091">Stuntman</a><small>Ocean Beach</small></div></div>
+</div>
+<h2 id="maroon-key">Maroon Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-106">Taser Arrest</a><small>Maroon Key</small></div></div>
+</div>
+<h2 id="vinewood-beach">Vinewood Beach (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-166">Dodos Rising</a><small>Vinewood Beach</small></div></div>
+</div>
+<h2 id="dalton-island">Dalton Island (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-239">Thieving Dog (watch)</a><small>Dalton Island</small></div></div>
+</div>
+<h2 id="catalan-key">Catalan Key (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-333">Animal Rights Protest</a><small>Catalan Key</small></div></div>
+</div>
+<h2 id="little-cuba">Little Cuba (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-408">Dumpster Lawyer</a><small>Little Cuba</small></div></div>
+</div>
+<h2 id="tequesta">Tequesta (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-439">Drunk Woman and the Police</a><small>Tequesta</small></div></div>
+</div>
+<h2 id="vice-city-international-airport">Vice City International Airport (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-484">Crashed Package Delivery</a><small>Vice City International Airport</small></div></div>
+</div>
+<h2 id="belpoint">Belpoint (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-496">Burning Man</a><small>Belpoint</small></div></div>
+</div>
+<h2 id="rialto-islands">Rialto Islands (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-520">Autodrive car</a><small>Rialto Islands</small></div></div>
+</div>
+<h2 id="crosstown">Crosstown (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-556">Save a Man From a Sniper</a><small>Crosstown</small></div></div>
+</div>
+<h2 id="wild-hog-point">Wild Hog Point (1)</h2><div class="liste">
+<div class="satir"><div class="oyun"><a href="../#yer=T-random-event-561">Unwelcome Surprise</a><small>Wild Hog Point</small></div></div>
+</div>
+<footer>Yer verisi: <a href="https://map.gtadb.org">gtadb.org</a> ve katkıda bulunanlar; koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a> (fbritoferreira); ikisi de <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. Bu site Rockstar Games ve Take-Two Interactive ile bağlantılı değildir; Grand Theft Auto, Take-Two Interactive Software, Inc.'nin ticari markasıdır.<br>Son güncelleme: 07.12.2026. <a href="https://gtarota.com">gtarota.com</a> ·
+<a href="https://instagram.com/gtarotatr">Instagram @gtarotatr</a> · <a href="https://www.youtube.com/@gtarota">YouTube @gtarota</a><br>
+© 2026 GTA Rota · Bir <a href="https://alitechit.com">AliTechIT</a> projesidir. Site tasarımı ve kodu: tüm hakları saklıdır.</footer>
+</main>
+<script data-goatcounter="https://gtarota.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

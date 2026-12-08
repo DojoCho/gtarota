@@ -106,6 +106,7 @@ body.hazir #panel { transition: transform .25s ease; }
   background: linear-gradient(90deg, rgba(255,79,178,.28), rgba(139,92,246,.28)); border: 1px solid rgba(255,79,178,.5); }
 .insta span { flex: 1; text-transform: uppercase; }
 .insta b { color: var(--camgobegi); }
+.insta.yt { margin-top: 0; background: linear-gradient(90deg, rgba(255,0,0,.22), rgba(139,92,246,.22)); border-color: rgba(255,60,60,.55); }
 .telif { flex-basis: 100%; margin: 2px 0 0; font-size: 11px; color: var(--soluk); line-height: 1.5; }
 .telif a { color: var(--camgobegi); }
 .ilerleme { margin: 8px 16px 6px; padding: 10px 12px; background: rgba(62,230,255,.06);

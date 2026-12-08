@@ -26,6 +26,7 @@
       "isaret_ekle": "Add your own marker", "kapat": "Close", "filtreler": "Filters", "sayfalar": "Pages",
       "harita_aria": "GTA 6 Leonida map",
       "tuyolar": "Tips", "hizmetler": "Services", "gercek_yerler": "Real places", "hakkinda": "About",
+      "konumlar": "Locations", "gercek_kisa": "Real life", "uygulama": "App",
       "insta": "Follow on Instagram", "yt": "Subscribe on YouTube",
       "bulundu": "found", "bulunanlari_gizle": "Hide found", "dogrulanmis": "Verified places only",
       "hepsini_ac": "Show all", "hepsini_kapat": "Hide all", "yedekle": "Back up progress", "yedekten": "Restore backup",
@@ -67,6 +68,7 @@
       "isaret_ekle": "Añadir tu propio marcador", "kapat": "Cerrar", "filtreler": "Filtros", "sayfalar": "Páginas",
       "harita_aria": "Mapa de Leonida de GTA 6",
       "tuyolar": "Consejos", "hizmetler": "Servicios", "gercek_yerler": "Lugares reales", "hakkinda": "Acerca de",
+      "konumlar": "Lugares", "gercek_kisa": "Reales", "uygulama": "App",
       "insta": "Síguenos en Instagram", "yt": "Suscríbete en YouTube",
       "bulundu": "encontrados", "bulunanlari_gizle": "Ocultar encontrados", "dogrulanmis": "Solo lugares verificados",
       "hepsini_ac": "Mostrar todo", "hepsini_kapat": "Ocultar todo", "yedekle": "Guardar copia", "yedekten": "Restaurar copia",
@@ -110,6 +112,7 @@
     "isaret_ekle": "Kendi işaretini ekle", "kapat": "Kapat", "filtreler": "Filtreler", "sayfalar": "Sayfalar",
     "harita_aria": "GTA 6 Leonida haritası",
     "tuyolar": "Tüyolar", "hizmetler": "Hizmetler", "gercek_yerler": "Gerçek yerler", "hakkinda": "Hakkında",
+    "konumlar": "Konumlar", "gercek_kisa": "Gerçek", "uygulama": "Uygulama",
     "insta": "Instagram'da takip et", "yt": "YouTube'da abone ol",
     "bulundu": "bulundu", "bulunanlari_gizle": "Bulduklarımı gizle", "dogrulanmis": "Yalnız doğrulanmış yerler",
     "hepsini_ac": "Hepsini aç", "hepsini_kapat": "Hepsini kapat", "yedekle": "İlerlemeyi yedekle", "yedekten": "Yedekten yükle",
@@ -206,7 +209,9 @@
       document.querySelectorAll("[" + a[0] + "]").forEach(function (e) { e.setAttribute(a[1], t(e.getAttribute(a[0]))); });
     });
     // Sayfa baglantilari ceviri sayfalarina: /en/tuyolar.html gibi
-    document.querySelectorAll("a[data-sayfa]").forEach(function (a) { a.href = dil + "/" + a.getAttribute("data-sayfa"); });
+    document.querySelectorAll("a[data-sayfa]").forEach(function (a) {
+      a.href = dil + "/" + (a.getAttribute("data-sayfa-" + dil) || a.getAttribute("data-sayfa"));
+    });
   }
 
   function seciciKur() {

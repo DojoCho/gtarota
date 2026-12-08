@@ -1,7 +1,7 @@
 /* Cevrimdisi calisma. Uygulama kabugu kurulumda onbellege alinir; karolar
  * ilk gorulduklerinde saklanir, boylece bakilan bolgeler internetsiz de acilir.
  * Surum degisince (KABUK) eski onbellek silinir. */
-var KABUK = "gta6tr-kabuk-v19";
+var KABUK = "gta6tr-kabuk-v20";
 var KAROLAR = "gta6tr-karolar-v1";
 var DOSYALAR = ["./", "index.html", "stil.css", "uygulama.js", "manifest.webmanifest",
   "simgeler.js", "hesap.js", "dil.js", "vendor/fonts/rajdhani.css", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",

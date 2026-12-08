@@ -252,3 +252,19 @@ body.hazir #panel { transition: transform .25s ease; }
   background: repeating-linear-gradient(0deg, rgba(0,0,0,.06) 0 1px, transparent 1px 3px); }
 body.isaret-modu #harita { cursor: crosshair; }
 .simge { display: inline-block; vertical-align: -3px; }
+
+/* --- Fareyle uzerine gelince: her dugme kendi renginde parlar (menu kartlariyla ayni dil) --- */
+.yuvarlak, .insta, .dil button, .altlik, .hesap button, .tusler button, .panel-alt button, .panel-alt .dugme, .menu a {
+  transition: color .15s ease, border-color .15s ease, box-shadow .15s ease, background-color .15s ease, filter .15s ease; }
+.yuvarlak:hover { border-color: var(--camgobegi); color: var(--camgobegi); box-shadow: inset 0 0 14px rgba(62,230,255,.35); }
+.yuvarlak.aktif:hover { color: #fff; border-color: var(--pembe); box-shadow: inset 0 0 22px rgba(255,79,178,.85); }
+.insta:hover { border-color: var(--pembe); box-shadow: inset 0 0 16px rgba(255,79,178,.45); filter: brightness(1.2); }
+.insta.yt:hover { border-color: #ff3b3b; box-shadow: inset 0 0 16px rgba(255,40,40,.45); }
+.insta.yukle:hover { border-color: var(--camgobegi); box-shadow: inset 0 0 16px rgba(62,230,255,.45); }
+.insta:hover span { color: #fff; }
+.dil button:hover { color: var(--camgobegi); background: rgba(62,230,255,.1); }
+.dil button.secili:hover { color: #14081f; background: var(--gecis); filter: brightness(1.15); }
+.altlik:hover { border-color: var(--camgobegi); color: var(--camgobegi); box-shadow: inset 0 0 14px rgba(62,230,255,.35); }
+.hesap button:hover { color: var(--camgobegi); }
+.hesap button.google:hover { color: #fff; filter: brightness(1.15); box-shadow: inset 0 0 14px rgba(255,79,178,.45); }
+.menu a:hover { box-shadow: inset 0 0 14px rgba(62,230,255,.25); }

@@ -268,3 +268,12 @@ body.isaret-modu #harita { cursor: crosshair; }
 .hesap button:hover { color: var(--camgobegi); }
 .hesap button.google:hover { color: #fff; filter: brightness(1.15); box-shadow: inset 0 0 14px rgba(255,79,178,.45); }
 .menu a:hover { box-shadow: inset 0 0 14px rgba(62,230,255,.25); }
+/* Yer karti: dugmeler kartin kategori renginde (--renk) parlar */
+.yer .islem button, .yer .foto-sekme button, .leaflet-container a.leaflet-popup-close-button {
+  transition: color .15s ease, border-color .15s ease, box-shadow .15s ease, filter .15s ease; }
+.yer .islem button:hover { border-color: var(--renk); color: var(--renk);
+  box-shadow: inset 0 0 14px color-mix(in srgb, var(--renk) 40%, transparent); }
+.yer .islem button.bulundu:hover { color: #fff; filter: brightness(1.15); box-shadow: inset 0 0 16px rgba(255,255,255,.25); }
+.yer .islem button[data-is="sil"]:hover { border-color: #ff3b3b; color: #ff6b6b; box-shadow: inset 0 0 14px rgba(255,40,40,.4); }
+.yer .foto-sekme button:hover { color: #fff; border-color: var(--renk); }
+.leaflet-container a.leaflet-popup-close-button:hover { color: var(--camgobegi); background: transparent; }

@@ -82,6 +82,12 @@ html, body { margin: 0; height: 100%; background: var(--zemin); color: var(--yaz
   padding-bottom: env(safe-area-inset-bottom); }
 #panel.acik { transform: none; }
 body.hazir #panel { transition: transform .25s ease; }
+/* Panel kaydirma cubugu: ince, temaya uygun (varsayilan beyaz cubuk yerine) */
+#panel { scrollbar-width: thin; scrollbar-color: rgba(255,79,178,.55) transparent; }
+#panel::-webkit-scrollbar { width: 6px; }
+#panel::-webkit-scrollbar-track { background: transparent; }
+#panel::-webkit-scrollbar-thumb { background: linear-gradient(#ff4fb2, #8b5cf6); border-radius: 3px; }
+#panel::-webkit-scrollbar-thumb:hover { background: linear-gradient(#ff7cc6, #a37dff); }
 @media (min-width: 900px) {
   #panel { left: 10px; top: 66px; bottom: 10px; right: auto; width: 340px; max-height: none;
     transform: translateX(-110%); }

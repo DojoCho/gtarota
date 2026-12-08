@@ -112,7 +112,7 @@
     "isaret_ekle": "Kendi işaretini ekle", "kapat": "Kapat", "filtreler": "Filtreler", "sayfalar": "Sayfalar",
     "harita_aria": "GTA 6 Leonida haritası",
     "tuyolar": "Tüyolar", "hizmetler": "Hizmetler", "gercek_yerler": "Gerçek yerler", "hakkinda": "Hakkında",
-    "konumlar": "Konumlar", "gercek_kisa": "Gerçek", "uygulama": "Uygulama",
+    "konumlar": "Konumlar", "gercek_kisa": "Gerçek", "uygulama": "App",
     "insta": "Instagram'da takip et", "yt": "YouTube'da abone ol",
     "bulundu": "bulundu", "bulunanlari_gizle": "Bulduklarımı gizle", "dogrulanmis": "Yalnız doğrulanmış yerler",
     "hepsini_ac": "Hepsini aç", "hepsini_kapat": "Hepsini kapat", "yedekle": "İlerlemeyi yedekle", "yedekten": "Yedekten yükle",

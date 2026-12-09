@@ -1,11 +1,11 @@
 /* Cevrimdisi calisma. Uygulama kabugu kurulumda onbellege alinir; karolar
  * ilk gorulduklerinde saklanir, boylece bakilan bolgeler internetsiz de acilir.
  * Surum degisince (KABUK) eski onbellek silinir. */
-var KABUK = "gta6tr-kabuk-v27";
+var KABUK = "gta6tr-kabuk-v28";
 var KAROLAR = "gta6tr-karolar-v1";
 var DOSYALAR = ["./", "index.html", "stil.css", "uygulama.js", "manifest.webmanifest",
   "simgeler.js", "hesap.js", "dil.js", "vendor/fonts/rajdhani.css", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
-  "veri/yerler.json", "veri/kategoriler.json", "veri/topluluk.json", "veri/topluluk-kategoriler.json", "simge-192.png", "simge-512.png"];
+  "veri/yerler.json", "veri/kategoriler.json", "veri/topluluk.json", "veri/topluluk-kategoriler.json", "veri/bolgeler.json", "simge-192.png", "simge-512.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(KABUK).then(function (c) { return c.addAll(DOSYALAR); }));

@@ -49,6 +49,7 @@
 </header>
 
 <aside id="panel" class="cerceve" aria-label="Filtreler" data-t-aria="filtreler">
+<nav id="ray" class="ray" aria-label="Gruplar" data-t-aria="ray"></nav>
 <div class="panel-ic">
   <div class="panel-bas">
     <h1 class="marka"><span class="ust">GTA ROTA</span><span class="alt" data-t="alt">GTA 6 TÜRKÇE HARİTA</span></h1>
@@ -77,7 +78,7 @@
   </button>
   </div>
   <div class="ilerleme">
-    <div class="ilerleme-ust"><span id="ilerleme">0 / 0 bulundu</span><span id="yuzde">%0</span></div>
+    <div class="ilerleme-ust"><span id="ilerleme">0 / 0 bulundu</span><span id="yuzde">%0</span><button id="tamamAc" class="tamam-ac" type="button" title="Tamamlama listesi" data-t-title="tamam_ac">%100 <span aria-hidden="true">›</span></button></div>
     <div class="bar"><i id="ilerlemeBar"></i></div>
     <div id="hesap" class="hesap"></div>
   </div>
@@ -95,7 +96,7 @@
     <label class="dugme"><span data-t="yedekten">Yedekten yükle</span><input type="file" id="iceAktar" accept="application/json" hidden></label>
     <p class="kunye" data-t-html="kunye">
       Harita: oyunun haritası (Rockstar Games) ve Yanis GTA VI Community Map v18 · Yerler ve fotoğraflar: <a href="https://map.gtadb.org" target="_blank" rel="noopener">gtadb.org</a> ve katkıda bulunanlar ·
-      Koleksiyon ve aktiviteler: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira) ·
+      Koleksiyon, aktiviteler, şehir sınırları ve kara maskesi: <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira) ·
       <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" target="_blank" rel="noopener">CC BY 4.0</a>.
       Rockstar Games ile bağlantımız yoktur.
     </p>
@@ -107,6 +108,7 @@
 
 <div id="bildirim" class="cerceve" role="status" hidden></div>
 <div id="yukleKutu" class="cerceve" role="dialog" aria-modal="true" hidden></div>
+<div id="tamamKutu" class="perde" hidden><div class="tamam cerceve" role="dialog" aria-modal="true" aria-labelledby="tamamBaslik"></div></div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="dil.js"></script>

@@ -128,6 +128,8 @@
   harita.fitBounds(sinir);
 
   var cizici = L.canvas({ padding: 0.5 });
+  // Isarete tiklama haritaya da ulasir (Leaflet tuvali); bolge vurgusu bu olayi tanir ve karismaz.
+  var isaretOlayi = null;
   var katman = L.layerGroup().addTo(harita);
 
   // --- veri -------------------------------------------------------------------
@@ -156,6 +158,7 @@
     ciz();
     hashAc();
     acilisBitti();
+    bolgeYukle();
   }).catch(function () {
     acilisBitti();
     bildir(T("veri_yok"));
@@ -239,7 +242,7 @@
       var m = new Rozet(konum(y.x, y.y), {
         renderer: cizici, radius: r, kat: y.k, soluk: !!durum.bulunan[y.i]
       });
-      m.on("click", function () { ac(y); });
+      m.on("click", function (e) { isaretOlayi = e.originalEvent; ac(y); });
       m.addTo(katman);
       isaretci[y.i] = m;
     });
@@ -249,7 +252,7 @@
         var m = new Rozet(konum(k.x, k.y), {
           renderer: cizici, radius: r + 2, kat: KENDI, soluk: !!durum.bulunan[k.i]
         });
-        m.on("click", function () { ac(k); });
+        m.on("click", function (e) { isaretOlayi = e.originalEvent; ac(k); });
         m.addTo(katman);
         isaretci[k.i] = m;
       });
@@ -415,32 +418,80 @@
     kaydet(); ciz(); panelSayilari();
   };
 
-  var satirlar = {};
-  function panelKur() {
-    var kutu = document.getElementById("kategoriler");
-    kutu.innerHTML = "";
+  // --- gruplar ---------------------------------------------------------------
+  // Panel alti grup: her grubun basliginda goz (grubu haritada ac/kapat), katlama
+  // oku (bu cihazda hatirlanir) ve grup sayaci; masaustunde soldaki ray gruba atlar.
+  // Ray simgeleri kendi cizimimiz (24x24, cizgi).
+  var GRUP_SIMGE = {
+    kendi: '<path d="M12 2.5C8 2.5 5.2 5.5 5.2 9.3c0 4.9 6.8 12.2 6.8 12.2s6.8-7.3 6.8-12.2c0-3.8-2.8-6.8-6.8-6.8z"/><circle cx="12" cy="9.3" r="2.6"/>',
+    koleksiyon: '<path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/>',
+    aktivite: '<path d="M5.5 21.5v-18"/><path d="M5.5 4h12.5l-2.6 4.3 2.6 4.3H5.5"/>',
+    suc: '<path d="M2.5 9.5c0-2.2 2.3-3.4 5.3-3.4 2 0 3 1 4.2 1s2.2-1 4.2-1c3 0 5.3 1.2 5.3 3.4 0 4.3-2.4 7-5.3 7-1.9 0-2.9-1.9-4.2-1.9s-2.3 1.9-4.2 1.9c-2.9 0-5.3-2.7-5.3-7z"/><path d="M6.3 10.6h2.9M14.8 10.6h2.9"/>',
+    hizmet: '<path d="M3.5 9.5L5.5 4h13l2 5.5"/><path d="M3.5 9.5c0 1.5 1.2 2.5 2.8 2.5s2.8-1 2.8-2.5c0 1.5 1.2 2.5 2.9 2.5s2.9-1 2.9-2.5c0 1.5 1.2 2.5 2.8 2.5s2.8-1 2.8-2.5"/><path d="M5 12v8.5h14V12M10 20.5v-5h4v5"/>',
+    yer: '<path d="M3.5 21V8.5l6.5-4v16.5M10 21V9.5h10.5V21M2 21h20"/><path d="M13.5 12.5h1.5M17 12.5h1M13.5 16h1.5M17 16h1M6 11h1.5M6 14.5h1.5"/>',
+    tamam: '<circle cx="12" cy="12" r="9"/><path d="M7.8 12.3l2.8 2.8 5.6-5.8"/>'
+  };
+  function grupSimge(ad) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true">' + GRUP_SIMGE[ad] + "</svg>";
+  }
+  var GOZ = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="cizik" d="M4 20L20 4"/></svg>';
+  var KATLA_ANAHTAR = "gtarota.katli";
+  var katli = {};
+  try { katli = JSON.parse(localStorage.getItem(KATLA_ANAHTAR) || "{}") || {}; } catch (e) { katli = {}; }
+  var AZ_HAREKET = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var satirlar = {}, bolumler = [], grupOge = {};
+  function gruplar() {
     function grubu(g) {
       return kategoriler.filter(function (k) { return k.grup === g; }).map(function (k) { return k.ad; });
     }
-    var bolumler = [
-      [T("b_kendi"), [KENDI]],
-      [T("b_koleksiyon"), grubu("Koleksiyon")],
-      [T("b_aktivite"), grubu("Aktiviteler")],
-      [T("b_suc"), grubu("Suç ve Soygun")],
-      [T("b_hizmet"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) >= 0; })
+    return [
+      ["kendi", T("b_kendi"), [KENDI]],
+      ["koleksiyon", T("b_koleksiyon"), grubu("Koleksiyon")],
+      ["aktivite", T("b_aktivite"), grubu("Aktiviteler")],
+      ["suc", T("b_suc"), grubu("Suç ve Soygun")],
+      ["hizmet", T("b_hizmet"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) >= 0; })
         .map(function (k) { return k.ad; })],
-      [T("b_yer"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) < 0; })
+      ["yer", T("b_yer"), kategoriler.filter(function (k) { return !k.grup && OYUN_ICI.indexOf(k.ad) < 0; })
         .map(function (k) { return k.ad; })]
-    ].filter(function (b) { return b[1].length; });
+    ].filter(function (b) { return b[2].length; });
+  }
+
+  function panelKur() {
+    var kutu = document.getElementById("kategoriler");
+    var ray = document.getElementById("ray");
+    kutu.innerHTML = "";
+    ray.innerHTML = "";
+    bolumler = gruplar();
     bolumler.forEach(function (b) {
-      var bas = document.createElement("div");
-      bas.className = "bolum";
-      bas.textContent = b[0];
-      kutu.appendChild(bas);
-      b[1].forEach(function (ad) {
+      var id = b[0], ad = b[1], katlar = b[2];
+      var bolum = document.createElement("section");
+      bolum.className = "grup" + (katli[id] ? " katli" : "");
+      bolum.id = "grup-" + id;
+      bolum.innerHTML = '<div class="bolum"><button type="button" class="katla" aria-expanded="' + !katli[id] +
+        '" title="' + kacir(T("g_katla")) + '"><i aria-hidden="true"></i><span>' + kacir(ad) + "</span></button>" +
+        '<span class="grup-sayi"></span><button type="button" class="goz" title="' + kacir(T("g_goz")) +
+        '" aria-label="' + kacir(T("g_goz")) + '">' + GOZ + "</button></div>";
+      var govde = document.createElement("div");
+      govde.className = "bolum-govde";
+      bolum.appendChild(govde);
+      bolum.querySelector(".katla").onclick = function () {
+        katli[id] = !katli[id];
+        if (!katli[id]) { delete katli[id]; }
+        bolum.classList.toggle("katli", !!katli[id]);
+        this.setAttribute("aria-expanded", String(!katli[id]));
+        try { localStorage.setItem(KATLA_ANAHTAR, JSON.stringify(katli)); } catch (e) { }
+      };
+      bolum.querySelector(".goz").onclick = function () {
+        // Grupta acik kategori varsa hepsi kapanir; hepsi kapaliysa hepsi acilir.
+        var acikVar = katlar.some(function (k) { return !durum.kapali[k]; });
+        katlar.forEach(function (k) { if (acikVar) { durum.kapali[k] = true; } else { delete durum.kapali[k]; } });
+        kaydet(); ciz(); panelSayilari();
+      };
+      katlar.forEach(function (ad) {
         var s = document.createElement("div");
         s.className = "kat";
-        s.innerHTML = '<span class="nokta">' + simgeResmi(ad, 26) + '</span><span class="ad">' +
+        s.innerHTML = '<span class="nokta">' + simgeResmi(ad, 26) + '</span><span class="ad" title="' + kacir(KAT(ad)) + '">' +
           kacir(KAT(ad)) + '</span><span class="sayi"></span><span class="mini"><i></i></span>' +
           '<button class="yalniz" title="' + T("yalniz_t") + '">' + T("yalniz") + "</button>";
         s.onclick = function (e) {
@@ -450,34 +501,154 @@
           } else if (durum.kapali[ad]) { delete durum.kapali[ad]; } else { durum.kapali[ad] = true; }
           kaydet(); ciz(); panelSayilari();
         };
-        kutu.appendChild(s);
+        govde.appendChild(s);
         satirlar[ad] = s;
       });
+      kutu.appendChild(bolum);
+      grupOge[id] = bolum;
+
+      var r = document.createElement("button");
+      r.type = "button";
+      r.className = "ray-dugme";
+      r.setAttribute("data-grup", id);
+      r.title = ad;
+      r.setAttribute("aria-label", ad);
+      r.innerHTML = grupSimge(id);
+      r.onclick = function () { gruba(id); };
+      ray.appendChild(r);
     });
+    var t = document.createElement("button");
+    t.type = "button";
+    t.className = "ray-dugme ray-tamam";
+    t.title = T("tamam_ac");
+    t.setAttribute("aria-label", T("tamam_ac"));
+    t.innerHTML = grupSimge("tamam");
+    t.onclick = tamamAc;
+    ray.appendChild(t);
+    rayIzle();
     panelSayilari();
   }
 
-  function panelSayilari() {
+  // Ray: tiklanan grubun basligi panelin tepesine kayar.
+  var panelIc = document.querySelector(".panel-ic");
+  function gruba(id) {
+    var b = grupOge[id];
+    if (!b) { return; }
+    if (b.classList.contains("katli")) { b.querySelector(".katla").click(); }
+    var ust = panelIc.scrollTop + b.getBoundingClientRect().top - panelIc.getBoundingClientRect().top;
+    panelIc.scrollTo({ top: ust, behavior: AZ_HAREKET ? "auto" : "smooth" });
+    rayIsaretle(id);
+  }
+  function rayIsaretle(id) {
+    Array.prototype.forEach.call(document.querySelectorAll("#ray .ray-dugme[data-grup]"), function (d) {
+      d.classList.toggle("secili", d.getAttribute("data-grup") === id);
+    });
+  }
+  // Panelin ust kismina giren ilk grup secili sayilir.
+  var gorunenGrup = {};
+  function rayIzle() {
+    if (!("IntersectionObserver" in window)) { return; }
+    var g = new IntersectionObserver(function (olaylar) {
+      olaylar.forEach(function (o) { gorunenGrup[o.target.id] = o.isIntersecting; });
+      for (var i = 0; i < bolumler.length; i++) {
+        if (gorunenGrup["grup-" + bolumler[i][0]]) { rayIsaretle(bolumler[i][0]); return; }
+      }
+    }, { root: panelIc, rootMargin: "0px 0px -62% 0px", threshold: 0 });
+    Object.keys(grupOge).forEach(function (id) { g.observe(grupOge[id]); });
+  }
+
+  function sayilar() {
     var toplam = {}, bulunan = {};
     yerler.concat(durum.isaretler).forEach(function (y) {
       toplam[y.k] = (toplam[y.k] || 0) + 1;
       if (durum.bulunan[y.i]) { bulunan[y.k] = (bulunan[y.k] || 0) + 1; }
     });
+    return { toplam: toplam, bulunan: bulunan };
+  }
+  var YEREL = DIL.dil === "en" ? "en-US" : DIL.dil === "es" ? "es-ES" : "tr-TR";
+  function sayiYaz(n) { return Number(n).toLocaleString(YEREL); }
+
+  function panelSayilari() {
+    var s = sayilar(), toplam = s.toplam, bulunan = s.bulunan;
     Object.keys(satirlar).forEach(function (ad) {
       satirlar[ad].classList.toggle("kapali", !!durum.kapali[ad]);
       satirlar[ad].querySelector(".sayi").textContent = (bulunan[ad] || 0) + "/" + (toplam[ad] || 0);
       satirlar[ad].querySelector(".mini i").style.width =
         (toplam[ad] ? Math.round(100 * (bulunan[ad] || 0) / toplam[ad]) : 0) + "%";
     });
+    bolumler.forEach(function (b) {
+      var o = grupOge[b[0]], t = 0, n = 0;
+      b[2].forEach(function (k) { t += toplam[k] || 0; n += bulunan[k] || 0; });
+      o.querySelector(".grup-sayi").textContent = sayiYaz(n) + "/" + sayiYaz(t);
+      var hepsiKapali = b[2].every(function (k) { return durum.kapali[k]; });
+      o.classList.toggle("gizli", hepsiKapali);
+      o.querySelector(".goz").setAttribute("aria-pressed", String(!hepsiKapali));
+    });
     ilerleme();
+    if (!tamamKutu.hidden) { tamamDoldur(); }
   }
+
+  // --- %100 gorunumu ------------------------------------------------------------
+  var tamamKutu = document.getElementById("tamamKutu");
+  var tamamIc = tamamKutu.querySelector(".tamam");
+  var tamamOnceki = null;
+  function yuzdeYaz(n, t) { return t ? Math.floor(1000 * n / t) / 10 : 0; }
+  // Turkcede yuzde isareti basta (%12), Ingilizce ve Ispanyolcada sonda (12%).
+  function yuzdeMetin(y) { return DIL.dil === "tr" || !DIL.dil ? "%" + y : y + "%"; }
+  function tamamDoldur() {
+    var s = sayilar(), tn = 0, tt = 0;
+    var h = "";
+    bolumler.forEach(function (b) {
+      var gn = 0, gt = 0, satir = "";
+      b[2].forEach(function (k) {
+        var t = s.toplam[k] || 0, n = s.bulunan[k] || 0, y = yuzdeYaz(n, t);
+        gn += n; gt += t;
+        satir += '<li class="' + (t && n === t ? "tam" : "") + '"><span class="nokta">' + simgeResmi(k, 20) + "</span>" +
+          '<span class="ad" title="' + kacir(KAT(k)) + '">' + kacir(KAT(k)) + "</span>" +
+          '<span class="sayi">' + sayiYaz(n) + "/" + sayiYaz(t) + "</span>" +
+          '<span class="cubuk"><i style="width:' + y + '%"></i></span><span class="yuzde">' + yuzdeMetin(y) + "</span></li>";
+      });
+      tn += gn; tt += gt;
+      h += '<h4><span class="g-simge">' + grupSimge(b[0]) + "</span><span>" + kacir(b[1]) + "</span><small>" +
+        sayiYaz(gn) + "/" + sayiYaz(gt) + " · " + yuzdeMetin(yuzdeYaz(gn, gt)) + "</small></h4><ul>" + satir + "</ul>";
+    });
+    var genel = yuzdeYaz(tn, tt);
+    tamamIc.innerHTML = '<div class="tamam-bas"><h3 id="tamamBaslik">' + kacir(T("tamam_baslik")) + "</h3>" +
+      '<button type="button" class="yuvarlak kucuk tamam-kapat" aria-label="' + kacir(T("kapat")) + '">✕</button></div>' +
+      '<div class="tamam-genel"><div class="tamam-genel-ust"><span>' + kacir(T("tamam_genel")) + "</span><small>" +
+      sayiYaz(tn) + " / " + sayiYaz(tt) + "</small><b>" + yuzdeMetin(genel) + "</b></div>" +
+      '<div class="bar"><i style="width:' + genel + '%"></i></div></div>' +
+      '<p class="tamam-not">' + kacir(T("tamam_not")) + ' <span class="esc-ipucu">' + kacir(T("tamam_esc")) + "</span></p>" + '<div class="tamam-liste">' + h + "</div>";
+    tamamIc.querySelector(".tamam-kapat").onclick = tamamKapat;
+  }
+  function tamamAc() {
+    tamamOnceki = document.activeElement;
+    tamamDoldur();
+    tamamKutu.hidden = false;
+    tamamIc.querySelector(".tamam-kapat").focus();
+  }
+  function tamamKapat() {
+    tamamKutu.hidden = true;
+    if (tamamOnceki && tamamOnceki.focus) { tamamOnceki.focus(); }
+  }
+  document.getElementById("tamamAc").onclick = tamamAc;
+  tamamKutu.addEventListener("click", function (e) { if (e.target === tamamKutu) { tamamKapat(); } });
+
+  // Esc: en ustteki pencere kapanir (tamamlama, uygulama yardimi, arama sonuclari, yer karti).
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") { return; }
+    if (!tamamKutu.hidden) { tamamKapat(); return; }
+    if (!yukleKutu.hidden) { yukleKutu.hidden = true; return; }
+    if (!sonuclar.hidden) { sonuclar.hidden = true; ara.blur(); return; }
+    harita.closePopup();
+  });
 
   function ilerleme() {
     var n = Object.keys(durum.bulunan).length;
     var t = yerler.length + durum.isaretler.length;
-    document.getElementById("ilerleme").textContent = n + " / " + t + " " + T("bulundu");
-    var yuzde = t ? Math.floor(1000 * n / t) / 10 : 0;
-    document.getElementById("yuzde").textContent = "%" + yuzde;
+    document.getElementById("ilerleme").textContent = sayiYaz(n) + " / " + sayiYaz(t) + " " + T("bulundu");
+    var yuzde = yuzdeYaz(n, t);
+    document.getElementById("yuzde").textContent = yuzdeMetin(yuzde);
     document.getElementById("ilerlemeBar").style.width = yuzde + "%";
   }
 
@@ -585,6 +756,202 @@
     kaydet(); ciz(); panelSayilari();
     bildir(T("isaret_eklendi"));
   });
+
+  // --- bolgeler: yazilar ve uzerine gelince vurgu -------------------------------
+  // veri/bolgeler.json (araclar/bolgeler.py): sehir sinirlari Open GTA 6 Map'ten
+  // (CC BY 4.0), ilce sinirlari Yanis GTA VI Community Map'ten izlendi (gtadb.org,
+  // CC BY 4.0), yazi noktalari
+  // kendi yer verimizden. Yazilar ve karartma ayri bolmelerde; ikisi de tiklamayi
+  // engellemez, isaretler her zaman once gelir.
+  var YAZI_ANAHTAR = "gtarota.yazilar";
+  var yazilarAcik = true;
+  try { if (localStorage.getItem(YAZI_ANAHTAR) === "0") { yazilarAcik = false; } } catch (e) { }
+  var DOKUNMA = window.matchMedia && matchMedia("(hover: none)").matches;
+  harita.createPane("bolgeMaske").style.zIndex = 405;
+  harita.createPane("bolgeYazi").style.zIndex = 420;
+  var maskeBolme = harita.getPane("bolgeMaske");
+  maskeBolme.style.pointerEvents = "none";
+  harita.getPane("bolgeYazi").style.pointerEvents = "none";
+  var yaziKatmani = L.layerGroup();
+  var bolgeler = { ilce: [], sehir: [] };
+
+  function yaziKademesi() {
+    var z = harita.getZoom(), k = [];
+    if (z < 1.5) { k.push("t1"); }
+    if (z >= 1.5 && z < 5.5) { k.push("t2"); }
+    if (z >= 2.25) { k.push("t3"); }
+    if (z >= 3.5) { k.push("t4"); }
+    harita.getContainer().setAttribute("data-yazi", k.join(" "));
+  }
+  harita.on("zoomend", yaziKademesi);
+  yaziKademesi();
+
+  function yazilariKur(veri) {
+    veri.yazilar.forEach(function (y) {
+      L.marker(y.m, {
+        pane: "bolgeYazi", interactive: false, keyboard: false,
+        icon: L.divIcon({ className: "bolge-yazi t" + y.t, html: '<span lang="en">' + kacir(y.ad) + "</span>", iconSize: null })
+      }).addTo(yaziKatmani);
+    });
+    if (yazilarAcik) { yaziKatmani.addTo(harita); }
+  }
+  var YaziKontrol = L.Control.extend({
+    options: { position: "bottomright" },
+    onAdd: function () {
+      var b = L.DomUtil.create("button", "altlik cerceve yazi-dugme");
+      b.type = "button";
+      b.title = T("yazilar_t");
+      b.setAttribute("aria-pressed", String(yazilarAcik));
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6V4h16v2M12 4v16M9 20h6"/></svg><span>' +
+        kacir(T("yazilar")) + "</span>";
+      L.DomEvent.disableClickPropagation(b);
+      b.onclick = function () {
+        yazilarAcik = !yazilarAcik;
+        b.setAttribute("aria-pressed", String(yazilarAcik));
+        if (yazilarAcik) { yaziKatmani.addTo(harita); } else { harita.removeLayer(yaziKatmani); }
+        try { localStorage.setItem(YAZI_ANAHTAR, yazilarAcik ? "1" : "0"); } catch (e) { }
+      };
+      return b;
+    }
+  });
+  new YaziKontrol().addTo(harita);
+
+  // Bolge nesnesi: ad, yer sayisi, halkalar (Leaflet [lat, lng]), sinir kutusu.
+  function bolgeHazirla(b) {
+    var kutu = L.latLngBounds([]);
+    b.p.forEach(function (p) { kutu.extend(p[0]); });
+    return { ad: b.ad, sayi: b.sayi, p: b.p, kutu: kutu };
+  }
+  // Nokta poligonda mi (cift-tek kurali, butun halkalar).
+  function icinde(b, lat, lng) {
+    if (!b.kutu.contains([lat, lng])) { return false; }
+    var ic = false;
+    for (var i = 0; i < b.p.length; i++) {
+      for (var j = 0; j < b.p[i].length; j++) {
+        var h = b.p[i][j];
+        for (var a = 0, c = h.length - 1; a < h.length; c = a++) {
+          if ((h[a][0] > lat) !== (h[c][0] > lat) &&
+              lng < (h[c][1] - h[a][1]) * (lat - h[a][0]) / (h[c][0] - h[a][0]) + h[a][1]) { ic = !ic; }
+        }
+      }
+    }
+    return ic;
+  }
+  // Vurgu yalniz ilcelerde (Ali, 9 Aralik): sehir sinirlari ilce sinirlariyla ust uste
+  // binip iki ayri cizgi gibi gorunuyordu. Sehirler yalniz yazi olarak kaliyor.
+  function bolgeBul(ll) {
+    var liste = bolgeler.ilce;
+    for (var i = 0; i < liste.length; i++) { if (icinde(liste[i], ll.lat, ll.lng)) { return liste[i]; } }
+    return null;
+  }
+
+  var DUNYA = [[-2000, -1000], [-2000, 2000], [1000, 2000], [1000, -1000]];
+  var maskeCizici = L.svg({ pane: "bolgeMaske", padding: 0.6 });
+  var maske = L.polygon([DUNYA], {
+    renderer: maskeCizici, interactive: false, stroke: false, fill: true,
+    fillColor: "#07020d", fillOpacity: 0.58, fillRule: "evenodd", className: "bolge-karanlik"
+  });
+  var parilti = L.polygon([], {
+    renderer: maskeCizici, interactive: false, fill: false, color: "#ff4fb2", weight: 6, opacity: 0.28,
+    className: "bolge-parilti"
+  });
+  var cizgi = L.polygon([], {
+    renderer: maskeCizici, interactive: false, fill: false, color: "#3ee6ff", weight: 2, opacity: 0.95,
+    dashArray: "7 6", lineCap: "butt", className: "bolge-cizgi"
+  });
+  var etiket = L.DomUtil.create("div", "bolge-etiket", harita.getContainer());
+  etiket.hidden = true;
+  var secili = null, gizleSure = null;
+
+  function vurgula(b, nokta) {
+    if (b !== secili) {
+      secili = b;
+      if (!b) {
+        maskeBolme.classList.remove("acik");
+        etiket.hidden = true;
+        return;
+      }
+      var halkalar = [];
+      b.p.forEach(function (p) { p.forEach(function (h) { halkalar.push(h); }); });
+      maske.setLatLngs([DUNYA].concat(halkalar));
+      parilti.setLatLngs(b.p);
+      cizgi.setLatLngs(b.p);
+      if (!harita.hasLayer(maske)) { maske.addTo(harita); parilti.addTo(harita); cizgi.addTo(harita); }
+      etiket.innerHTML = '<b lang="en">' + kacir(b.ad) + "</b><span>" + kacir(T("yer_sayi", { n: sayiYaz(b.sayi) })) + "</span>";
+      maskeBolme.classList.add("acik");
+      etiket.hidden = false;
+    }
+    if (b && nokta) {
+      var g = harita.getSize();
+      // Etiket imlecin sag altinda; kenara yaklasinca iceri doner.
+      var x = nokta.x + 18, y = nokta.y + 18;
+      if (x + etiket.offsetWidth > g.x - 8) { x = nokta.x - 18 - etiket.offsetWidth; }
+      if (y + etiket.offsetHeight > g.y - 8) { y = nokta.y - 18 - etiket.offsetHeight; }
+      x = Math.max(8, Math.min(x, g.x - 8 - etiket.offsetWidth));
+      y = Math.max(64, y);
+      etiket.style.transform = "translate(" + Math.round(x) + "px," + Math.round(y) + "px)";
+    }
+  }
+
+  var bekleyen = null, kare = 0;
+  function fareHareketi(e) {
+    bekleyen = e;
+    if (kare) { return; }
+    kare = requestAnimationFrame(function () {
+      kare = 0;
+      var o = bekleyen;
+      if (!o || isaretModu || (harita.dragging && harita.dragging.moving && harita.dragging.moving())) { return; }
+      vurgula(bolgeBul(o.latlng), o.containerPoint);
+    });
+  }
+
+  var pencereAcik = false, tiklamaOncesi = false;
+  harita.on("popupopen", function () { pencereAcik = true; });
+  harita.on("popupclose", function () { pencereAcik = false; });
+  harita.on("mousedown", function () { tiklamaOncesi = pencereAcik || !sonuclar.hidden; });
+
+  function bolgeKur(veri) {
+    bolgeler.ilce = veri.ilceler.map(bolgeHazirla);
+    bolgeler.sehir = veri.sehirler.map(bolgeHazirla);
+    if (!DOKUNMA) {
+      harita.on("mousemove", fareHareketi);
+      harita.getContainer().addEventListener("mouseleave", function () { vurgula(null); });
+      harita.on("zoomstart movestart", function () { if (secili) { etiket.hidden = true; } });
+      harita.on("zoomend moveend", function () { if (secili) { etiket.hidden = false; } });
+      // Tiklayinca bolgeye yaklas (acik pencereyi kapatan tiklama sayilmaz).
+      harita.on("click", function (e) {
+        if (isaretModu || tiklamaOncesi || e.originalEvent === isaretOlayi) { return; }
+        var b = bolgeBul(e.latlng);
+        if (!b) { return; }
+        var genis = window.innerWidth >= 900 && panel.classList.contains("acik");
+        var secenek = { paddingTopLeft: [genis ? 410 : 20, 70], paddingBottomRight: [20, 20] };
+        var z = harita.getBoundsZoom(b.kutu, false, L.point(secenek.paddingTopLeft).add(secenek.paddingBottomRight));
+        if (z <= harita.getZoom() + 0.2) { return; }
+        if (AZ_HAREKET) { harita.fitBounds(b.kutu, secenek); }
+        else { harita.flyToBounds(b.kutu, L.extend({ duration: 0.6 }, secenek)); }
+      });
+    } else {
+      // Dokunmatik: bos bir yere dokununca bolge kisa bir sure gosterilir.
+      // Isarete dokunmak haritaya ulasmaz (Leaflet tuvali olayi durdurur), isaret onceliklidir.
+      harita.on("click", function (e) {
+        if (isaretModu || tiklamaOncesi || e.originalEvent === isaretOlayi) { return; }
+        clearTimeout(gizleSure);
+        vurgula(null);
+        var b = bolgeBul(e.latlng);
+        if (!b) { return; }
+        vurgula(b, e.containerPoint);
+        gizleSure = setTimeout(function () { vurgula(null); }, 1800);
+      });
+      harita.on("movestart zoomstart", function () { clearTimeout(gizleSure); vurgula(null); });
+    }
+  }
+
+  function bolgeYukle() {
+    json("veri/bolgeler.json").then(function (veri) {
+      yazilariKur(veri);
+      bolgeKur(veri);
+    }).catch(function () { /* bolgeler olmadan da harita calisir */ });
+  }
 
   // --- yedekle / yukle --------------------------------------------------------
   document.getElementById("disaAktar").onclick = function () {

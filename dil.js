@@ -12,7 +12,20 @@
   var dil = "tr";
   var m = location.search.match(/[?&]lang=(tr|en|es)\b/) || location.pathname.match(/^\/(en|es)\//);
   if (m) { dil = m[1]; try { localStorage.setItem(ANAHTAR, dil); } catch (e) { } }
-  else { try { var d = localStorage.getItem(ANAHTAR); if (DILLER.indexOf(d) >= 0) { dil = d; } } catch (e) { } }
+  else {
+    var secilen = null;
+    try { secilen = localStorage.getItem(ANAHTAR); } catch (e) { }
+    if (DILLER.indexOf(secilen) >= 0) { dil = secilen; }
+    else if (!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) {
+      // Daha once dil secmemis ziyaretci: cihazin diline gore (Ali, 9 Aralik). Turkce cihaz
+      // Turkce, Ispanyolca cihaz Ispanyolca, digerleri Ingilizce. Arama motoru botlarina
+      // dokunulmaz: kok sayfa onlar icin Turkce kalsin (hreflang /en/ ve /es/'i gosteriyor).
+      // Secim kaydedilmez; kullanici dili kendisi degistirirse o kaydedilir.
+      var cihaz = (navigator.languages && navigator.languages[0]) || navigator.language || "tr";
+      cihaz = String(cihaz).toLowerCase();
+      dil = cihaz.indexOf("tr") === 0 ? "tr" : cihaz.indexOf("es") === 0 ? "es" : "en";
+    }
+  }
 
   var S = {
     en: {

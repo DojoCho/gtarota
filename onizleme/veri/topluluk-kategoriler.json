@@ -1,0 +1,247 @@
+[
+ {
+  "ad": "Gizli Paketler",
+  "renk": "#ffb703",
+  "grup": "Koleksiyon",
+  "en": "hidden package packages collectible",
+  "sayi": 270
+ },
+ {
+  "ad": "Meteorlar",
+  "renk": "#c06ad0",
+  "grup": "Koleksiyon",
+  "en": "meteorite meteor space rock",
+  "sayi": 153
+ },
+ {
+  "ad": "Koleksiyon Kartları",
+  "renk": "#ffd166",
+  "grup": "Koleksiyon",
+  "en": "collectible cards card trading",
+  "sayi": 601
+ },
+ {
+  "ad": "Kokain Flamingoları",
+  "renk": "#ff6fae",
+  "grup": "Koleksiyon",
+  "en": "cocaine flamingo flamingos",
+  "sayi": 64
+ },
+ {
+  "ad": "Hazineler",
+  "renk": "#e0a100",
+  "grup": "Koleksiyon",
+  "en": "treasure chest buried",
+  "sayi": 58
+ },
+ {
+  "ad": "Dergi ve Kitaplar",
+  "renk": "#c77dff",
+  "grup": "Koleksiyon",
+  "en": "magazine magazines books comics",
+  "sayi": 157
+ },
+ {
+  "ad": "WAiNK Taramaları",
+  "renk": "#7ae582",
+  "grup": "Koleksiyon",
+  "en": "waink scan scans",
+  "sayi": 127
+ },
+ {
+  "ad": "Ahol Sokak Sanatı",
+  "renk": "#ff8fab",
+  "grup": "Koleksiyon",
+  "en": "ahol street art graffiti",
+  "sayi": 114
+ },
+ {
+  "ad": "1010 Duvar Resimleri",
+  "renk": "#ff8fab",
+  "grup": "Koleksiyon",
+  "en": "1010 mural murals",
+  "sayi": 5
+ },
+ {
+  "ad": "Su Altı Keşifleri",
+  "renk": "#2a9df4",
+  "grup": "Koleksiyon",
+  "en": "underwater discovery shipwreck dive scuba",
+  "sayi": 25
+ },
+ {
+  "ad": "Şişedeki Mesajlar",
+  "renk": "#9bf6ff",
+  "grup": "Koleksiyon",
+  "en": "message in a bottle bottles",
+  "sayi": 6
+ },
+ {
+  "ad": "Kitap Takası",
+  "renk": "#c77dff",
+  "grup": "Koleksiyon",
+  "en": "book swap bookswap",
+  "sayi": 8
+ },
+ {
+  "ad": "Özel Çalma Listeleri",
+  "renk": "#e76f51",
+  "grup": "Koleksiyon",
+  "en": "playlist music radio",
+  "sayi": 7
+ },
+ {
+  "ad": "Özel Araçlar",
+  "renk": "#ff9e40",
+  "grup": "Koleksiyon",
+  "en": "standout vehicle vehicles car spawn rare car",
+  "sayi": 550
+ },
+ {
+  "ad": "Akrobasi Atlayışları",
+  "renk": "#ef476f",
+  "grup": "Aktiviteler",
+  "en": "stunt jump stunts ramp",
+  "sayi": 130
+ },
+ {
+  "ad": "Köprü Altı Uçuşları",
+  "renk": "#70a0e0",
+  "grup": "Aktiviteler",
+  "en": "under the bridge fly plane",
+  "sayi": 202
+ },
+ {
+  "ad": "Bıçak Uçuşları",
+  "renk": "#a0c4ff",
+  "grup": "Aktiviteler",
+  "en": "knife flight knife flights",
+  "sayi": 40
+ },
+ {
+  "ad": "BASE Atlayışları",
+  "renk": "#8ecae6",
+  "grup": "Aktiviteler",
+  "en": "base jump parachute skydive",
+  "sayi": 46
+ },
+ {
+  "ad": "Yarışlar",
+  "renk": "#06d6a0",
+  "grup": "Aktiviteler",
+  "en": "race races street race",
+  "sayi": 54
+ },
+ {
+  "ad": "Drone Yarışları",
+  "renk": "#90e0ef",
+  "grup": "Aktiviteler",
+  "en": "drone time trial",
+  "sayi": 42
+ },
+ {
+  "ad": "Atış Poligonları",
+  "renk": "#adb5bd",
+  "grup": "Aktiviteler",
+  "en": "shooting range",
+  "sayi": 15
+ },
+ {
+  "ad": "Atari, Bilardo, Mini Golf",
+  "renk": "#b8c0ff",
+  "grup": "Aktiviteler",
+  "en": "arcade video games pool billiards mini golf",
+  "sayi": 51
+ },
+ {
+  "ad": "Basketbol Potaları",
+  "renk": "#fb8500",
+  "grup": "Aktiviteler",
+  "en": "basketball hoop hoops",
+  "sayi": 100
+ },
+ {
+  "ad": "Balık Tutma Noktaları",
+  "renk": "#48cae4",
+  "grup": "Aktiviteler",
+  "en": "fishing fish spot",
+  "sayi": 36
+ },
+ {
+  "ad": "Av Bölgeleri",
+  "renk": "#a3b18a",
+  "grup": "Aktiviteler",
+  "en": "hunting hunt deer",
+  "sayi": 32
+ },
+ {
+  "ad": "Meditasyon Noktaları",
+  "renk": "#4cc9f0",
+  "grup": "Aktiviteler",
+  "en": "meditation meditate focus",
+  "sayi": 11
+ },
+ {
+  "ad": "Rastgele Olaylar",
+  "renk": "#ffe066",
+  "grup": "Aktiviteler",
+  "en": "random event events stranger",
+  "sayi": 632
+ },
+ {
+  "ad": "Kasalar",
+  "renk": "#ced4da",
+  "grup": "Suç ve Soygun",
+  "en": "safe safes crack vault",
+  "sayi": 311
+ },
+ {
+  "ad": "Çekilebilir ATM'ler",
+  "renk": "#80ed99",
+  "grup": "Suç ve Soygun",
+  "en": "towable atm tow atm",
+  "sayi": 121
+ },
+ {
+  "ad": "Vitrin Soygunları",
+  "renk": "#f77f00",
+  "grup": "Suç ve Soygun",
+  "en": "smash and grab smash n grab",
+  "sayi": 35
+ },
+ {
+  "ad": "Soyulabilir Dükkanlar",
+  "renk": "#8ecae6",
+  "grup": "Suç ve Soygun",
+  "en": "store robbery stick up hold up",
+  "sayi": 87
+ },
+ {
+  "ad": "Soyulabilir Bankalar",
+  "renk": "#e9c46a",
+  "grup": "Suç ve Soygun",
+  "en": "bank robbery heist vault",
+  "sayi": 56
+ },
+ {
+  "ad": "Çete Operasyonları",
+  "renk": "#d62828",
+  "grup": "Suç ve Soygun",
+  "en": "gang operation illegal operations",
+  "sayi": 44
+ },
+ {
+  "ad": "Tefeciler",
+  "renk": "#e9c46a",
+  "grup": "Suç ve Soygun",
+  "en": "payday loan loans",
+  "sayi": 7
+ },
+ {
+  "ad": "Silah Noktaları",
+  "renk": "#e04848",
+  "grup": "Suç ve Soygun",
+  "en": "weapon pickup weapons gun spawn",
+  "sayi": 270
+ }
+]

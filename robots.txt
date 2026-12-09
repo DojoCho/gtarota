@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /__/
+Disallow: /onizleme/
 
 Sitemap: https://gtarota.com/sitemap.xml

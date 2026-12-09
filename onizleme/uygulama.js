@@ -836,9 +836,10 @@
     }
     return ic;
   }
-  // Uzaktan bakarken ilce, yaklasinca (z >= 2) once sehir, sehir disindaysa ilce.
+  // Vurgu yalniz ilcelerde (Ali, 9 Aralik): sehir sinirlari ilce sinirlariyla ust uste
+  // binip iki ayri cizgi gibi gorunuyordu. Sehirler yalniz yazi olarak kaliyor.
   function bolgeBul(ll) {
-    var liste = harita.getZoom() >= 2 ? bolgeler.sehir.concat(bolgeler.ilce) : bolgeler.ilce;
+    var liste = bolgeler.ilce;
     for (var i = 0; i < liste.length; i++) { if (icinde(liste[i], ll.lat, ll.lng)) { return liste[i]; } }
     return null;
   }

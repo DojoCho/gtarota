@@ -234,6 +234,12 @@
     document.querySelectorAll("a[data-sayfa]").forEach(function (a) {
       a.href = dil + "/" + (a.getAttribute("data-sayfa-" + dil) || a.getAttribute("data-sayfa"));
     });
+    // Sosyal medya: Turkce disindaki herkes (Ingilizce, Ispanyolca) Ingilizce hesaplara gider (Ali, 15 Aralik)
+    document.querySelectorAll("a[data-href-en]").forEach(function (a) {
+      a.href = a.getAttribute("data-href-en");
+      var b = a.querySelector("b");
+      if (b && a.getAttribute("data-ad-en")) { b.textContent = a.getAttribute("data-ad-en"); }
+    });
   }
 
   function seciciKur() {
